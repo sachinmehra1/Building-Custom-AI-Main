@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-06T15:45:26.397085+00:00",
+  "sha256": "b9f664d079bf613cef058f4232837b7c8351f85f6596ab2f2cf28855c444af66",
+  "payload": {
+    "selected_adapter": "run_b",
+    "validation_content_means": {
+      "run_a": 4.1,
+      "run_b": 4.6
+    },
+    "rule": "predeclared validation content then format then initial run",
+    "timing": "validation completed; test judgments started but not used for selection",
+    "n_test_judgments_already_saved": 3
+  }
+}
