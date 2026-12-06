@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8634.54it/s]
+retrieve_v0 {'recall@1': 0.8333333333333334, 'recall@2': 1.0, 'recall@4': 1.0, 'recall@8': 1.0}
+prefixed {'recall@1': 0.8333333333333334, 'recall@2': 0.9583333333333334, 'recall@4': 1.0, 'recall@8': 1.0}
+hybrid {'recall@1': 0.7916666666666666, 'recall@2': 1.0, 'recall@4': 1.0, 'recall@8': 1.0}

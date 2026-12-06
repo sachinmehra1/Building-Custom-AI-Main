@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-06T10:46:00.800034+00:00",
+  "sha256": "d4724942087d7847023277e3be0dc5932aa421157e0e49e154d76b10e0364891",
+  "payload": {
+    "method": "retrieve_v0",
+    "recall@4": 1.0,
+    "baseline_recall@4": 1.0,
+    "improved": false,
+    "corpus_gold_sha256": "ec74cf30ef71597c42ac71933402175669465559af1fe112fae2645e83a8401a",
+    "index_sha256": "3affc2631b9e89a23b8d57bf3611a97e4005d11dd2e981b611b818c8ecdaa119",
+    "implementation_sha256": "d5530cf543c82e32b5185a8c878a8d986ee0d9c7608b2db4465857a7a6fce17d",
+    "selection_protocol": "Choose highest frozen-benchmark all-source recall@4, ties prefer simpler baseline then prefix then hybrid. Final must strictly beat baseline for C2.2; otherwise report Not Yet. No corpus/gold changes after indexing."
+  }
+}
