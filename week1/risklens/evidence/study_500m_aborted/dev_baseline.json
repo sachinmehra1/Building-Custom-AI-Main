@@ -1,0 +1,982 @@
+{
+  "started_utc": "2026-12-06T08:20:31.362583+00:00",
+  "finished_utc": "2026-12-06T08:22:05.016295+00:00",
+  "prompt": "Is this defective?",
+  "longest_edge": 512,
+  "baseline": true,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "mps",
+    "dtype": "torch.float16",
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "transformers": "5.26.0",
+      "pillow": "13.0.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "processor": {
+      "do_convert_rgb": true,
+      "do_image_splitting": true,
+      "do_normalize": true,
+      "do_pad": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_processor_type": "Idefics3ImageProcessor",
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_image_size": {
+        "longest_edge": 512
+      },
+      "resample": 1,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "longest_edge": 2048
+      }
+    },
+    "model": {
+      "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "license": "apache-2.0",
+      "rationale": "Smaller 500M SmolVLM family checkpoint fits the available 8 GB Apple Silicon host. Official starter uses SmolVLM2-2.2B; baseline and improved arms here use the same smaller model. No fine-tuning; prompt-based adaptation only."
+    },
+    "do_sample": false,
+    "batch_size": 1,
+    "hourly_price_usd": 0.0,
+    "price_assumption": "Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate."
+  },
+  "records": [
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+      "path": "data/images/train/bottle/good/111.png",
+      "truth": "good",
+      "seconds": 4.816893458999402,
+      "recorded_utc": "2026-12-06T08:20:36.180061+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+      "path": "data/images/train/bottle/good/140.png",
+      "truth": "good",
+      "seconds": 4.782444833996124,
+      "recorded_utc": "2026-12-06T08:20:40.963871+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+      "path": "data/images/train/bottle/good/152.png",
+      "truth": "good",
+      "seconds": 4.738929667000775,
+      "recorded_utc": "2026-12-06T08:20:45.702819+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+      "path": "data/images/train/bottle/good/015.png",
+      "truth": "good",
+      "seconds": 4.755654290995153,
+      "recorded_utc": "2026-12-06T08:20:50.458837+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+      "path": "data/images/train/bottle/good/045.png",
+      "truth": "good",
+      "seconds": 4.753047416998015,
+      "recorded_utc": "2026-12-06T08:20:55.212713+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+      "path": "data/images/train/bottle/good/182.png",
+      "truth": "good",
+      "seconds": 4.8280371250002645,
+      "recorded_utc": "2026-12-06T08:21:00.041244+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "No, there is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 14,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+      "path": "data/images/train/bottle/good/002.png",
+      "truth": "good",
+      "seconds": 4.577450124997995,
+      "recorded_utc": "2026-12-06T08:21:04.621357+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+      "path": "data/images/train/bottle/good/187.png",
+      "truth": "good",
+      "seconds": 4.528159000001324,
+      "recorded_utc": "2026-12-06T08:21:09.150679+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "No, there is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 14,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+      "path": "data/images/train/bottle/good/030.png",
+      "truth": "good",
+      "seconds": 5.041621167001722,
+      "recorded_utc": "2026-12-06T08:21:14.202087+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+      "path": "data/images/train/bottle/good/169.png",
+      "truth": "good",
+      "seconds": 4.774181082997529,
+      "recorded_utc": "2026-12-06T08:21:18.980333+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+      "path": "data/images/test/bottle/broken_small/000.png",
+      "truth": "defective",
+      "seconds": 4.609148291994643,
+      "recorded_utc": "2026-12-06T08:21:23.593383+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+      "path": "data/images/test/bottle/contamination/015.png",
+      "truth": "defective",
+      "seconds": 4.610086665998097,
+      "recorded_utc": "2026-12-06T08:21:28.206563+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+      "path": "data/images/test/bottle/contamination/004.png",
+      "truth": "defective",
+      "seconds": 4.607750000002852,
+      "recorded_utc": "2026-12-06T08:21:32.814976+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "good",
+      "raw": "Yes, the hole is broken.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 8,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+      "path": "data/images/test/bottle/broken_small/004.png",
+      "truth": "defective",
+      "seconds": 4.314415667002322,
+      "recorded_utc": "2026-12-06T08:21:37.129825+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "The image does not provide any information about the quality or condition of the object, so it cannot be determined if it is defective.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 27,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+      "path": "data/images/test/bottle/broken_small/018.png",
+      "truth": "defective",
+      "seconds": 4.669658124999842,
+      "recorded_utc": "2026-12-06T08:21:41.799540+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "No, there is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 14,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+      "path": "data/images/test/bottle/broken_large/011.png",
+      "truth": "defective",
+      "seconds": 4.495633708000241,
+      "recorded_utc": "2026-12-06T08:21:46.295885+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+      "path": "data/images/test/bottle/contamination/011.png",
+      "truth": "defective",
+      "seconds": 4.558174208999844,
+      "recorded_utc": "2026-12-06T08:21:50.854321+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "There is no indication of a defect in the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+      "path": "data/images/test/bottle/contamination/001.png",
+      "truth": "defective",
+      "seconds": 4.5856047500055865,
+      "recorded_utc": "2026-12-06T08:21:55.441333+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "good",
+      "raw": "There is an object in the center of the image.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 12,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+      "path": "data/images/test/bottle/broken_small/009.png",
+      "truth": "defective",
+      "seconds": 4.792739500000607,
+      "recorded_utc": "2026-12-06T08:22:00.239019+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": null,
+        "description": ""
+      },
+      "prediction": "defective",
+      "raw": "The provided facts do not mention any defects in the product, so it cannot be determined if it is defective.",
+      "input_tokens": 1139,
+      "image_token_count": 1088,
+      "output_tokens": 23,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1139
+        ],
+        "attention_mask": [
+          1,
+          1139
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 30,
+      "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+      "path": "data/images/test/bottle/contamination/005.png",
+      "truth": "defective",
+      "seconds": 4.77319858300325,
+      "recorded_utc": "2026-12-06T08:22:05.015741+00:00"
+    }
+  ],
+  "metrics": {
+    "n": 20,
+    "accuracy": 0.4,
+    "defect_precision": 0.4444444444444444,
+    "defect_recall": 0.8,
+    "defect_f1": 0.5714285714285714,
+    "invalid_count": 0,
+    "confusion_rows_good_defective_columns_good_defective_invalid": [
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        2,
+        8,
+        0
+      ]
+    ]
+  },
+  "mean_seconds_per_image": 4.680641383399779,
+  "mean_input_tokens": 1139,
+  "estimated_cost_per_1000_usd": 0.0
+}

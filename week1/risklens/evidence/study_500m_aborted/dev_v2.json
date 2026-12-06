@@ -1,0 +1,1042 @@
+{
+  "started_utc": "2026-12-06T08:23:41.661636+00:00",
+  "finished_utc": "2026-12-06T08:25:16.537944+00:00",
+  "prompt": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence).",
+  "longest_edge": 512,
+  "baseline": false,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "mps",
+    "dtype": "torch.float16",
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "transformers": "5.26.0",
+      "pillow": "13.0.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "processor": {
+      "do_convert_rgb": true,
+      "do_image_splitting": true,
+      "do_normalize": true,
+      "do_pad": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_processor_type": "Idefics3ImageProcessor",
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_image_size": {
+        "longest_edge": 512
+      },
+      "resample": 1,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "longest_edge": 2048
+      }
+    },
+    "model": {
+      "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "license": "apache-2.0",
+      "rationale": "Smaller 500M SmolVLM family checkpoint fits the available 8 GB Apple Silicon host. Official starter uses SmolVLM2-2.2B; baseline and improved arms here use the same smaller model. No fine-tuning; prompt-based adaptation only."
+    },
+    "do_sample": false,
+    "batch_size": 1,
+    "hourly_price_usd": 0.0,
+    "price_assumption": "Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate."
+  },
+  "records": [
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+      "path": "data/images/train/bottle/good/111.png",
+      "truth": "good",
+      "seconds": 4.961958915999276,
+      "recorded_utc": "2026-12-06T08:23:46.623612+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+      "path": "data/images/train/bottle/good/140.png",
+      "truth": "good",
+      "seconds": 4.76235566700052,
+      "recorded_utc": "2026-12-06T08:23:51.386327+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+      "path": "data/images/train/bottle/good/152.png",
+      "truth": "good",
+      "seconds": 4.768504625004425,
+      "recorded_utc": "2026-12-06T08:23:56.154920+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+      "path": "data/images/train/bottle/good/015.png",
+      "truth": "good",
+      "seconds": 4.75155433400505,
+      "recorded_utc": "2026-12-06T08:24:00.907003+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+      "path": "data/images/train/bottle/good/045.png",
+      "truth": "good",
+      "seconds": 4.6983550829972955,
+      "recorded_utc": "2026-12-06T08:24:05.605429+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+      "path": "data/images/train/bottle/good/182.png",
+      "truth": "good",
+      "seconds": 4.7632389169957605,
+      "recorded_utc": "2026-12-06T08:24:10.369074+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+      "path": "data/images/train/bottle/good/002.png",
+      "truth": "good",
+      "seconds": 4.769219374997192,
+      "recorded_utc": "2026-12-06T08:24:15.138407+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+      "path": "data/images/train/bottle/good/187.png",
+      "truth": "good",
+      "seconds": 4.805157290997158,
+      "recorded_utc": "2026-12-06T08:24:19.944848+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD"
+      },
+      "prediction": "defective",
+      "raw": "GOOD",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 2,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+      "path": "data/images/train/bottle/good/030.png",
+      "truth": "good",
+      "seconds": 4.39660908299993,
+      "recorded_utc": "2026-12-06T08:24:24.344655+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+      "path": "data/images/train/bottle/good/169.png",
+      "truth": "good",
+      "seconds": 4.3520550840039505,
+      "recorded_utc": "2026-12-06T08:24:28.696881+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+      "path": "data/images/test/bottle/broken_small/000.png",
+      "truth": "defective",
+      "seconds": 4.318586792003771,
+      "recorded_utc": "2026-12-06T08:24:33.015893+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+      "path": "data/images/test/bottle/contamination/015.png",
+      "truth": "defective",
+      "seconds": 4.335566458998073,
+      "recorded_utc": "2026-12-06T08:24:37.351567+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+      "path": "data/images/test/bottle/contamination/004.png",
+      "truth": "defective",
+      "seconds": 4.8599059999978635,
+      "recorded_utc": "2026-12-06T08:24:42.214353+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+      "path": "data/images/test/bottle/broken_small/004.png",
+      "truth": "defective",
+      "seconds": 4.8021096250013215,
+      "recorded_utc": "2026-12-06T08:24:47.019945+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+      "path": "data/images/test/bottle/broken_small/018.png",
+      "truth": "defective",
+      "seconds": 4.76694100000168,
+      "recorded_utc": "2026-12-06T08:24:51.787024+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+      "path": "data/images/test/bottle/broken_large/011.png",
+      "truth": "defective",
+      "seconds": 5.0834410000024945,
+      "recorded_utc": "2026-12-06T08:24:56.870864+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+      "path": "data/images/test/bottle/contamination/011.png",
+      "truth": "defective",
+      "seconds": 4.80721912500303,
+      "recorded_utc": "2026-12-06T08:25:01.678349+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+      "path": "data/images/test/bottle/contamination/001.png",
+      "truth": "defective",
+      "seconds": 4.813051166005607,
+      "recorded_utc": "2026-12-06T08:25:06.492190+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+      "path": "data/images/test/bottle/broken_small/009.png",
+      "truth": "defective",
+      "seconds": 5.427583415999834,
+      "recorded_utc": "2026-12-06T08:25:11.923733+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "unverified_requires_review",
+        "description": "Model response could not be validated; manual visual inspection required. No defect is confirmed.",
+        "fallback": true,
+        "parse_error": "Expecting value: line 1 column 1 (char 0)",
+        "raw": "GOOD."
+      },
+      "prediction": "defective",
+      "raw": "GOOD.",
+      "input_tokens": 1264,
+      "image_token_count": 1088,
+      "output_tokens": 3,
+      "processor_shapes": {
+        "input_ids": [
+          1,
+          1264
+        ],
+        "attention_mask": [
+          1,
+          1264
+        ],
+        "pixel_values": [
+          1,
+          17,
+          3,
+          512,
+          512
+        ],
+        "pixel_attention_mask": [
+          1,
+          17,
+          512,
+          512
+        ]
+      },
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+      "path": "data/images/test/bottle/contamination/005.png",
+      "truth": "defective",
+      "seconds": 4.609740749998309,
+      "recorded_utc": "2026-12-06T08:25:16.537135+00:00"
+    }
+  ],
+  "metrics": {
+    "n": 20,
+    "accuracy": 0.5,
+    "defect_precision": 0.5,
+    "defect_recall": 1.0,
+    "defect_f1": 0.6666666666666666,
+    "invalid_count": 0,
+    "confusion_rows_good_defective_columns_good_defective_invalid": [
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ]
+    ]
+  },
+  "mean_seconds_per_image": 4.742657685400627,
+  "mean_input_tokens": 1264,
+  "estimated_cost_per_1000_usd": 0.0
+}

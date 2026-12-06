@@ -1,0 +1,9 @@
+{
+  "stopped_utc": "2026-12-06T08:29:07.910215+00:00",
+  "status": "aborted_before_resolution_or_test",
+  "reason": "All completed v1 and v2 responses failed schema validation; repeated few-shot replies copied a defect description while saying GOOD. Stop unproductive smaller-model study, retain every completed and partial row, and try official 2.2B checkpoint on development only.",
+  "fewshot_completed_rows": 13,
+  "fewshot_fallbacks": 13,
+  "test_exposed": false,
+  "original_plan_commit": "db9a72aac13540c353b610b83679112a1c6f01c7"
+}

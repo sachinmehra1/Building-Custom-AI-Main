@@ -41,6 +41,7 @@ class Engine:
         self.dtype=torch.float16 if self.device!='cpu' else torch.float32
         kw={'revision':self.identity['revision'],'cache_dir':str(ROOT/'model_cache'),'local_files_only':True}
         self.processor=AutoProcessor.from_pretrained(self.identity['model_id'],**kw)
+        self.processor.image_processor.size={'longest_edge':read(E/'experiment_plan.json')['processor_longest_edge']}
         self.model=AutoModelForImageTextToText.from_pretrained(self.identity['model_id'],dtype=self.dtype,attn_implementation='sdpa',**kw).to(self.device).eval()
         self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'dtype':str(self.dtype),'versions':{p:version(p) for p in ['torch','torchvision','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'do_sample':False,'batch_size':1,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
         self.last={}
@@ -97,6 +98,8 @@ def main():
             result=read(path) if path.exists() else evaluate(engine,rows['dev'],variant['text'],512,path,examples)
             results.append((variant,result))
         # Predeclared tie-break: accuracy, fewer fallbacks, fewer input tokens, prompt order.
+        if all(all(r.get('note',{}).get('fallback',False) for r in result['records']) for _,result in results):
+            raise RuntimeError('All prompts produced only fallbacks; preserve study and do not test.')
         chosen,max_result=max(results,key=lambda vr:(vr[1]['metrics']['accuracy'],-sum(r.get('note',{}).get('fallback',False) for r in vr[1]['records']),-vr[1]['mean_input_tokens']))
         examples=[(open_image(next(x for x in rows['exemplars'] if x['image_id']==ex['image_id']),512),ex['note']) for ex in chosen.get('examples',[])]
         sizes=[]

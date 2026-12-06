@@ -1,0 +1,112 @@
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:   0%|          | 1/489 [00:00<02:30,  3.25it/s]Loading weights:  18%|█▊        | 87/489 [00:00<00:01, 270.32it/s]Loading weights:  28%|██▊       | 136/489 [00:00<00:01, 287.90it/s]Loading weights:  36%|███▌      | 177/489 [00:00<00:01, 286.10it/s]Loading weights:  44%|████▎     | 213/489 [00:00<00:00, 290.80it/s]Loading weights:  51%|█████     | 248/489 [00:00<00:00, 291.26it/s]Loading weights:  58%|█████▊    | 284/489 [00:01<00:00, 299.85it/s]Loading weights:  65%|██████▍   | 317/489 [00:01<00:00, 301.69it/s]Loading weights:  71%|███████▏  | 349/489 [00:01<00:00, 190.16it/s]Loading weights: 100%|██████████| 489/489 [00:01<00:00, 325.60it/s]
+dev_baseline 1 20 defective 4.82
+dev_baseline 2 20 defective 4.78
+dev_baseline 3 20 defective 4.74
+dev_baseline 4 20 defective 4.76
+dev_baseline 5 20 defective 4.75
+dev_baseline 6 20 defective 4.83
+dev_baseline 7 20 defective 4.58
+dev_baseline 8 20 defective 4.53
+dev_baseline 9 20 defective 5.04
+dev_baseline 10 20 defective 4.77
+dev_baseline 11 20 defective 4.61
+dev_baseline 12 20 defective 4.61
+dev_baseline 13 20 defective 4.61
+dev_baseline 14 20 good 4.31
+dev_baseline 15 20 defective 4.67
+dev_baseline 16 20 defective 4.5
+dev_baseline 17 20 defective 4.56
+dev_baseline 18 20 defective 4.59
+dev_baseline 19 20 good 4.79
+dev_baseline 20 20 defective 4.77
+dev_v1 1 20 defective 4.59
+dev_v1 2 20 defective 4.34
+dev_v1 3 20 defective 4.46
+dev_v1 4 20 defective 4.35
+dev_v1 5 20 defective 5.32
+dev_v1 6 20 defective 5.47
+dev_v1 7 20 defective 4.83
+dev_v1 8 20 defective 4.71
+dev_v1 9 20 defective 4.67
+dev_v1 10 20 defective 4.78
+dev_v1 11 20 defective 4.67
+dev_v1 12 20 defective 4.7
+dev_v1 13 20 defective 5.32
+dev_v1 14 20 defective 4.93
+dev_v1 15 20 defective 4.71
+dev_v1 16 20 defective 4.73
+dev_v1 17 20 defective 5.21
+dev_v1 18 20 defective 5.37
+dev_v1 19 20 defective 4.73
+dev_v1 20 20 defective 4.74
+dev_v2 1 20 defective 4.96
+dev_v2 2 20 defective 4.76
+dev_v2 3 20 defective 4.77
+dev_v2 4 20 defective 4.75
+dev_v2 5 20 defective 4.7
+dev_v2 6 20 defective 4.76
+dev_v2 7 20 defective 4.77
+dev_v2 8 20 defective 4.81
+dev_v2 9 20 defective 4.4
+dev_v2 10 20 defective 4.35
+dev_v2 11 20 defective 4.32
+dev_v2 12 20 defective 4.34
+dev_v2 13 20 defective 4.86
+dev_v2 14 20 defective 4.8
+dev_v2 15 20 defective 4.77
+dev_v2 16 20 defective 5.08
+dev_v2 17 20 defective 4.81
+dev_v2 18 20 defective 4.81
+dev_v2 19 20 defective 5.43
+dev_v2 20 20 defective 4.61
+dev_v3_fewshot 1 20 defective 16.48
+dev_v3_fewshot 2 20 defective 15.82
+dev_v3_fewshot 3 20 defective 15.74
+dev_v3_fewshot 4 20 defective 15.38
+dev_v3_fewshot 5 20 defective 15.38
+dev_v3_fewshot 6 20 defective 15.41
+dev_v3_fewshot 7 20 defective 15.36
+dev_v3_fewshot 8 20 defective 15.48
+dev_v3_fewshot 9 20 defective 15.6
+dev_v3_fewshot 10 20 defective 15.31
+dev_v3_fewshot 11 20 defective 15.48
+dev_v3_fewshot 12 20 defective 15.87
+dev_v3_fewshot 13 20 defective 15.39
+Traceback (most recent call last):
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 120, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 97, in main
+    result=read(path) if path.exists() else evaluate(engine,rows['dev'],variant['text'],512,path,examples)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 75, in evaluate
+    else:note=parse_note(engine.ask(image,prompt,examples=examples))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 61, in ask
+    with self.torch.inference_mode():out=self.model.generate(**inputs,max_new_tokens=max_new_tokens,do_sample=False)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 2941, in generate
+    model_kwargs = self._maybe_prepare_encoder_kwargs_for_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 1022, in _maybe_prepare_encoder_kwargs_for_generation
+    return self._prepare_multimodal_encoder_kwargs_for_generation(model_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 1092, in _prepare_multimodal_encoder_kwargs_for_generation
+    model_kwargs["mm_encoder_outputs"][modality] = encoder_fn(**encoder_kwargs)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/models/idefics3/modeling_idefics3.py", line 585, in get_image_features
+    f.reshape(-1, f.shape[-1]) for f in image_features.split(num_real_images_per_batch.tolist())
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
