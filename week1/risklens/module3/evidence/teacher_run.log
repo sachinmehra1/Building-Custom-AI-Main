@@ -4,3 +4,24 @@ T003 stop 9.1
 T004 stop 10.6
 T005 stop 8.4
 T006 stop 7.4
+T007 stop 8.7
+T008 stop 13.6
+Traceback (most recent call last):
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/prepare_teacher.py", line 40, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/prepare_teacher.py", line 38, in main
+    result=lm.call(RULES+'\n\n'+row['input']);record={**row,**result,'output':result['raw']}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module2/answering.py", line 27, in call
+    for result in self.stream_generate(self.model,self.tokenizer,rendered,max_tokens=384,sampler=self.sampler):parts.append(result.text);last=result
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_lm/generate.py", line 722, in <genexpr>
+    (token, logprobs, False) for token, logprobs in token_generator
+                                                    ^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_lm/generate.py", line 450, in generate_step
+    mx.eval([c.state for c in prompt_cache])
+KeyboardInterrupt

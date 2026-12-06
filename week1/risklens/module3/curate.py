@@ -11,7 +11,7 @@ from course_support import format_ok,freeze_record
 def main():
  torch.set_num_threads(1)
  from sentence_transformers import SentenceTransformer
- raw=[json.loads(s) for s in (E/'teacher_raw_v1.jsonl').read_text().splitlines()];assert len(raw)>=150
+ raw=[json.loads(s) for s in (E/'teacher_raw_v2.jsonl').read_text().splitlines()];assert len(raw)>=150
  removed=[];valid=[]
  for r in raw:
   reason=None
@@ -34,7 +34,7 @@ def main():
  assert len(kept)>=45,'Insufficient diverse rows; preserve run and generate new data version'
  order=kept.copy();random.Random(42).shuffle(order)
  test=order[:25];val=order[25:35];candidates=order[35:]
- freeze_record(E/'test_frozen_v1.json',{'rows':[valid[i] for i in test],'seed':42,'selection':'seeded shuffle after documented quality/dedup, before training','raw_sha256':hashlib.sha256((E/'teacher_raw_v1.jsonl').read_bytes()).hexdigest()})
+ freeze_record(E/'test_frozen_v1.json',{'rows':[valid[i] for i in test],'seed':42,'selection':'seeded shuffle after documented quality/dedup, before training','raw_sha256':hashlib.sha256((E/'teacher_raw_v2.jsonl').read_bytes()).hexdigest()})
  train=[];neighbors=[]
  for i in candidates:
   s=vectors[test]@vectors[i];j=int(s.argmax());value=float(s[j]);neighbors.append({'train_id':valid[i]['id'],'test_id':valid[test[j]]['id'],'cosine':value})
