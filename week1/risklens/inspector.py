@@ -11,10 +11,14 @@ def parse_note(raw):
         if not isinstance(note,dict): raise ValueError('not an object')
         if not {'verdict','defect_type','description'} <= note.keys(): raise ValueError('missing fields')
         if note['verdict'] not in ('GOOD','DEFECTIVE'): raise ValueError('invalid verdict')
+        normalizations=[]
+        if note['verdict']=='GOOD' and note['defect_type']=='null':
+            note['defect_type']=None
+            normalizations.append('Converted literal string null to JSON null for GOOD verdict')
         if not isinstance(note['description'],str) or not note['description'].strip(): raise ValueError('empty description')
         if note['verdict']=='DEFECTIVE' and (not isinstance(note['defect_type'],str) or not note['defect_type'].strip()): raise ValueError('missing defect type')
         if note['verdict']=='GOOD' and note['defect_type'] is not None: raise ValueError('GOOD requires null defect type')
-        return {k:note[k] for k in ('verdict','defect_type','description')} | {'fallback':False,'raw':raw}
+        return {k:note[k] for k in ('verdict','defect_type','description')} | {'fallback':False,'raw':raw,'normalizations':normalizations}
     except (ValueError,TypeError,AttributeError) as error:
         return {'verdict':'DEFECTIVE','defect_type':'unverified_requires_review','description':'Model response could not be validated; manual visual inspection required. No defect is confirmed.','fallback':True,'parse_error':str(error),'raw':raw}
 

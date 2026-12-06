@@ -37,6 +37,7 @@ class Engine:
         from mlx_vlm import load,generate
         from mlx_vlm.utils import prepare_inputs,should_add_special_tokens
         self.mx=mx;self.generate=generate;self.prepare_inputs=prepare_inputs;self.should_add_special_tokens=should_add_special_tokens
+        mx.set_default_device(mx.gpu)
         mx.random.seed(42)
         mx.set_memory_limit(5*1024**3);mx.set_cache_limit(256*1024**2)
         self.identity=read(E/'model_identity.json')
@@ -45,7 +46,7 @@ class Engine:
         self.config=read(path/'config.json')
         self.model,self.processor=load(str(path))
         self.device='Apple Metal via MLX'
-        self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'seed':42,'runtime':'mlx-vlm','quantization':self.config.get('quantization',self.config.get('quantization_config')),'versions':{p:version(p) for p in ['mlx','mlx-vlm','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'temperature':0.0,'batch_size':1,'memory_limit_bytes':5*1024**3,'cache_limit_bytes':256*1024**2,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
+        self.env={'platform':platform.platform(),'python':platform.python_version(),'machine':platform.machine(),'device':self.device,'seed':42,'runtime':'mlx-vlm','quantization':self.config.get('quantization',self.config.get('quantization_config')),'versions':{p:version(p) for p in ['mlx','mlx-vlm','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'temperature':0.0,'batch_size':1,'memory_limit_bytes':5*1024**3,'cache_limit_bytes':256*1024**2,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
         self.last={}
     def sync(self):self.mx.synchronize()
     def ask(self,image,question,max_new_tokens=128,examples=None):

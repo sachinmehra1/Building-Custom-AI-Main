@@ -28,3 +28,10 @@ def test_invalid_rows_not_dropped():
 def test_frozen_record_rejects_change(tmp_path):
     p=tmp_path/'freeze.json'; freeze_record(p,{'ids':[1,2]})
     with pytest.raises(ValueError):freeze_record(p,{'ids':[2,3]})
+
+
+def test_observed_string_null_normalization():
+    raw='{"verdict":"GOOD","defect_type":"null","description":"Continuous rim."}'
+    note=parse_note(raw)
+    assert note["verdict"]=="GOOD" and note["defect_type"] is None
+    assert not note["fallback"] and note["normalizations"] and note["raw"]==raw

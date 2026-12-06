@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-06T09:39:55.225459+00:00",
+  "status": "development_rejected_before_test",
+  "reason": "Few-shot prompt produced valid JSON but predicted GOOD for all 20 development rows, missing all 10 defective images. Finished 256/512 experiments also missed every defect. Stopped incomplete1024 arm; preserve its actual rows without aggregate claims. Try newer same-size VLM, not the frozen test.",
+  "test_exposed": false,
+  "partial_resolution_1024_rows": 9
+}

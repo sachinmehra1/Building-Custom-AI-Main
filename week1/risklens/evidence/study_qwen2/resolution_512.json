@@ -1,0 +1,1347 @@
+{
+  "started_utc": "2026-12-06T09:31:28.776069+00:00",
+  "finished_utc": "2026-12-06T09:34:20.346593+00:00",
+  "prompt": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+  "longest_edge": 512,
+  "baseline": false,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "Apple Metal via MLX",
+    "seed": 42,
+    "runtime": "mlx-vlm",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-vlm": "0.8.3",
+      "transformers": "5.26.0",
+      "pillow": "13.0.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "processor": {
+      "patch_size": 14,
+      "temporal_patch_size": 2,
+      "merge_size": 2,
+      "min_pixels": 3136,
+      "max_pixels": 12845056,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "Qwen3VLImageProcessor"
+    },
+    "model": {
+      "model_id": "mlx-community/Qwen2-VL-2B-Instruct-4bit",
+      "revision": "01af461cdb9574acc09084a0ef94e216e142b085",
+      "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+      "quantization": "4-bit community conversion; inspect config.json for group size and quantized layers",
+      "license": "apache-2.0",
+      "runtime": "mlx-vlm",
+      "rationale": "The official 2.2B SmolVLM2 failed to load within the 8 GB host memory. Use a small quantized VLM with the Mac-native runtime; evaluate baseline and final with this identical checkpoint. No task-specific training."
+    },
+    "temperature": 0.0,
+    "batch_size": 1,
+    "memory_limit_bytes": 5368709120,
+    "cache_limit_bytes": 268435456,
+    "hourly_price_usd": 0.0,
+    "price_assumption": "Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate."
+  },
+  "records": [
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+      "path": "data/images/train/bottle/good/111.png",
+      "truth": "good",
+      "seconds": 8.037779416001285,
+      "recorded_utc": "2026-12-06T09:31:36.814092+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+      "path": "data/images/train/bottle/good/140.png",
+      "truth": "good",
+      "seconds": 7.924793750004028,
+      "recorded_utc": "2026-12-06T09:31:44.740178+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+      "path": "data/images/train/bottle/good/152.png",
+      "truth": "good",
+      "seconds": 7.98615941600292,
+      "recorded_utc": "2026-12-06T09:31:52.726877+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+      "path": "data/images/train/bottle/good/015.png",
+      "truth": "good",
+      "seconds": 8.00200875000155,
+      "recorded_utc": "2026-12-06T09:32:00.730657+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+      "path": "data/images/train/bottle/good/045.png",
+      "truth": "good",
+      "seconds": 8.294155083989608,
+      "recorded_utc": "2026-12-06T09:32:09.025296+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+      "path": "data/images/train/bottle/good/182.png",
+      "truth": "good",
+      "seconds": 8.411647125001764,
+      "recorded_utc": "2026-12-06T09:32:17.438472+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+      "path": "data/images/train/bottle/good/002.png",
+      "truth": "good",
+      "seconds": 8.548258625000017,
+      "recorded_utc": "2026-12-06T09:32:25.987254+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+      "path": "data/images/train/bottle/good/187.png",
+      "truth": "good",
+      "seconds": 8.707547833007993,
+      "recorded_utc": "2026-12-06T09:32:34.696084+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+      "path": "data/images/train/bottle/good/030.png",
+      "truth": "good",
+      "seconds": 8.500583832996199,
+      "recorded_utc": "2026-12-06T09:32:43.197237+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+      "path": "data/images/train/bottle/good/169.png",
+      "truth": "good",
+      "seconds": 8.498993041997892,
+      "recorded_utc": "2026-12-06T09:32:51.696985+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+      "path": "data/images/test/bottle/broken_small/000.png",
+      "truth": "defective",
+      "seconds": 8.650940791994799,
+      "recorded_utc": "2026-12-06T09:33:00.348694+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+      "path": "data/images/test/bottle/contamination/015.png",
+      "truth": "defective",
+      "seconds": 8.60744908300694,
+      "recorded_utc": "2026-12-06T09:33:08.956810+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+      "path": "data/images/test/bottle/contamination/004.png",
+      "truth": "defective",
+      "seconds": 8.466495415996178,
+      "recorded_utc": "2026-12-06T09:33:17.423684+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+      "path": "data/images/test/bottle/broken_small/004.png",
+      "truth": "defective",
+      "seconds": 8.85879537499568,
+      "recorded_utc": "2026-12-06T09:33:26.283243+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+      "path": "data/images/test/bottle/broken_small/018.png",
+      "truth": "defective",
+      "seconds": 8.705503790988587,
+      "recorded_utc": "2026-12-06T09:33:34.989829+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+      "path": "data/images/test/bottle/broken_large/011.png",
+      "truth": "defective",
+      "seconds": 8.592687790995114,
+      "recorded_utc": "2026-12-06T09:33:43.584510+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+      "path": "data/images/test/bottle/contamination/011.png",
+      "truth": "defective",
+      "seconds": 9.006340082996758,
+      "recorded_utc": "2026-12-06T09:33:52.591380+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+      "path": "data/images/test/bottle/contamination/001.png",
+      "truth": "defective",
+      "seconds": 8.301394166992395,
+      "recorded_utc": "2026-12-06T09:34:00.894134+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+      "path": "data/images/test/bottle/broken_small/009.png",
+      "truth": "defective",
+      "seconds": 9.414963791001355,
+      "recorded_utc": "2026-12-06T09:34:10.310985+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular bottle rim is continuous and the center is dark and open.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}"
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}",
+      "input_tokens": 1617,
+      "reported_prompt_tokens": 1617,
+      "image_token_count": 972,
+      "output_tokens": 34,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1617
+        ],
+        "input_ids": [
+          1,
+          1617
+        ],
+        "pixel_values": [
+          3888,
+          1176
+        ],
+        "image_grid_thw": [
+          3,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ],
+        [
+          1,
+          36,
+          36
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.196895358,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular bottle rim is continuous and the center is dark and open.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A small jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+      "path": "data/images/test/bottle/contamination/005.png",
+      "truth": "defective",
+      "seconds": 7.618413333999342,
+      "recorded_utc": "2026-12-06T09:34:20.343839+00:00"
+    }
+  ],
+  "metrics": {
+    "n": 20,
+    "accuracy": 0.5,
+    "defect_precision": 0.0,
+    "defect_recall": 0.0,
+    "defect_f1": 0.0,
+    "invalid_count": 0,
+    "confusion_rows_good_defective_columns_good_defective_invalid": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0
+      ]
+    ]
+  },
+  "mean_seconds_per_image": 8.45674552484852,
+  "mean_input_tokens": 1617,
+  "estimated_cost_per_1000_usd": 0.0
+}

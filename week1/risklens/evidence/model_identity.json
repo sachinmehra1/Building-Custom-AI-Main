@@ -1,9 +1,9 @@
 {
-  "model_id": "mlx-community/Qwen2-VL-2B-Instruct-4bit",
-  "revision": "01af461cdb9574acc09084a0ef94e216e142b085",
-  "base_model": "Qwen/Qwen2-VL-2B-Instruct",
-  "quantization": "4-bit community conversion; inspect config.json for group size and quantized layers",
+  "model_id": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+  "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "quantization": "4-bit affine, group size 64; community conversion",
   "license": "apache-2.0",
   "runtime": "mlx-vlm",
-  "rationale": "The official 2.2B SmolVLM2 failed to load within the 8 GB host memory. Use a small quantized VLM with the Mac-native runtime; evaluate baseline and final with this identical checkpoint. No task-specific training."
+  "rationale": "Qwen2-VL development study produced usable JSON but missed all defective cases in its few-shot arm. Try a newer same-size quantized VLM within the demonstrated memory budget. Selection uses development only; test remains unopened."
 }

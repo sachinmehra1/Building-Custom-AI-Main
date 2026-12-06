@@ -1,0 +1,54 @@
+{
+  "split_commit": "38384e4",
+  "sizes": [
+    256,
+    512,
+    1024
+  ],
+  "base_resolution": 512,
+  "selection_rule": "Choose prompt by highest dev accuracy, then fewest fallbacks, then fewest input tokens, then original prompt order. Choose resolution by highest dev accuracy, then lowest mean seconds/image. Reject all-fallback studies; no test score until useful structured notes exist.",
+  "timing": "One warmup on reserved exemplar. Batch size 1; synchronize accelerator before/after each call. Include image load/resize, processor, generation, decoding and validation; exclude model download/loading. One measured pass per arm; no timing significance claim.",
+  "price_assumption": {
+    "usd_per_hour": 0.0,
+    "reason": "Existing local Mac, zero additional cloud rental; excludes electricity, depreciation and labor."
+  },
+  "prompts": [
+    {
+      "id": "v1",
+      "text": "Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "reason": "Establish explicit structured-output baseline, fixing empty descriptions and substring parsing."
+    },
+    {
+      "id": "v2",
+      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "reason": "Add bottle-domain defect checklist and distinguish highlights from physical damage."
+    },
+    {
+      "id": "v3_fewshot",
+      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "reason": "Test whether two disjoint visual examples clarify a good rim versus a chipped rim; measure added input tokens.",
+      "examples": [
+        {
+          "image_id": "5b3e08e272435d565a937da09c48d82793e0f496bb147461466825005b3b9883",
+          "note": {
+            "verdict": "GOOD",
+            "defect_type": null,
+            "description": "The circular bottle rim is continuous and the center is dark and open."
+          }
+        },
+        {
+          "image_id": "9e9a77737b6e2cb27e9bd0aee9fc3995d1b4d1f5c09502a3f4415c891917c8e7",
+          "note": {
+            "verdict": "DEFECTIVE",
+            "defect_type": "chipped rim",
+            "description": "A small jagged bright chip interrupts the upper inner rim."
+          }
+        }
+      ]
+    }
+  ],
+  "study": "Quantized Qwen2-VL-2B MLX development follow-up; same frozen data, test unopened.",
+  "supersedes": "study_official_oom/experiment_plan.json",
+  "processor_reason": "Qwen2-VL smart-resize under its processor configuration; source longest-edge 256/512/1024. Record actual grid and pixel tensor shapes, image tokens, and total tokens. Examples fixed at512.",
+  "runtime": "mlx-vlm, 4-bit checkpoint, greedy temperature=0"
+}

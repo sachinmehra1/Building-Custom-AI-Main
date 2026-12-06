@@ -15,17 +15,17 @@
   "prompts": [
     {
       "id": "v1",
-      "text": "Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "text": "Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".",
       "reason": "Establish explicit structured-output baseline, fixing empty descriptions and substring parsing."
     },
     {
       "id": "v2",
-      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".",
       "reason": "Add bottle-domain defect checklist and distinguish highlights from physical damage."
     },
     {
       "id": "v3_fewshot",
-      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image.",
+      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".",
       "reason": "Test whether two disjoint visual examples clarify a good rim versus a chipped rim; measure added input tokens.",
       "examples": [
         {
@@ -47,8 +47,8 @@
       ]
     }
   ],
-  "study": "Quantized Qwen2-VL-2B MLX development follow-up; same frozen data, test unopened.",
-  "supersedes": "study_official_oom/experiment_plan.json",
-  "processor_reason": "Qwen2-VL smart-resize under its processor configuration; source longest-edge 256/512/1024. Record actual grid and pixel tensor shapes, image tokens, and total tokens. Examples fixed at512.",
+  "study": "Qwen3-VL-2B 4-bit follow-up on unchanged frozen data",
+  "supersedes": "study_qwen2/experiment_plan.json",
+  "processor_reason": "Qwen3-VL smart resize; record actual image grid, processor tensors and token counts at source sizes256/512/1024.",
   "runtime": "mlx-vlm, 4-bit checkpoint, greedy temperature=0"
 }

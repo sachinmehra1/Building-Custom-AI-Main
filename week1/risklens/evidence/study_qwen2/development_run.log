@@ -1,0 +1,157 @@
+dev_baseline 1 20 defective 2.77
+dev_baseline 2 20 defective 2.81
+dev_baseline 3 20 defective 2.78
+dev_baseline 4 20 defective 2.77
+dev_baseline 5 20 defective 2.78
+dev_baseline 6 20 defective 2.8
+dev_baseline 7 20 defective 2.76
+dev_baseline 8 20 defective 2.78
+dev_baseline 9 20 defective 2.85
+dev_baseline 10 20 defective 2.75
+dev_baseline 11 20 defective 2.81
+dev_baseline 12 20 defective 2.77
+dev_baseline 13 20 defective 2.78
+dev_baseline 14 20 defective 2.8
+dev_baseline 15 20 defective 2.75
+dev_baseline 16 20 defective 2.84
+dev_baseline 17 20 good 2.83
+dev_baseline 18 20 defective 2.78
+dev_baseline 19 20 good 2.79
+dev_baseline 20 20 good 2.82
+dev_v1 1 20 good 3.15
+dev_v1 2 20 good 3.12
+dev_v1 3 20 good 3.1
+dev_v1 4 20 defective 3.11
+dev_v1 5 20 defective 3.16
+dev_v1 6 20 good 3.09
+dev_v1 7 20 defective 3.1
+dev_v1 8 20 defective 3.05
+dev_v1 9 20 defective 3.12
+dev_v1 10 20 good 3.07
+dev_v1 11 20 good 3.1
+dev_v1 12 20 good 3.05
+dev_v1 13 20 good 2.97
+dev_v1 14 20 good 3.2
+dev_v1 15 20 good 3.09
+dev_v1 16 20 good 3.06
+dev_v1 17 20 defective 3.07
+dev_v1 18 20 good 3.17
+dev_v1 19 20 good 3.03
+dev_v1 20 20 good 3.15
+dev_v2 1 20 defective 3.47
+dev_v2 2 20 defective 3.55
+dev_v2 3 20 defective 3.43
+dev_v2 4 20 defective 3.41
+dev_v2 5 20 defective 3.4
+dev_v2 6 20 defective 3.4
+dev_v2 7 20 defective 3.42
+dev_v2 8 20 defective 3.38
+dev_v2 9 20 defective 3.38
+dev_v2 10 20 defective 3.5
+dev_v2 11 20 defective 3.38
+dev_v2 12 20 defective 3.4
+dev_v2 13 20 defective 3.38
+dev_v2 14 20 defective 3.44
+dev_v2 15 20 defective 3.41
+dev_v2 16 20 defective 3.36
+dev_v2 17 20 defective 3.42
+dev_v2 18 20 defective 3.44
+dev_v2 19 20 defective 3.47
+dev_v2 20 20 defective 3.47
+dev_v3_fewshot 1 20 good 8.78
+dev_v3_fewshot 2 20 good 8.57
+dev_v3_fewshot 3 20 good 8.7
+dev_v3_fewshot 4 20 good 8.76
+dev_v3_fewshot 5 20 good 7.59
+dev_v3_fewshot 6 20 good 28.11
+dev_v3_fewshot 7 20 good 18.89
+dev_v3_fewshot 8 20 good 7.34
+dev_v3_fewshot 9 20 good 7.28
+dev_v3_fewshot 10 20 good 7.27
+dev_v3_fewshot 11 20 good 7.28
+dev_v3_fewshot 12 20 good 7.27
+dev_v3_fewshot 13 20 good 7.27
+dev_v3_fewshot 14 20 good 7.86
+dev_v3_fewshot 15 20 good 7.3
+dev_v3_fewshot 16 20 good 7.28
+dev_v3_fewshot 17 20 good 7.27
+dev_v3_fewshot 18 20 good 7.26
+dev_v3_fewshot 19 20 good 7.27
+dev_v3_fewshot 20 20 good 7.27
+resolution_256 1 20 good 5.91
+resolution_256 2 20 good 5.84
+resolution_256 3 20 good 5.83
+resolution_256 4 20 good 5.83
+resolution_256 5 20 good 5.83
+resolution_256 6 20 good 5.83
+resolution_256 7 20 good 5.83
+resolution_256 8 20 good 5.83
+resolution_256 9 20 good 6.75
+resolution_256 10 20 good 6.79
+resolution_256 11 20 good 6.78
+resolution_256 12 20 good 6.76
+resolution_256 13 20 good 6.72
+resolution_256 14 20 good 6.67
+resolution_256 15 20 good 6.44
+resolution_256 16 20 good 6.5
+resolution_256 17 20 good 6.74
+resolution_256 18 20 good 6.63
+resolution_256 19 20 good 6.49
+resolution_256 20 20 good 6.39
+resolution_512 1 20 good 8.04
+resolution_512 2 20 good 7.92
+resolution_512 3 20 good 7.99
+resolution_512 4 20 good 8.0
+resolution_512 5 20 good 8.29
+resolution_512 6 20 good 8.41
+resolution_512 7 20 good 8.55
+resolution_512 8 20 good 8.71
+resolution_512 9 20 good 8.5
+resolution_512 10 20 good 8.5
+resolution_512 11 20 good 8.65
+resolution_512 12 20 good 8.61
+resolution_512 13 20 good 8.47
+resolution_512 14 20 good 8.86
+resolution_512 15 20 good 8.71
+resolution_512 16 20 good 8.59
+resolution_512 17 20 good 9.01
+resolution_512 18 20 good 8.3
+resolution_512 19 20 good 9.41
+resolution_512 20 20 good 7.62
+resolution_1024 1 20 good 15.24
+resolution_1024 2 20 good 12.63
+resolution_1024 3 20 good 12.83
+resolution_1024 4 20 good 14.74
+resolution_1024 5 20 good 15.02
+resolution_1024 6 20 good 14.64
+resolution_1024 7 20 good 14.69
+resolution_1024 8 20 good 14.65
+resolution_1024 9 20 good 14.73
+Traceback (most recent call last):
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 127, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 112, in main
+    res=read(path) if path.exists() else evaluate(engine,rows['dev'],chosen['text'],size,path,examples)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 80, in evaluate
+    else:note=parse_note(engine.ask(image,prompt,examples=examples))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 65, in ask
+    out=self.generate(self.model,self.processor,formatted,input_ids=inputs['input_ids'],pixel_values=inputs.get('pixel_values'),mask=inputs.get('attention_mask'),**data,max_tokens=max_new_tokens,temperature=0.0,verbose=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_vlm/generate/dispatch.py", line 1324, in generate
+    for response in stream_generate(
+                    ^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_vlm/_generation_stream.py", line 18, in generate
+    value = next(iterator)
+            ^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_vlm/generate/dispatch.py", line 1150, in stream_generate
+    for n, (token, logprobs) in enumerate(gen):
+                                ^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_vlm/_generation_stream.py", line 18, in generate
+    value = next(iterator)
+            ^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/mlx_vlm/generate/ar.py", line 564, in generate_step
+    mx.async_eval(next_y, next_logprobs)
+KeyboardInterrupt
