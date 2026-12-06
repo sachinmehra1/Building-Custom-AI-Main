@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-06T10:47:31.139794+00:00",
+  "sha256": "f769cce7eb5bcb58185958b1f5959b767107cbf16cb5494d61f45792962297be",
+  "payload": {
+    "reason": "Initial answerable-question outputs omitted source citations despite instructions; citation guard rejected useful answers. Fix the interface by asking for exact evidence spans with IDs and rendering verified quotations.",
+    "based_on": "First 13 gold rows of answers_v1 observed; no unsupported answer outputs inspected to design revision.",
+    "changes": "Output format and postvalidation only. Same model, retrieval, corpus, gold, five unsupported questions, greedy decoding and max 384 output tokens. Preserve v1 fully.",
+    "limitation": "This is an iterative benchmark, not an untouched generation test. Exact spans ensure provenance but do not guarantee full relevance or preserve all omitted conditions. Report refusal fallbacks and missing answer parts.",
+    "implementation_sha256": "0befd6923d5c20956969211d3f80619b9cc3b36e8beb44a927aabbb83b7a638e"
+  }
+}
