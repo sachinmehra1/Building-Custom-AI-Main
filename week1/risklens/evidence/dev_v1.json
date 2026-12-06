@@ -1,0 +1,1169 @@
+{
+  "started_utc": "2026-12-06T09:45:27.594459+00:00",
+  "finished_utc": "2026-12-06T09:46:29.155419+00:00",
+  "prompt": "Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".",
+  "longest_edge": 512,
+  "baseline": false,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.14",
+    "machine": "arm64",
+    "device": "Apple Metal via MLX",
+    "seed": 42,
+    "runtime": "mlx-vlm",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-vlm": "0.8.3",
+      "transformers": "5.26.0",
+      "pillow": "13.0.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "processor": {
+      "patch_size": 16,
+      "temporal_patch_size": 2,
+      "merge_size": 2,
+      "min_pixels": 65536,
+      "max_pixels": 16777216,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "Qwen3VLImageProcessor"
+    },
+    "model": {
+      "model_id": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+      "quantization": "4-bit affine, group size 64; community conversion",
+      "license": "apache-2.0",
+      "runtime": "mlx-vlm",
+      "rationale": "Qwen2-VL development study produced usable JSON but missed all defective cases in its few-shot arm. Try a newer same-size quantized VLM within the demonstrated memory budget. Selection uses development only; test remains unopened."
+    },
+    "temperature": 0.0,
+    "batch_size": 1,
+    "memory_limit_bytes": 5368709120,
+    "cache_limit_bytes": 268435456,
+    "hourly_price_usd": 0.0,
+    "price_assumption": "Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate."
+  },
+  "records": [
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a glass container, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a glass container, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a glass container, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 45,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.392882826,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+      "path": "data/images/train/bottle/good/111.png",
+      "truth": "good",
+      "seconds": 2.8828586250019725,
+      "recorded_utc": "2026-12-06T09:45:30.477593+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a glass container, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a glass container, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a glass container, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 45,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+      "path": "data/images/train/bottle/good/140.png",
+      "truth": "good",
+      "seconds": 2.8103667919931468,
+      "recorded_utc": "2026-12-06T09:45:33.288676+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 48,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+      "path": "data/images/train/bottle/good/152.png",
+      "truth": "good",
+      "seconds": 2.8252508750010747,
+      "recorded_utc": "2026-12-06T09:45:36.114339+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 48,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+      "path": "data/images/train/bottle/good/015.png",
+      "truth": "good",
+      "seconds": 2.9165624160086736,
+      "recorded_utc": "2026-12-06T09:45:39.031436+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark liquid in a bottle, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark liquid in a bottle, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 44,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+      "path": "data/images/train/bottle/good/045.png",
+      "truth": "good",
+      "seconds": 2.8285836249997374,
+      "recorded_utc": "2026-12-06T09:45:41.860472+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up of a dark, circular object with a glossy, reflective surface and a metallic rim, but no visible defects are present.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a dark, circular object with a glossy, reflective surface and a metallic rim, but no visible defects are present.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a dark, circular object with a glossy, reflective surface and a metallic rim, but no visible defects are present.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 54,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+      "path": "data/images/train/bottle/good/182.png",
+      "truth": "good",
+      "seconds": 3.1298060000117403,
+      "recorded_utc": "2026-12-06T09:45:44.990776+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 44,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+      "path": "data/images/train/bottle/good/002.png",
+      "truth": "good",
+      "seconds": 2.756775457994081,
+      "recorded_utc": "2026-12-06T09:45:47.748348+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The product is a close-up view of a dark, glossy liquid in a bottle, with a clear, circular opening and no visible defects.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy liquid in a bottle, with a clear, circular opening and no visible defects.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy liquid in a bottle, with a clear, circular opening and no visible defects.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 56,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+      "path": "data/images/train/bottle/good/187.png",
+      "truth": "good",
+      "seconds": 3.0902019580098568,
+      "recorded_utc": "2026-12-06T09:45:50.838980+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the edge, but no visible defects or flaws.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the edge, but no visible defects or flaws.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the edge, but no visible defects or flaws.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 67,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+      "path": "data/images/train/bottle/good/030.png",
+      "truth": "good",
+      "seconds": 3.3393861660006223,
+      "recorded_utc": "2026-12-06T09:45:54.179101+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a container, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a container, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a container, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 44,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+      "path": "data/images/train/bottle/good/169.png",
+      "truth": "good",
+      "seconds": 2.8092032919958,
+      "recorded_utc": "2026-12-06T09:45:56.988750+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the inner edge. There are no visible defects such as scratches, cracks, or blemishes.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the inner edge. There are no visible defects such as scratches, cracks, or blemishes.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, circular object with a glossy surface and a dark center, with a slight reflection of light on the inner edge. There are no visible defects such as scratches, cracks, or blemishes.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 73,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+      "path": "data/images/test/bottle/broken_small/000.png",
+      "truth": "defective",
+      "seconds": 3.5045397499925457,
+      "recorded_utc": "2026-12-06T09:46:00.493528+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The product is a close-up view of a dark, glossy liquid eyeliner in a small, round container with a visible cap and a distinct S-shaped logo on the inner surface.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy liquid eyeliner in a small, round container with a visible cap and a distinct S-shaped logo on the inner surface.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy liquid eyeliner in a small, round container with a visible cap and a distinct S-shaped logo on the inner surface.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 64,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+      "path": "data/images/test/bottle/contamination/015.png",
+      "truth": "defective",
+      "seconds": 3.3962876250006957,
+      "recorded_utc": "2026-12-06T09:46:03.890464+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 48,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+      "path": "data/images/test/bottle/contamination/004.png",
+      "truth": "defective",
+      "seconds": 2.9870637499989243,
+      "recorded_utc": "2026-12-06T09:46:06.877933+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up of a dark, circular object with a glossy surface and a reflective highlight on the right edge, but no visible defects are present.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a dark, circular object with a glossy surface and a reflective highlight on the right edge, but no visible defects are present.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a dark, circular object with a glossy surface and a reflective highlight on the right edge, but no visible defects are present.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 56,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+      "path": "data/images/test/bottle/broken_small/004.png",
+      "truth": "defective",
+      "seconds": 3.0777224999910686,
+      "recorded_utc": "2026-12-06T09:46:09.956405+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up view of a dark liquid in a glass container, with no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark liquid in a glass container, with no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark liquid in a glass container, with no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 45,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+      "path": "data/images/test/bottle/broken_small/018.png",
+      "truth": "defective",
+      "seconds": 2.771683208993636,
+      "recorded_utc": "2026-12-06T09:46:12.728268+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a top-down view of a dark liquid in a bottle, with no visible defects.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a top-down view of a dark liquid in a bottle, with no visible defects.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 48,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+      "path": "data/images/test/bottle/broken_large/011.png",
+      "truth": "defective",
+      "seconds": 2.953874917002395,
+      "recorded_utc": "2026-12-06T09:46:15.682939+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up of a bottle's cap, with a clear view of the center and the surrounding ring, but no visible defects such as cracks, chips, or scratches.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a bottle's cap, with a clear view of the center and the surrounding ring, but no visible defects such as cracks, chips, or scratches.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up of a bottle's cap, with a clear view of the center and the surrounding ring, but no visible defects such as cracks, chips, or scratches.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 65,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+      "path": "data/images/test/bottle/contamination/011.png",
+      "truth": "defective",
+      "seconds": 3.3606762919953326,
+      "recorded_utc": "2026-12-06T09:46:19.043999+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The product is a close-up view of a dark, glossy container with a circular opening, showing no visible defects.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy container with a circular opening, showing no visible defects.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, glossy container with a circular opening, showing no visible defects.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 47,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+      "path": "data/images/test/bottle/contamination/001.png",
+      "truth": "defective",
+      "seconds": 2.8409530829958385,
+      "recorded_utc": "2026-12-06T09:46:21.885742+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The product is a close-up view of a dark, circular object with a glossy surface and a small, reflective speck on the lower left edge.",
+        "fallback": false,
+        "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, circular object with a glossy surface and a small, reflective speck on the lower left edge.\"\n}\n```",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "```json\n{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The product is a close-up view of a dark, circular object with a glossy surface and a small, reflective speck on the lower left edge.\"\n}\n```",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 58,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+      "path": "data/images/test/bottle/broken_small/009.png",
+      "truth": "defective",
+      "seconds": 3.1253127500094706,
+      "recorded_utc": "2026-12-06T09:46:25.011338+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The image shows a close-up view of a dark, rounded object with a glossy surface, viewed from above. The object is encased in a dark, rounded container with a glossy surface, and the interior contains a small, irregular, light-colored object that appears to be a piece of fabric or a similar material. The background is white and clear, with no visible defects or flaws.",
+        "fallback": false,
+        "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, rounded object with a glossy surface, viewed from above. The object is encased in a dark, rounded container with a glossy surface, and the interior contains a small, irregular, light-colored object that appears to be a piece of fabric or a similar material. The background is white and clear, with no visible defects or flaws.\"\n}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\n  \"verdict\": \"GOOD\",\n  \"defect_type\": null,\n  \"description\": \"The image shows a close-up view of a dark, rounded object with a glossy surface, viewed from above. The object is encased in a dark, rounded container with a glossy surface, and the interior contains a small, irregular, light-colored object that appears to be a piece of fabric or a similar material. The background is white and clear, with no visible defects or flaws.\"\n}",
+      "input_tokens": 378,
+      "reported_prompt_tokens": 378,
+      "image_token_count": 256,
+      "output_tokens": 101,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          378
+        ],
+        "input_ids": [
+          1,
+          378
+        ],
+        "pixel_values": [
+          1024,
+          1536
+        ],
+        "image_grid_thw": [
+          1,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.39288292,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Inspect this product image for visible defects. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+      "path": "data/images/test/bottle/contamination/005.png",
+      "truth": "defective",
+      "seconds": 4.141474707997986,
+      "recorded_utc": "2026-12-06T09:46:29.153571+00:00"
+    }
+  ],
+  "metrics": {
+    "n": 20,
+    "accuracy": 0.5,
+    "defect_precision": 0.0,
+    "defect_recall": 0.0,
+    "defect_f1": 0.0,
+    "invalid_count": 0,
+    "confusion_rows_good_defective_columns_good_defective_invalid": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0
+      ]
+    ]
+  },
+  "mean_seconds_per_image": 3.07742918954973,
+  "mean_input_tokens": 378,
+  "estimated_cost_per_1000_usd": 0.0
+}

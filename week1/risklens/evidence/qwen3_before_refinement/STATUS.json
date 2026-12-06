@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-06T09:50:10.462939+00:00",
+  "status": "three_complete_prompt_runs_retained; resolution work interrupted for prompt refinement",
+  "test_exposed": false,
+  "original_plan": "experiment_plan.json",
+  "followup_plan": "../followup_prompt_plan.json"
+}
