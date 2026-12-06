@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "Actual false negative",
+    "path": "data/images/test/bottle/contamination/000.png",
+    "image_id": "d4f809fda428d5eb6c80ddabe920ec040e84ef033fa2bdceaf2addd6a13703e6",
+    "dataset_defect_category": "contamination",
+    "truth": "defective",
+    "final_prediction": "good",
+    "final_raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+    "final_note": {
+      "verdict": "GOOD",
+      "defect_type": null,
+      "description": "The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.",
+      "fallback": false,
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+      "normalizations": []
+    },
+    "baseline_prediction": "good",
+    "baseline_raw": "Based on the image provided, the object appears to be a small, dark container, possibly a bottle of eye makeup or a similar product. The image",
+    "visual_observation": "A broad irregular gray patch covers much of the left and lower interior. The outer rim remains circular, but the opening is not uniformly dark and unobstructed.",
+    "plausible_hypothesis": "The model may prioritize rim continuity and treat low-contrast interior contamination as a normal background or reflection. Its generic description directly omits the visible patch. The two examples show good and chipped rims, not contamination.",
+    "future_development_experiment_not_performed": "On a separate development set, test an explicit interior-obstruction check with diverse contamination examples; compare contamination recall and false positives before choosing a new model/prompt.",
+    "analysis_recorded_utc": "2026-12-06T10:19:27.522510+00:00",
+    "test_tuning_performed": false
+  },
+  {
+    "kind": "Actual false negative",
+    "path": "data/images/test/bottle/broken_large/018.png",
+    "image_id": "62b6bd034b0c9e737c15c7efa1f5edc9ec9fc2b5bd29584d7632ea3f877e91d7",
+    "dataset_defect_category": "broken_large",
+    "truth": "defective",
+    "final_prediction": "good",
+    "final_raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+    "final_note": {
+      "verdict": "GOOD",
+      "defect_type": null,
+      "description": "The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.",
+      "fallback": false,
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+      "normalizations": []
+    },
+    "baseline_prediction": "good",
+    "baseline_raw": "Based on a visual analysis of the image, the object appears to be a bottle of dark liquid, likely a cosmetic or food product. The bottle itself",
+    "visual_observation": "The inner lip has large jagged interruptions and bright fractured-looking sections at the top, left and lower edge. The outer rings remain roughly circular.",
+    "plausible_hypothesis": "The model may anchor on the intact outer silhouette and overgeneralize the instruction that highlights are normal. Reusing the same continuous-rim sentence despite visible interruptions suggests template bias, though these outputs cannot establish the internal cause.",
+    "future_development_experiment_not_performed": "Use new development images to compare explicit inner-lip versus outer-ring inspection and region crops; score large-break recall separately. Do not assume higher whole-image resolution helps: the measured 1024 cap performed worse.",
+    "analysis_recorded_utc": "2026-12-06T10:19:27.522744+00:00",
+    "test_tuning_performed": false
+  },
+  {
+    "kind": "Actual false negative",
+    "path": "data/images/test/bottle/broken_small/002.png",
+    "image_id": "9796543ebcd894bbfec27be777cb0a8378c1b25c42d2a75cbe567afaa38de7b1",
+    "dataset_defect_category": "broken_small",
+    "truth": "defective",
+    "final_prediction": "good",
+    "final_raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+    "final_note": {
+      "verdict": "GOOD",
+      "defect_type": null,
+      "description": "The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.",
+      "fallback": false,
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth shows a continuous circular rim and a dark, open center with no visible defects.\"}",
+      "normalizations": []
+    },
+    "baseline_prediction": "good",
+    "baseline_raw": "Based on a visual analysis of the image, the object appears to be a bottle, viewed from the top. The bottle is made of a dark,",
+    "visual_observation": "A localized irregular bright damaged-looking section interrupts the upper-right inner rim, around the 1\u20132 o\u2019clock position; most of the rim is smooth.",
+    "plausible_hypothesis": "A small localized defect may lose detail at the selected 256-pixel input and be dismissed as a specular reflection. This is a plausible explanation, not a measured ablation; the source image and dataset label support an actual false negative.",
+    "future_development_experiment_not_performed": "On new development images, compare localized rim crops or a two-stage review path for small defects, measuring recall and additional latency before adoption.",
+    "analysis_recorded_utc": "2026-12-06T10:19:27.522750+00:00",
+    "test_tuning_performed": false
+  }
+]

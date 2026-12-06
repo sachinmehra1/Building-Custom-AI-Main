@@ -61,6 +61,7 @@ print(python_inspect.getsource(parse_note))
 for fixture in ['not JSON', '{"verdict":"GOOD","defect_type":null,"description":"No defects found."}']:
     print('Software fixture:', fixture)
     print(parse_note(fixture))
+print('Actual public inspect(image) smoke check on reserved exemplar:', json.dumps(read('public_inspector_smoke.json'),indent=2))
 print((E/'software_tests.log').read_text())
 print('Earlier failed pilot:', (E/'study_500m_aborted/STATUS.json').read_text())
 print('Official-model load failure:', (E/'study_official_oom/STATUS.json').read_text())
@@ -88,7 +89,7 @@ for v in plan['prompts']:
     table.append(f"| {v['id']} | {r['metrics']['accuracy']:.1%} | {r['metrics']['defect_f1']:.3f} | {n} | {r['mean_input_tokens']:.0f} |")
 display(Markdown('\\n'.join(table)))''')
 md('''## D1.7 — Resolution and budget experiment
-The chosen prompt is measured at three longest-edge sizes on the same development images. Examples, if selected, stay at 512 pixels. Timing includes image I/O, resizing, preprocessing, generation and parsing; excludes downloads/loading; uses device synchronization and a reserved-image warmup. Single-pass differences may include thermal, cache and run-order effects.
+The chosen prompt is measured at three longest-edge caps on the same development images. The resize does not upscale: caps 256/512/1024 produce actual input dimensions 256×256, 512×512 and 900×900. The processor uses 16-pixel patches and a merge factor of 2; observed target grids are 16×16, 32×32 and 56×56 (896×896 after processor resizing). With two 512-pixel examples, total visual-token counts are 576, 768 and 1,296. Examples, if selected, stay at 512 pixels. Timing includes image I/O, resizing, preprocessing, generation and parsing; excludes downloads/loading; uses device synchronization and a reserved-image warmup. Single-pass differences may include thermal, cache and run-order effects.
 
 The price assumption is USD 0/hour **incremental cloud rental** on an existing local Mac. Electricity, depreciation and labor are excluded; this is not a claim of zero total economic cost.''')
 code('''table=['| Longest edge | Dev accuracy | Seconds/image | Input tokens | Incremental cloud USD/1,000 |','|---:|---:|---:|---:|---:|']

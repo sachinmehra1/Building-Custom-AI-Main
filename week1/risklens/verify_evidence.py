@@ -1,5 +1,5 @@
 """Validate saved evidence without performing or inventing model inference."""
-import json,hashlib
+import json,hashlib,statistics,math
 from pathlib import Path
 from course_support import stable_hash,inspection_metrics
 from inspector import parse_note
@@ -24,6 +24,10 @@ def verify():
         assert [r['truth'] for r in obj['records']]==[r['label'] for r in expected]
         assert obj['metrics']==inspection_metrics(obj['records'])
         assert all(r['seconds']>0 for r in obj['records'])
+        if path.with_suffix('.jsonl').exists():
+            assert [json.loads(line) for line in path.with_suffix('.jsonl').read_text().splitlines()]==obj['records']
+        assert math.isclose(obj['mean_seconds_per_image'],statistics.mean(r['seconds'] for r in obj['records']))
+        assert all(obj['started_utc']<=r['recorded_utc']<=obj['finished_utc'] for r in obj['records'])
         for row in obj['records']:
             if 'reported_prompt_tokens' in row:assert row['input_tokens']==row['reported_prompt_tokens']
         if path.parent==E:
@@ -43,6 +47,10 @@ def verify():
         assert s['payload']['plan_sha256']==stable_hash(load('experiment_plan.json'))
         for p,h in s['payload']['implementation_sha256'].items(): assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h
         for p in ['test_baseline.json','test_final.json']:
-            if (E/p).exists():assert load(p)['started_utc']>s['created_utc']
+            if (E/p).exists():
+                result=load(p)
+                assert result['started_utc']>s['created_utc']
+                assert result['longest_edge']==s['payload']['longest_edge']
+                assert result['prompt']==('Is this defective?' if p=='test_baseline.json' else s['payload']['prompt']['text'])
     print(json.dumps({'verified_split_counts':split['payload']['counts'],'verified_result_files':results,'test_f1_improvement':(load('test_final.json')['metrics']['defect_f1']>load('test_baseline.json')['metrics']['defect_f1']) if (E/'test_final.json').exists() else None},indent=2))
 if __name__=='__main__':verify()

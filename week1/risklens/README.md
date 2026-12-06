@@ -2,6 +2,10 @@
 
 This directory is the assessed D1.1–D1.7 project, based on the official course's migrated capstone starter. The original Week 1 teaching links are retained. The inherited baseline is preserved in `reference/inspect_v0.py` and the complete source starter in `reference/capstone_starter.ipynb`.
 
+## Completed Module 1 result
+
+Open [the executed continuing notebook](RiskLens_Module1.ipynb) and [dated milestone](MILESTONE.md). On the frozen 40-image test, defect F1 improved from **0.000 to 0.667** and accuracy from **45% to 75%**. The final inspector detected 10/20 defects with no false positives or parser fallbacks. Missing half of defects remains a material limitation; this is coursework evidence, not deployment validation. The official grader determines mastery.
+
 ## Evidence and chronology
 
 - `evidence/split_v1.json`: seed 42, exact source paths, pixel and file hashes, 40 test images (20/class), 20 development images (10/class), and 10 separate exemplars (5/class).
@@ -47,6 +51,16 @@ python experiment.py dev
 python experiment.py test
 python verify_evidence.py
 ```
+
+To regenerate the evidence-review notebook after installing the review dependencies:
+
+```bash
+python -m ipykernel install --user --name risklens-review
+python build_notebook.py
+python execute_notebook.py
+```
+
+The checked-in notebook already has the real replay outputs and can be read directly on GitHub. `build_notebook.py` clears those replay outputs by rebuilding; run `execute_notebook.py` afterward to restore them from the unchanged saved experiments. Neither command repeats test inference.
 
 `download_model.py` downloads only the recorded pinned checkpoint artifacts into ignored `model_cache/`. Images are included so reviewers can verify image identity and inspect errors. Downloads and model loading are excluded from measured per-image runtime; image I/O, resizing, preprocessing, generation, decoding and validation are included. Timings use accelerator synchronization and one untimed exemplar warmup. Single-pass timing comparisons are descriptive, not statistical claims.
 

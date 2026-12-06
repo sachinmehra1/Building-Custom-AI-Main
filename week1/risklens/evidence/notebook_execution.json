@@ -1,0 +1,7 @@
+{
+  "completed_utc": "2026-12-06T10:19:45.473624+00:00",
+  "execution_mode": "Saved-evidence replay and verification; no fresh test inference.",
+  "executed_code_cells": 10,
+  "embedded_images": 8,
+  "notebook_sha256": "257e0906b84f091752fe6961f23cdfb9b1d74dcd05e4270cec1a4d7f5c82b7ba"
+}

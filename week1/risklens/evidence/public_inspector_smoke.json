@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-12-06T10:19:18.988242+00:00",
+  "purpose": "Public inspect(image) integration smoke check, not evaluation or training.",
+  "image_id": "5b3e08e272435d565a937da09c48d82793e0f496bb147461466825005b3b9883",
+  "path": "data/images/train/bottle/good/044.png",
+  "note": {
+    "verdict": "GOOD",
+    "defect_type": null,
+    "description": "The bottle mouth features a continuous circular rim and a dark, open center, with no visible defects.",
+    "fallback": false,
+    "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The bottle mouth features a continuous circular rim and a dark, open center, with no visible defects.\"}",
+    "normalizations": []
+  }
+}
