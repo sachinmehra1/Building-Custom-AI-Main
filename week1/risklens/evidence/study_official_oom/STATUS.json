@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-06T08:49:15.897403+00:00",
+  "status": "model_load_failed_no_evaluation_rows",
+  "reason": "Official SmolVLM2-2.2B checkpoint exceeded available Apple GPU memory even after direct float16 loading. Earlier startup dependency and watermark errors were corrected before this OOM.",
+  "test_exposed": false,
+  "next_study": "Quantized Qwen2-VL-2B with MLX; same frozen image split, re-evaluate both arms."
+}

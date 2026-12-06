@@ -47,8 +47,8 @@
       ]
     }
   ],
-  "study": "Official 2.2B follow-up; same frozen dataset, no test exposure.",
-  "supersedes": "study_500m_aborted/experiment_plan.json",
-  "processor_longest_edge": 512,
-  "processor_reason": "Bound 2.2B runtime memory on 8 GB Mac; fixed internal 512-longest-edge budget in every arm. D1.7 still measures three source resize sizes and records actual processor tensors."
+  "study": "Quantized Qwen2-VL-2B MLX development follow-up; same frozen data, test unopened.",
+  "supersedes": "study_official_oom/experiment_plan.json",
+  "processor_reason": "Qwen2-VL smart-resize under its processor configuration; source longest-edge 256/512/1024. Record actual grid and pixel tensor shapes, image tokens, and total tokens. Examples fixed at512.",
+  "runtime": "mlx-vlm, 4-bit checkpoint, greedy temperature=0"
 }

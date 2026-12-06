@@ -1,6 +1,9 @@
 {
-  "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
-  "revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+  "model_id": "mlx-community/Qwen2-VL-2B-Instruct-4bit",
+  "revision": "01af461cdb9574acc09084a0ef94e216e142b085",
+  "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+  "quantization": "4-bit community conversion; inspect config.json for group size and quantized layers",
   "license": "apache-2.0",
-  "rationale": "Official course checkpoint. Separate development study motivated by observed JSON compliance and exemplar-copying failures of the 500M model; test set remains unopened."
+  "runtime": "mlx-vlm",
+  "rationale": "The official 2.2B SmolVLM2 failed to load within the 8 GB host memory. Use a small quantized VLM with the Mac-native runtime; evaluate baseline and final with this identical checkpoint. No task-specific training."
 }

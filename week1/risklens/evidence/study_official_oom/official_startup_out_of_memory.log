@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/657 [00:00<?, ?it/s]Loading weights:   0%|          | 1/657 [00:00<07:02,  1.55it/s]Loading weights:   1%|          | 7/657 [00:00<00:56, 11.42it/s]Loading weights:   2%|▏         | 12/657 [00:00<00:35, 18.07it/s]Loading weights:   3%|▎         | 18/657 [00:01<00:24, 26.52it/s]Loading weights:   4%|▎         | 23/657 [00:01<00:22, 28.70it/s]Loading weights:   4%|▍         | 29/657 [00:01<00:18, 34.11it/s]Loading weights:   5%|▌         | 34/657 [00:01<00:19, 31.90it/s]Loading weights:   7%|▋         | 47/657 [00:01<00:12, 47.47it/s]Loading weights:   8%|▊         | 53/657 [00:01<00:12, 48.31it/s]Loading weights:   9%|▉         | 61/657 [00:01<00:11, 52.68it/s]Loading weights:  10%|█         | 67/657 [00:01<00:10, 54.20it/s]Loading weights:  11%|█         | 73/657 [00:02<00:12, 45.66it/s]Loading weights:  12%|█▏        | 81/657 [00:02<00:12, 46.84it/s]Loading weights:  12%|█▏        | 81/657 [00:21<00:12, 46.84it/s]Loading weights:  13%|█▎        | 86/657 [00:47<05:14,  1.81it/s]
+Traceback (most recent call last):
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 124, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 89, in main
+    engine=Engine()
+           ^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/experiment.py", line 46, in __init__
+    self.model=AutoModelForImageTextToText.from_pretrained(self.identity['model_id'],dtype=self.dtype,device_map={'':self.device},attn_implementation='sdpa',**kw).eval()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 471, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4490, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4637, in _load_pretrained_model
+    loading_info, disk_offload_index = convert_and_load_state_dict_in_model(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/core_model_loading.py", line 1975, in convert_and_load_state_dict_in_model
+    realized_value = mapping.convert(
+                     ^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/core_model_loading.py", line 1177, in convert
+    collected_tensors = self.materialize_tensors()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/core_model_loading.py", line 1139, in materialize_tensors
+    tensors = [future.result() for future in tensors if future.result() is not None]
+                                                        ^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/Sachin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/core_model_loading.py", line 1488, in _job
+    return _materialize_copy(tensor, device, dtype)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/lib/python3.12/site-packages/transformers/core_model_loading.py", line 1466, in _materialize_copy
+    tensor = tensor.to(device=device, dtype=dtype)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: MPS command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). This error may have been asynchronously reported, so the stack trace below might be incorrect.

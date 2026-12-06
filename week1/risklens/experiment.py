@@ -33,36 +33,39 @@ def open_image(row,size):
 
 class Engine:
     def __init__(self):
-        import torch
-        from transformers import AutoProcessor,AutoModelForImageTextToText
-        self.torch=torch
-        torch.manual_seed(42)
+        import mlx.core as mx
+        from mlx_vlm import load,generate
+        from mlx_vlm.utils import prepare_inputs,should_add_special_tokens
+        self.mx=mx;self.generate=generate;self.prepare_inputs=prepare_inputs;self.should_add_special_tokens=should_add_special_tokens
+        mx.random.seed(42)
+        mx.set_memory_limit(5*1024**3);mx.set_cache_limit(256*1024**2)
         self.identity=read(E/'model_identity.json')
-        self.device='mps' if torch.backends.mps.is_available() else 'cuda' if torch.cuda.is_available() else 'cpu'
-        self.dtype=torch.float16 if self.device!='cpu' else torch.float32
-        kw={'revision':self.identity['revision'],'cache_dir':str(ROOT/'model_cache'),'local_files_only':True}
-        self.processor=AutoProcessor.from_pretrained(self.identity['model_id'],**kw)
-        self.processor.image_processor.size={'longest_edge':read(E/'experiment_plan.json')['processor_longest_edge']}
-        self.model=AutoModelForImageTextToText.from_pretrained(self.identity['model_id'],dtype=self.dtype,device_map={'':self.device},attn_implementation='sdpa',**kw).eval()
-        self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'dtype':str(self.dtype),'mps_high_watermark_ratio':os.environ.get('PYTORCH_MPS_HIGH_WATERMARK_RATIO','default'),'versions':{p:version(p) for p in ['torch','torchvision','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'do_sample':False,'batch_size':1,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
+        folder='models--'+self.identity['model_id'].replace('/','--')
+        path=ROOT/'model_cache'/folder/'snapshots'/self.identity['revision']
+        self.config=read(path/'config.json')
+        self.model,self.processor=load(str(path))
+        self.device='Apple Metal via MLX'
+        self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'seed':42,'runtime':'mlx-vlm','quantization':self.config.get('quantization',self.config.get('quantization_config')),'versions':{p:version(p) for p in ['mlx','mlx-vlm','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'temperature':0.0,'batch_size':1,'memory_limit_bytes':5*1024**3,'cache_limit_bytes':256*1024**2,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
         self.last={}
-    def sync(self):
-        if self.device=='mps':self.torch.mps.synchronize()
-        if self.device=='cuda':self.torch.cuda.synchronize()
+    def sync(self):self.mx.synchronize()
     def ask(self,image,question,max_new_tokens=128,examples=None):
-        msgs=[]
+        msgs=[];images=[]
         for im,note in examples or []:
-            msgs.extend([{'role':'user','content':[{'type':'image','image':im},{'type':'text','text':question}]},{'role':'assistant','content':[{'type':'text','text':json.dumps(note)}]}])
-        msgs.append({'role':'user','content':[{'type':'image','image':image},{'type':'text','text':question}]})
-        inputs=self.processor.apply_chat_template(msgs,add_generation_prompt=True,tokenize=True,return_dict=True,return_tensors='pt')
+            images.append(im)
+            msgs.extend([{'role':'user','content':[{'type':'image'},{'type':'text','text':question}]},{'role':'assistant','content':[{'type':'text','text':json.dumps(note)}]}])
+        images.append(image)
+        msgs.append({'role':'user','content':[{'type':'image'},{'type':'text','text':question}]})
+        formatted=self.processor.apply_chat_template(msgs,add_generation_prompt=True,tokenize=False)
+        inputs=self.prepare_inputs(self.processor,images=images,prompts=formatted,image_token_index=getattr(self.model.config,'image_token_index',None),add_special_tokens=self.should_add_special_tokens(self.model.config.model_type,self.processor))
         shapes={k:list(v.shape) for k,v in inputs.items() if hasattr(v,'shape')}
         length=int(inputs['input_ids'].shape[1])
-        image_token=getattr(self.model.config,'image_token_id',None)
-        visual=int((inputs['input_ids']==image_token).sum()) if image_token is not None else None
-        inputs={k:v.to(self.device,dtype=self.dtype) if v.is_floating_point() else v.to(self.device) for k,v in inputs.items()}
-        with self.torch.inference_mode():out=self.model.generate(**inputs,max_new_tokens=max_new_tokens,do_sample=False)
-        raw=self.processor.decode(out[0,length:],skip_special_tokens=True).strip()
-        self.last={'raw':raw,'input_tokens':length,'image_token_count':visual,'output_tokens':int(out.shape[1]-length),'processor_shapes':shapes,'resized_dimensions':list(image.size),'max_new_tokens':max_new_tokens}
+        image_token=self.config.get('image_token_id',self.config.get('image_token_index'))
+        visual=int(self.mx.sum(inputs['input_ids']==image_token).item()) if image_token is not None else None
+        data={k:v for k,v in inputs.items() if k not in ('input_ids','pixel_values','attention_mask')}
+        out=self.generate(self.model,self.processor,formatted,input_ids=inputs['input_ids'],pixel_values=inputs.get('pixel_values'),mask=inputs.get('attention_mask'),**data,max_tokens=max_new_tokens,temperature=0.0,verbose=False)
+        self.sync()
+        raw=out.text.strip()
+        self.last={'raw':raw,'input_tokens':length,'reported_prompt_tokens':out.prompt_tokens,'image_token_count':visual,'output_tokens':out.generation_tokens,'processor_shapes':shapes,'image_grid_thw':inputs['image_grid_thw'].tolist() if 'image_grid_thw' in inputs else None,'resized_dimensions':list(image.size),'max_new_tokens':max_new_tokens,'peak_memory_gb':out.peak_memory,'cached_tokens':out.cached_tokens,'rendered_prompt':formatted}
         return raw
 
 def evaluate(engine,rows,prompt,size,outpath,examples=None,baseline=False):
