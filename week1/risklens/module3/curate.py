@@ -13,9 +13,11 @@ def main():
  from sentence_transformers import SentenceTransformer
  raw=[json.loads(s) for s in (E/'teacher_raw_v2.jsonl').read_text().splitlines()];assert len(raw)>=150
  removed=[];valid=[]
+ audit=json.loads((E/'teacher_sample_audit.json').read_text());manual_reject=set(audit['reject_ids'])
  for r in raw:
   reason=None
-  if not format_ok(r['output']):reason='required report structure/severity invalid'
+  if r['id'] in manual_reject:reason='Codex-assisted source audit: '+audit['findings'][r['id']]
+  elif not format_ok(r['output']):reason='required report structure/severity invalid'
   elif r['finish_reason']!='stop':reason='generation truncated'
   elif not any(w in r['output'].lower() for w in ['not established','unknown','cannot','may','could','possible','unclear','insufficient','not confirmed','not determined']):reason='no explicit uncertainty marker: conservative review filter'
   if reason:removed.append({'id':r['id'],'stage':'quality','reason':reason})

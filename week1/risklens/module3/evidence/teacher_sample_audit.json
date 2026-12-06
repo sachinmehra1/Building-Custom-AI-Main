@@ -1,0 +1,41 @@
+{
+  "reviewer": "Codex-assisted source comparison, not independent human annotation",
+  "scope": "Early v2 sample before split/training; raw reports remain unchanged",
+  "sampled_ids": [
+    "T001",
+    "T002",
+    "T003",
+    "T010",
+    "T020",
+    "T030",
+    "T040",
+    "T050",
+    "T075",
+    "T019",
+    "T051",
+    "T029",
+    "T055"
+  ],
+  "reject_ids": [
+    "T040",
+    "T075",
+    "T019",
+    "T051"
+  ],
+  "findings": {
+    "T040": "Missed explicit physical corner dent and substituted a seller-response issue as the defect. Reject rather than edit teacher target.",
+    "T001": "No malfunction reported; uncertainty preserved.",
+    "T002": "Correctly retained initially broken unit and avoided invented product identity.",
+    "T003": "Taste adjustment is not established physical defect.",
+    "T010": "No malfunction reported; loses compatibility detail but relevant conservative report.",
+    "T020": "No malfunction reported; uncertainty retained.",
+    "T030": "No malfunction reported; avoids converting health-related consumer statements into advice.",
+    "T050": "Explicit SmartWasher identity correctly retained; performance statements attributed to consumer review. Recommended identity verification remains repetitive even when product is named; retain with limitation.",
+    "T075": "Review explicitly mentions spinner going off kilter and user holding it; report incorrectly says no mention of malfunction. Reject missed relevant concern without inventing a cause.",
+    "T019": "Misses the historical loud dryer screeching that the replacement resolved; the generated target says no malfunction reported.",
+    "T051": "Misattributes the positive report to refrigerator operation; source is a new ice maker and distinguishes an old failed one.",
+    "T029": "Correctly distinguishes prior refrigerator shelf cracking from current product; retain.",
+    "T055": "Conditional installation/leak warning is not proof of an actual current failure; retain, but qualification omission is a dataset limitation."
+  },
+  "limitations": "Unknown product identity targets are deliberately conservative but repetitive. Additional authored-product cases broaden scope; full dataset is not independently human verified."
+}
