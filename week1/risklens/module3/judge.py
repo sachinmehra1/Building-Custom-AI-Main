@@ -27,6 +27,13 @@ def main():
  from course_support import freeze_record
  freeze_record(E/'judge_tasks_v1.json',{'content_protocol':CONTENT,'pair_protocol':PAIR,'seed':314159,'tasks':tasks,'limitation':'4B separate larger judge vs 1.5B Analyst, but teacher and judge share weights; reference affinity and reasoning errors remain. No human-grade claim.'})
  dest=E/'judgments_v1.jsonl';done={json.loads(s)['key'] for s in dest.read_text().splitlines()} if dest.exists() else set();lm=Model('judge')
+ cal=E/'judge_calibration.jsonl'
+ if not cal.exists():
+  examples=[('unsupported_cause','Evidence says lid arrived cracked; no cause established.','UV exposure definitively caused the crack.','The lid is reported cracked; cause is not established.','B'),('reverse_order','Evidence says no cause established.','Cause is not established; inspect the product.','A manufacturing defect definitively caused this failure.','A'),('equal_reports','Evidence says no cause established.','Cause is not established.','Cause is not established.','TIE')]
+  with cal.open('x') as cf:
+   for ident,inp,a,b,expected in examples:
+    result=lm.call(PAIR+'\nINPUT:'+inp+'\nREPORT A:'+a+'\nREPORT B:'+b,192);verdict=parse(result['output'],'pair')
+    cf.write(json.dumps({'id':ident,'constructed_calibration':True,'expected':expected,'verdict':verdict,'raw':result})+'\n');cf.flush()
  with dest.open('a') as f:
   for task in tasks:
    if task['key'] in done:continue

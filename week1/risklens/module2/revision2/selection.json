@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-06T14:31:16.622301+00:00",
+  "sha256": "c23214dee7022cce264dd50ffdddb1a1bdf976505730e6172feeeaf125002702",
+  "payload": {
+    "method": "linked",
+    "improved": true,
+    "reason": "predeclared strict recall@4 comparison on same frozen v2 questions; original v1 remains unchanged"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-06T14:30:43.577239+00:00",
+  "sha256": "45433aa3256f4233b0848874a07fe27b8122ffe06c5a592de4d0b1ce1a8329b3",
+  "payload": {
+    "corpus_gold_sha256": "89fe7693e66dfe6c46972474796d177262c15d2d6fc892ecb882e2d4633237df",
+    "vectors_sha256": "6c7b57278685e2a9d7ccec19890763d9345ff74a6b9b51e1c96e91d8b83643da",
+    "method": "BGE normalized full-source dense vectors; same baseline definition as v1",
+    "links": {
+      "bulletin_AX17": "procedure_AX17",
+      "procedure_AX17": "bulletin_AX17",
+      "bulletin_AX71": "procedure_AX71",
+      "procedure_AX71": "bulletin_AX71",
+      "bulletin_BX24": "procedure_BX24",
+      "procedure_BX24": "bulletin_BX24",
+      "bulletin_BX42": "procedure_BX42",
+      "procedure_BX42": "bulletin_BX42",
+      "bulletin_CX36": "procedure_CX36",
+      "procedure_CX36": "bulletin_CX36",
+      "bulletin_CX63": "procedure_CX63",
+      "procedure_CX63": "bulletin_CX63"
+    }
+  }
+}
