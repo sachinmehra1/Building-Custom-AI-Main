@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-12-06T08:07:08.887719+00:00",
+  "course_repository": "https://github.com/SarasAI-Institute/Building-Custom-AI-Main",
+  "course_commit": "b265d7f6473aba367cabb980725877a396fc1162",
+  "capstone_repository": "https://github.com/SarasAI-Institute/Building-Custom-AI-Capstone",
+  "capstone_commit": "8840a1d27f01c2154e52b874afafd2fab63d976c",
+  "source_notebook": "reference/capstone_starter.ipynb",
+  "source_rubric": "reference/RUBRICS.md",
+  "prior_companion_reviewed": "M1_S6_Project_Companion.pdf, October 2026, 5 pages; recovered attachment from prior course chat. Not republished.",
+  "implementation_assistance": "Implemented and evaluated with Codex at the user\u2019s request. No training performed or claimed."
+}

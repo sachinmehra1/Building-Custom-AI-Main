@@ -1,0 +1,873 @@
+{
+  "created_utc": "2026-12-06T08:08:10.550476+00:00",
+  "sha256": "848174ef119b1e1f275ce99621238c39c4769de0b50f89caada0748231505d17",
+  "payload": {
+    "seed": 42,
+    "dataset": "TheoM55/mvtec_anomaly_detection",
+    "revision": "6363bbd8dc8376644074d5a5bc0e62611d59a0c6",
+    "category": "bottle",
+    "selection": "Sorted paths, independent sequential shuffles per class with random.Random(42); first 20/class test, next 10/class dev, next 5/class exemplars. Good from official train; defective from official test. No masks. This is a course subset, not full benchmark.",
+    "splits": {
+      "test": [
+        {
+          "path": "data/images/train/bottle/good/037.png",
+          "source_path": "images/train/bottle/good/037.png",
+          "label": "good",
+          "image_id": "3b9f48dc46b5821cb722773d237ab6565558de4492bf04bb9c4352c558e0f9c7",
+          "file_sha256": "3575e4f0785d679737e5d870d4ab308be47ea1565c0b4b6c8d76af502f9a080b",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/037.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/204.png",
+          "source_path": "images/train/bottle/good/204.png",
+          "label": "good",
+          "image_id": "3cc1dda5e4d9eb13ac6dc6cab3b371d765b2e65d6b4a6be1e7e8387861b9d60c",
+          "file_sha256": "503dfd1395d4ae17446c55bf77d9b611d2923ac4d44f80167fe7d4424c15614d",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/204.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/100.png",
+          "source_path": "images/train/bottle/good/100.png",
+          "label": "good",
+          "image_id": "fa4e637a556e6cb557aa32e9189ed7f35969fe1dfdb7c08995d2bd35938ee71e",
+          "file_sha256": "f3b65510a1f6480b73b7072ccd05d154cd66dda782de1628ea68045a50c129d0",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/100.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/085.png",
+          "source_path": "images/train/bottle/good/085.png",
+          "label": "good",
+          "image_id": "8d578aa5ae2a3ab52f6e82de4142b3a8018d0886780af72d63f84df6a81a2ea1",
+          "file_sha256": "8d93da99228a622b5be23bbd3edc5e434648bcd86b7b803c67fee86160c587dc",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/085.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/195.png",
+          "source_path": "images/train/bottle/good/195.png",
+          "label": "good",
+          "image_id": "3a61abf4298467a0ffc327c4adc05f3d1ab75a32613fc78457aa22061d95d478",
+          "file_sha256": "9fa40de41750f9e07991f2b81e157b0a24778cc3a0f891a4a4a3b66a6dac5f47",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/195.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/167.png",
+          "source_path": "images/train/bottle/good/167.png",
+          "label": "good",
+          "image_id": "d615f7040b0aec714a8eea79da19572b6554717f89488d317783d6937f8021c7",
+          "file_sha256": "17655246a2a4e78f10854ffb65786de5b9ca49bbe1a38e1e0149c6235b6942ad",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/167.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/064.png",
+          "source_path": "images/train/bottle/good/064.png",
+          "label": "good",
+          "image_id": "675ff7bf3e0759013eacae1ccbd6125224c61f81a79f4c7707a7571c33c09eef",
+          "file_sha256": "7d8468608a182806104633419bb09162dbc314247e1040226199f594ee6b6e8e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/064.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/201.png",
+          "source_path": "images/train/bottle/good/201.png",
+          "label": "good",
+          "image_id": "a791cc5055275622ba7b9c2935d9b9205d1fd24edd7bf56a2d22ce2bfa5f33d1",
+          "file_sha256": "0e17e4c4825b1a2b44d605dcd5dee4d6cd0030c48d6cd407892e5ffc7af8e774",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/201.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/168.png",
+          "source_path": "images/train/bottle/good/168.png",
+          "label": "good",
+          "image_id": "3e40b47ac5bf1c2cb24628f1511cbff1bfe7687e5fb7dd7573fdd3346bb3989a",
+          "file_sha256": "79cc0a25256a33f2091c6e28c0092b6747105f7498cedea841f500c12e7eb0e7",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/168.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/080.png",
+          "source_path": "images/train/bottle/good/080.png",
+          "label": "good",
+          "image_id": "27e09474c45fda3640fd0ffbcbf23b2581f35a3c3345395bada9ae4da0e33509",
+          "file_sha256": "8c9594232eb77990d314c9cccc953bc375917f677b9abf283417f2e26c1d0bd8",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/080.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/003.png",
+          "source_path": "images/train/bottle/good/003.png",
+          "label": "good",
+          "image_id": "06e8ccda27aecde627ed58fa2d064a53639c9b91609785d967c144d4a10e93d9",
+          "file_sha256": "83a8754d0215c4512cdba27caa15d478f21e4314ac85efa639d4d31d1a82122d",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/003.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/104.png",
+          "source_path": "images/train/bottle/good/104.png",
+          "label": "good",
+          "image_id": "e29f15d63b29190dab3a41c2178af592a7eb79d78f3c07381cb0b7bfe94eb69d",
+          "file_sha256": "e5647ac4f4f8bd8b2a717efabfa810e88760718a3e9e402e130db44b2f0bc58a",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/104.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/042.png",
+          "source_path": "images/train/bottle/good/042.png",
+          "label": "good",
+          "image_id": "f6952f226ae63ec0dc034515b1ea53ce8a6c7ea38476714acda5d58230ae1736",
+          "file_sha256": "034e70851f06468c7c48fee1845a890074f96887beaa08c0d72b86b10aa4343c",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/042.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/013.png",
+          "source_path": "images/train/bottle/good/013.png",
+          "label": "good",
+          "image_id": "42f7616a6f6bd20e1b3992281dfa66ffafa8aa56e87cb34fe0380a754869660e",
+          "file_sha256": "13d287cd1cc8b7e7e09ecb74594f7a30d94c35fd5e95b9421b2081d9ead6aa36",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/013.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/061.png",
+          "source_path": "images/train/bottle/good/061.png",
+          "label": "good",
+          "image_id": "644456374f51ca51c8d7fc1d2c16bef03feb0fdc75e16cdf7cfd5bf8e458d835",
+          "file_sha256": "f40106f40a441d24b6ef04228cab8572b81ef0daaad134b65bfe07aefa622322",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/061.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/073.png",
+          "source_path": "images/train/bottle/good/073.png",
+          "label": "good",
+          "image_id": "64ffb52be4a152f852a5c5a25b135824278970239d4d993fa3b2943ea0daa285",
+          "file_sha256": "afdbf14a9e365688685b3bf1ece84ae649927fa96a14cbf8fa546b481aa6af78",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/073.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/005.png",
+          "source_path": "images/train/bottle/good/005.png",
+          "label": "good",
+          "image_id": "12b36e10f3e452f14b8def1388a684e72e04973b45522223af85ecab45d1ab1a",
+          "file_sha256": "ce025f228af389707430c4ff417bb0a4ccf4324b9cef4f60e4ad87ed75c735b6",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/005.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/021.png",
+          "source_path": "images/train/bottle/good/021.png",
+          "label": "good",
+          "image_id": "e54802f23c081740175fce3459eac6cb609e588f25a09cf5864ca2a940e8defe",
+          "file_sha256": "92fe0a4a396df3bc95852130a063c241486dccb21ac54017145265a1a5dd72f2",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/021.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/208.png",
+          "source_path": "images/train/bottle/good/208.png",
+          "label": "good",
+          "image_id": "b6687c4708709413739c7b722a9644b176db8ad2f747f971e48c455827a82e98",
+          "file_sha256": "87bd5efa31f4d982b18104060c2a105c3981fa91f47b28b6be8fac2170b1b80d",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/208.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/036.png",
+          "source_path": "images/train/bottle/good/036.png",
+          "label": "good",
+          "image_id": "f216072773d37d447f90a18e8cc5bf6615dc5bf8b8afdcae0401defbbbca48d4",
+          "file_sha256": "9302580815770c06ed9fccad8512b25d3e80053c35dfeb35d743dd5c907761ee",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/036.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/005.png",
+          "source_path": "images/test/bottle/broken_small/005.png",
+          "label": "defective",
+          "image_id": "a2fb78f516588064b253e74854ed46bc3d1863889e120c82859226de47cf76db",
+          "file_sha256": "1dcaf0ee6666df4b793de50d2371b400e468f5c3b39456f8af66e6a9593f7950",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/005.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/005.png",
+          "source_path": "images/test/bottle/broken_large/005.png",
+          "label": "defective",
+          "image_id": "1f5d8ded9d0ebf05e56712705772a2f847258c177d4aca4b5b6a36d2b6c23924",
+          "file_sha256": "cb4dfa6e11f536aa8746834d41e27f86facf51fb8c92e421af7c6dc342a32553",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/005.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/000.png",
+          "source_path": "images/test/bottle/contamination/000.png",
+          "label": "defective",
+          "image_id": "d4f809fda428d5eb6c80ddabe920ec040e84ef033fa2bdceaf2addd6a13703e6",
+          "file_sha256": "fe2e96a8cba624ace02985481197ee8ab112d2a2faa4b79f137ace2c452eb4ea",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/000.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/009.png",
+          "source_path": "images/test/bottle/contamination/009.png",
+          "label": "defective",
+          "image_id": "71da68453c5ab921bc399fc4b67c415230946495145aeaad6bf5f98ab8a32b96",
+          "file_sha256": "ee3e214406dac4a5334c37423f86495f6f4440569a8b9c4b4d778f7c015e35fc",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/009.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/018.png",
+          "source_path": "images/test/bottle/broken_large/018.png",
+          "label": "defective",
+          "image_id": "62b6bd034b0c9e737c15c7efa1f5edc9ec9fc2b5bd29584d7632ea3f877e91d7",
+          "file_sha256": "ced7c9391abb29b26e126885a1dde2310f3fd1e2cfdf997cd463221e7664e57e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/018.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/019.png",
+          "source_path": "images/test/bottle/broken_small/019.png",
+          "label": "defective",
+          "image_id": "ef6c1a3df58b4be2aa5762d7369aced8c5b163d697a30b6d362e58907d1b3c5e",
+          "file_sha256": "a6e0b07c9402eb7ce810955032a54d5b05cc60f30579b397e83eba6957390c34",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/019.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/016.png",
+          "source_path": "images/test/bottle/broken_large/016.png",
+          "label": "defective",
+          "image_id": "ed51869ea0f347ae79c5acf24c64044eb8914b8322b1740e9709d4fa95832035",
+          "file_sha256": "8b5b47f25ebec3e88c3a09b8f20e14e2413252c82737009ff6f8f20d61a2b779",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/016.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/009.png",
+          "source_path": "images/test/bottle/broken_large/009.png",
+          "label": "defective",
+          "image_id": "b18b219068643c96cc4361ea97809a0bf1bb352e616e496e91f5d25505fef9fe",
+          "file_sha256": "eb6b625a6b86299dbf335512cb3fee553f337892023560c7a5652fcbbb63d1e0",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/009.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/021.png",
+          "source_path": "images/test/bottle/broken_small/021.png",
+          "label": "defective",
+          "image_id": "cb1b6aeab74d516331a45f10ded4e4d00e6a7ad3ddf67fc76b42ffad87e4ca1d",
+          "file_sha256": "8fd65fc5519cf685764d5f87f3ad1cfe088e7c54e3a54ad68b5ab3df120a084d",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/021.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/002.png",
+          "source_path": "images/test/bottle/contamination/002.png",
+          "label": "defective",
+          "image_id": "fb11e289f3080d896a0aff962492cc721f5bba1193d1cc6e5133ddc6b6e0256f",
+          "file_sha256": "905880d6f1f7c33cce414116beae1bda241efff97ba78647e7c2b5d25a94dd05",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/002.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/020.png",
+          "source_path": "images/test/bottle/contamination/020.png",
+          "label": "defective",
+          "image_id": "cb3cc2327370485f3d90429c62afdb2253a3d15b29bd180529dfdfffc633ef0d",
+          "file_sha256": "19dd90eb49a90512b56e9174da1fdd6e8a2ef40e590bfb8d76b1ca854c82f16b",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/020.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/013.png",
+          "source_path": "images/test/bottle/contamination/013.png",
+          "label": "defective",
+          "image_id": "8551986b50abfcd70640864bd7b086d79527d3d1e5e0945043e702009930388d",
+          "file_sha256": "a8a05f265d400831973ae361c2773d5719f9469cc798bab1ec883274723d3165",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/013.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/003.png",
+          "source_path": "images/test/bottle/broken_small/003.png",
+          "label": "defective",
+          "image_id": "b58793ed2536de7de71af20965dd0926c48f2cc3b50fe2f2a695806300675027",
+          "file_sha256": "c97b387cdafd8df6d1834dcd4bb284cb784969a5416dc067f6f2476592c1ee57",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/003.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/002.png",
+          "source_path": "images/test/bottle/broken_small/002.png",
+          "label": "defective",
+          "image_id": "9796543ebcd894bbfec27be777cb0a8378c1b25c42d2a75cbe567afaa38de7b1",
+          "file_sha256": "e605efdbf20478f09084f3026eaa96b91d9d1e7bc113cbe8fb700f2bbcc2763e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/002.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/013.png",
+          "source_path": "images/test/bottle/broken_small/013.png",
+          "label": "defective",
+          "image_id": "8a44a63e53f613149f9a672ea4bfcd6b0af46ab6a6084c98695c9b43d6c2cf10",
+          "file_sha256": "b32208859b9262fa19ad2f01043ed13aac2cebaa4c85936ad489d68c719a2ea1",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/013.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/019.png",
+          "source_path": "images/test/bottle/broken_large/019.png",
+          "label": "defective",
+          "image_id": "edb512d1b5edfc120a4610a7654bc416c3003ea315c7ea40826ec94c36125999",
+          "file_sha256": "6807074bef09e3257c3bb516167264a9003ca666e1ddb65d7e306025a9cee695",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/019.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/010.png",
+          "source_path": "images/test/bottle/broken_large/010.png",
+          "label": "defective",
+          "image_id": "a7d12a4b44226dab4a57d0e7a07930b2bbd5eb41ea3c8130626db2468eedfcc0",
+          "file_sha256": "cac8b9cc86de2513a673453689e927a2c70a86b2f4961df2e70d795aad9fc0c6",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/010.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/012.png",
+          "source_path": "images/test/bottle/broken_large/012.png",
+          "label": "defective",
+          "image_id": "a2186e410ee1f6a2d36c7d046ef01ff69a04ccd9093a2253cb5dd9b06a3d56f7",
+          "file_sha256": "d531152578b689d196411359c7e8db8f06ba865916e62d0bd7d4f9a81869b6db",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/012.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/007.png",
+          "source_path": "images/test/bottle/broken_small/007.png",
+          "label": "defective",
+          "image_id": "2c6827e07ee6d30c2e56294e05948b18b43bce9ae860370a96bbf57e93af4ffa",
+          "file_sha256": "648a8cb8babfa35f2574ae0dbff581db740cc6ff6ecb14806de29d5e4facb4a6",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/007.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/008.png",
+          "source_path": "images/test/bottle/broken_small/008.png",
+          "label": "defective",
+          "image_id": "73cc0bb1f66dafbb31949934336940fa14857158c01ea6dfeb0b05c590b20d4e",
+          "file_sha256": "26af850d4eee499c803f372e17ac9297ebe8edc04695dea8d288ac93711325e3",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/008.png"
+        }
+      ],
+      "dev": [
+        {
+          "path": "data/images/train/bottle/good/111.png",
+          "source_path": "images/train/bottle/good/111.png",
+          "label": "good",
+          "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+          "file_sha256": "141e42f26599992fea73fa005382ad25bb75518aeabbfd8d705ac83bfca1ecae",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/111.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/140.png",
+          "source_path": "images/train/bottle/good/140.png",
+          "label": "good",
+          "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+          "file_sha256": "f2719c759aefc178d546217dc97640fb0f641b3dbba5735f3ce5629249cb3c47",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/140.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/152.png",
+          "source_path": "images/train/bottle/good/152.png",
+          "label": "good",
+          "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+          "file_sha256": "ba7d31e40f6a3eed3dfb2d38ddc14785bbe81ad579b16368e3208a748d8da84c",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/152.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/015.png",
+          "source_path": "images/train/bottle/good/015.png",
+          "label": "good",
+          "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+          "file_sha256": "8ce929a477e23b50c37913300541f324eaf6073155e4abea524a3fdd9d7c49b2",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/015.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/045.png",
+          "source_path": "images/train/bottle/good/045.png",
+          "label": "good",
+          "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+          "file_sha256": "e49f59e90918e7d94cd5439eb595e019722a3b254e12ea6ccf901bab2a25112a",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/045.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/182.png",
+          "source_path": "images/train/bottle/good/182.png",
+          "label": "good",
+          "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+          "file_sha256": "74d3e9c93703ce8d8e75cc27bacd72a7cb6ae3b02c3ef24594dc557a22af335e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/182.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/002.png",
+          "source_path": "images/train/bottle/good/002.png",
+          "label": "good",
+          "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+          "file_sha256": "7de0414f1744aaf5cec488928ee3b761509e4bad4f607dc4f6d41ad7862dab69",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/002.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/187.png",
+          "source_path": "images/train/bottle/good/187.png",
+          "label": "good",
+          "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+          "file_sha256": "e10abf9d218aeac81d3cced1fd6367e7728c3abfb7072e003c8de3ea1a71eb34",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/187.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/030.png",
+          "source_path": "images/train/bottle/good/030.png",
+          "label": "good",
+          "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+          "file_sha256": "2ae6e2e8ca1e90f4e0804e28faeb9bb51cd3c130bda50ed0bafe05fb4533cfd0",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/030.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/169.png",
+          "source_path": "images/train/bottle/good/169.png",
+          "label": "good",
+          "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+          "file_sha256": "1bf3ad96b67849c864e3efac2e90cda2d2cc51a9299c2ea3af4c39cd03366a4d",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/169.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/000.png",
+          "source_path": "images/test/bottle/broken_small/000.png",
+          "label": "defective",
+          "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+          "file_sha256": "05b96e1102fba8cc19bf60e17d33a0830247df2bbba56cae3df100336392941e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/000.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/015.png",
+          "source_path": "images/test/bottle/contamination/015.png",
+          "label": "defective",
+          "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+          "file_sha256": "1e8ba471a607de42e71890f010c0e7a620522f5c55abc8f64d52b290438c31be",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/015.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/004.png",
+          "source_path": "images/test/bottle/contamination/004.png",
+          "label": "defective",
+          "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+          "file_sha256": "8def2401278eb433c1a2fa0a78c79abfeea7a4d0b363e637e51c39cef34c073c",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/004.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/004.png",
+          "source_path": "images/test/bottle/broken_small/004.png",
+          "label": "defective",
+          "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+          "file_sha256": "6f57501c4ae23aac51f06c7ea4916d8977cf84664832cc7c542447624bd9c142",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/004.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/018.png",
+          "source_path": "images/test/bottle/broken_small/018.png",
+          "label": "defective",
+          "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+          "file_sha256": "b145d2c83ef34456539118e18ba0a197277a9625320ed7248492b308856170af",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/018.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/011.png",
+          "source_path": "images/test/bottle/broken_large/011.png",
+          "label": "defective",
+          "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+          "file_sha256": "d1819a2167952638c4826a78d3d081fdf26e5a923f3868713af122f5b1d8eddb",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/011.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/011.png",
+          "source_path": "images/test/bottle/contamination/011.png",
+          "label": "defective",
+          "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+          "file_sha256": "29b03be4b7ff17a2e32446c60ea7d7c6dbffc2ffe091f17455fdc528fb337317",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/011.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/001.png",
+          "source_path": "images/test/bottle/contamination/001.png",
+          "label": "defective",
+          "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+          "file_sha256": "2ddf5d0d53b2dc3d13286af69d668e9b572a360a87309bb91a4682dde8f2311a",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/001.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/009.png",
+          "source_path": "images/test/bottle/broken_small/009.png",
+          "label": "defective",
+          "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+          "file_sha256": "d83afc9847c680e6b9f5c36f49ca19e1b1f275fc0358e4864ec1809d42df32c7",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/009.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/005.png",
+          "source_path": "images/test/bottle/contamination/005.png",
+          "label": "defective",
+          "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+          "file_sha256": "606d939e295c39be7097829e33f82b1fea32006379817b5de2a0e0548a10b50e",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/005.png"
+        }
+      ],
+      "exemplars": [
+        {
+          "path": "data/images/train/bottle/good/044.png",
+          "source_path": "images/train/bottle/good/044.png",
+          "label": "good",
+          "image_id": "5b3e08e272435d565a937da09c48d82793e0f496bb147461466825005b3b9883",
+          "file_sha256": "4ec7f7015c79583007984f83a57df369c6f81551d095386d3c3e9a4554be3aee",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/044.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/047.png",
+          "source_path": "images/train/bottle/good/047.png",
+          "label": "good",
+          "image_id": "ae90ce4284fece82646d5813b59a88c765467a203bdef857c53882eb586a5bca",
+          "file_sha256": "87038a5973815117ec24b5cca8cd798dc31d738a0cb6f2efd5803d62f6ef9f1c",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/047.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/124.png",
+          "source_path": "images/train/bottle/good/124.png",
+          "label": "good",
+          "image_id": "2213215ecf434ea2d6dddcd07a687b41f18d604f6e1e0aeed4e296f5858bc2d6",
+          "file_sha256": "6a58ec43b155b45b76d076437925e4f167f04091748a508048d5ff96c1104136",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/124.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/177.png",
+          "source_path": "images/train/bottle/good/177.png",
+          "label": "good",
+          "image_id": "2ab091e3cb08d70d337f43f94d6ae3fd64e8a18393863e7929b0654be8eb95a0",
+          "file_sha256": "6701c975a0815a9cda6b56967a252c50a88ea03fdd95f945849611f836d45db0",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/177.png"
+        },
+        {
+          "path": "data/images/train/bottle/good/069.png",
+          "source_path": "images/train/bottle/good/069.png",
+          "label": "good",
+          "image_id": "51bfc24c68a8928e0d1f940a40ed228aaa531c0738805515a1ac8e50c610db32",
+          "file_sha256": "40802acb289937ab895aa716810049c5fa1a6d3f7129820eb55dc48ba63c4324",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/train/bottle/good/069.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_large/006.png",
+          "source_path": "images/test/bottle/broken_large/006.png",
+          "label": "defective",
+          "image_id": "f2261093a5b38027c21b97161f18a2cb0077701c99329e6c783d637999daecba",
+          "file_sha256": "7e1590d94352b6a5d9463d4b378721ac80335f512d78095c7126d3eae1799fae",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_large/006.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/006.png",
+          "source_path": "images/test/bottle/broken_small/006.png",
+          "label": "defective",
+          "image_id": "9e9a77737b6e2cb27e9bd0aee9fc3995d1b4d1f5c09502a3f4415c891917c8e7",
+          "file_sha256": "3663a963886304bb1fc308bb63bdd63edb58904980662d034136f53af3124d54",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/006.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/016.png",
+          "source_path": "images/test/bottle/broken_small/016.png",
+          "label": "defective",
+          "image_id": "9307d4ab789cfc66c729c5e12f2c818bc1ffbe1e71c4da5953b9eb62b680f420",
+          "file_sha256": "72e0dfb0da261ee3b349dc34235f65c23bf6b2cbb8928a055348980c1f428bba",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/016.png"
+        },
+        {
+          "path": "data/images/test/bottle/contamination/006.png",
+          "source_path": "images/test/bottle/contamination/006.png",
+          "label": "defective",
+          "image_id": "aa997bd432e03b848f42f4b718b2b3c796757fdcb7629c271ae8ca703c4fa5f4",
+          "file_sha256": "d458db2da3744fd2fc797bd7568ed8282fe1583e05d427ffa8e41d67f7e14b03",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/contamination/006.png"
+        },
+        {
+          "path": "data/images/test/bottle/broken_small/010.png",
+          "source_path": "images/test/bottle/broken_small/010.png",
+          "label": "defective",
+          "image_id": "676c8460f64def878d077ac9f3f58dc691ffff1aab0d298140ca391107a93ac6",
+          "file_sha256": "21cd62dad2af2a7841c2ed469ab0909385805fa67d4ee7ba4b8dd6417c6ea95c",
+          "size": [
+            900,
+            900
+          ],
+          "source_url": "https://huggingface.co/datasets/TheoM55/mvtec_anomaly_detection/resolve/6363bbd8dc8376644074d5a5bc0e62611d59a0c6/images/test/bottle/broken_small/010.png"
+        }
+      ]
+    },
+    "counts": {
+      "test": {
+        "good": 20,
+        "defective": 20
+      },
+      "dev": {
+        "good": 10,
+        "defective": 10
+      },
+      "exemplars": {
+        "good": 5,
+        "defective": 5
+      }
+    }
+  }
+}
