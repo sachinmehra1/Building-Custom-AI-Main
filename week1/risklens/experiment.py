@@ -36,14 +36,15 @@ class Engine:
         import torch
         from transformers import AutoProcessor,AutoModelForImageTextToText
         self.torch=torch
+        torch.manual_seed(42)
         self.identity=read(E/'model_identity.json')
         self.device='mps' if torch.backends.mps.is_available() else 'cuda' if torch.cuda.is_available() else 'cpu'
         self.dtype=torch.float16 if self.device!='cpu' else torch.float32
         kw={'revision':self.identity['revision'],'cache_dir':str(ROOT/'model_cache'),'local_files_only':True}
         self.processor=AutoProcessor.from_pretrained(self.identity['model_id'],**kw)
         self.processor.image_processor.size={'longest_edge':read(E/'experiment_plan.json')['processor_longest_edge']}
-        self.model=AutoModelForImageTextToText.from_pretrained(self.identity['model_id'],dtype=self.dtype,attn_implementation='sdpa',**kw).to(self.device).eval()
-        self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'dtype':str(self.dtype),'versions':{p:version(p) for p in ['torch','torchvision','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'do_sample':False,'batch_size':1,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
+        self.model=AutoModelForImageTextToText.from_pretrained(self.identity['model_id'],dtype=self.dtype,device_map={'':self.device},attn_implementation='sdpa',**kw).eval()
+        self.env={'platform':platform.platform(),'machine':platform.machine(),'device':self.device,'dtype':str(self.dtype),'mps_high_watermark_ratio':os.environ.get('PYTORCH_MPS_HIGH_WATERMARK_RATIO','default'),'versions':{p:version(p) for p in ['torch','torchvision','transformers','pillow','huggingface_hub']},'processor':self.processor.image_processor.to_dict(),'model':self.identity,'do_sample':False,'batch_size':1,'hourly_price_usd':0.0,'price_assumption':'Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate.'}
         self.last={}
     def sync(self):
         if self.device=='mps':self.torch.mps.synchronize()
