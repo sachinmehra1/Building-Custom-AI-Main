@@ -1,0 +1,6 @@
+{
+  "preserved_stage1_cells": 22,
+  "preserved_cells_sha256": "330cb31a83de3126cf49b8c6bbb3c7f00dd3e78760c5f5d1130dc31b5a55eed9",
+  "new_stage2_cells": 16,
+  "mode": "Execute appended Stage 2 cells only; preserve original Stage 1 cell outputs. Whole notebook remains executable for evidence review."
+}

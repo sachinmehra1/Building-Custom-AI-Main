@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-12-06T10:54:00.814562+00:00",
+  "initial_retrieval_exit_code": 139,
+  "initial_retrieval_failure": "Segmentation fault after model weight loading; no index file or retrieval scores produced.",
+  "initial_log": "retrieval_startup_crash.log",
+  "successful_retry_environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "TOKENIZERS_PARALLELISM": "false"
+  },
+  "hardware": "Apple M1 MacBook Air, 8 GB unified memory",
+  "downloads_and_model_loading_excluded_from_per_answer_generation_seconds": true,
+  "timing_scope": "LanguageModel.call measures prompt processing and generation with Metal synchronization. Retrieval/model loading are excluded; do not interpret as end-to-end service latency."
+}

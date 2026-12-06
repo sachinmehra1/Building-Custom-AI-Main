@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-06T10:56:05.611735+00:00",
+  "sha256": "aaeca04affcf6ef4e2ba34f8b9404e0108c3d978be58574861724e6f5d222a69",
+  "payload": {
+    "selected_file": "answers_v3.json",
+    "selected_api_module": "answering_v3",
+    "generator": {
+      "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+    },
+    "old_gold_validation_fallbacks": 9,
+    "new_gold_validation_fallbacks": 3,
+    "meaningful_refusals_after_assisted_review": 5,
+    "reason": "Fewer gold validation fallbacks and five meaningful refusals satisfy the predeclared model-adoption rule. Gold unnecessary model refusals and incomplete answers remain disclosed.",
+    "selected_results_sha256": "9b9dda03b79a5aea3f9eb1aa70008fd7c720e3aa1adc0d3bbb78758655c1b48d",
+    "judging_uses_same_weights": true
+  }
+}

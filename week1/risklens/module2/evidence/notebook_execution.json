@@ -1,0 +1,8 @@
+{
+  "executed_utc": "2026-12-06T13:20:40.850579+00:00",
+  "mode": "Module 2 saved-evidence replay only; no new model inference. Module 1 cells and outputs preserved unchanged.",
+  "executed_stage2_code_cells": 8,
+  "preserved_stage1_cells": 22,
+  "preserved_stage1_cells_sha256": "330cb31a83de3126cf49b8c6bbb3c7f00dd3e78760c5f5d1130dc31b5a55eed9",
+  "notebook_sha256": "7a2114e8b200336e476b1b13deda7ece34ac36db48e994540017970c98fca672"
+}

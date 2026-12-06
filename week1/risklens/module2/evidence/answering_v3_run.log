@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14915.41it/s]
+G01 1 True False 7.47
+G02 2 True False 7.56
+G03 3 True False 7.3
+G04 4 True False 7.5
+G05 5 True False 7.81
+G06 6 True False 8.87
+G07 7 True False 8.32
+G08 8 True False 8.21
+G09 9 True False 17.41
+G10 10 True False 9.25
+G11 11 True False 10.34
+G12 12 True False 8.16
+G13 13 True False 10.15
+G14 14 False None 14.79
+G15 15 True False 9.52
+G16 16 False None 10.9
+G17 17 False None 7.9
+G18 18 True False 10.67
+G19 19 True False 8.74
+G20 20 True False 12.24
+G21 21 True False 9.66
+G22 22 True False 15.75
+G23 23 True False 14.81
+G24 24 True True 5.61
+U01 25 True True 5.87
+U02 26 True True 6.45
+U03 27 True True 6.04
+U04 28 True True 6.34
+U05 29 True True 8.31

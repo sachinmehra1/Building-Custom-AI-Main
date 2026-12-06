@@ -2,6 +2,10 @@
 
 This directory is the assessed D1.1–D1.7 project, based on the official course's migrated capstone starter. The original Week 1 teaching links are retained. The inherited baseline is preserved in `reference/inspect_v0.py` and the complete source starter in `reference/capstone_starter.ipynb`.
 
+## Module 2 continuation
+
+Module 2 is appended to the same notebook. See [Module 2 evidence and known issues](module2/README.md): C2.2 is **Not Yet** because baseline and final recall@4 tie at 100%. The Module 1 snapshot remains under tag `module1-2026-12-06`.
+
 ## Completed Module 1 result
 
 Open [the executed continuing notebook](RiskLens_Module1.ipynb) and [dated milestone](MILESTONE.md). On the frozen 40-image test, defect F1 improved from **0.000 to 0.667** and accuracy from **45% to 75%**. The final inspector detected 10/20 defects with no false positives or parser fallbacks. Missing half of defects remains a material limitation; this is coursework evidence, not deployment validation. The official grader determines mastery.

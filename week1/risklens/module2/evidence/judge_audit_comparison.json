@@ -1,0 +1,58 @@
+[
+  {
+    "id": "G01",
+    "judge_faithfulness": null,
+    "judge_relevance": null,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 2,
+    "audit_note": "Quotes exact capacity and body material from spec_kettle."
+  },
+  {
+    "id": "G14",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 0,
+    "audit_note": "Unnecessary refusal: retrieved review_047 supplies 3\u20134 months and metallic taste, but model quotation did not validate. Provenance guard prevents unsupported text at a cost to usefulness."
+  },
+  {
+    "id": "G15",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 1,
+    "audit_note": "PARTIAL: quotes 8\u20139 months but omits the requested no-additional-flavor observation. Valid quotation does not ensure question completeness."
+  },
+  {
+    "id": "G16",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 0,
+    "audit_note": "Unnecessary refusal despite retrieved J51-23 installation account; exact-span validation rejected the generated wording."
+  },
+  {
+    "id": "G17",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 0,
+    "audit_note": "Unnecessary refusal despite retrieved off-grid/120 V account; exact-span validation rejected the generated wording."
+  },
+  {
+    "id": "G19",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 1,
+    "audit_note": "PARTIAL: quote explains that the machine thinks it is out of water, but omits the exact ADD WATER warning and full-water condition requested in context."
+  },
+  {
+    "id": "G24",
+    "judge_faithfulness": 2,
+    "judge_relevance": 2,
+    "assisted_audit_faithfulness": 2,
+    "assisted_audit_relevance": 0,
+    "audit_note": "Unnecessary model refusal despite both review_047 and review_048 being retrieved; source coverage alone did not lead to a useful comparison."
+  }
+]

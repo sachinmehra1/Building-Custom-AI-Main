@@ -1,0 +1,11 @@
+{
+  "verified_utc": "2026-12-06T13:20:52.036419+00:00",
+  "stage1_cells_match_original_tag": true,
+  "stage1_ledger_unchanged": true,
+  "ledger_history_preserves_original_prefix": true,
+  "all_notebook_code_cells_executed": true,
+  "notebook_errors": 0,
+  "software_tests": "...............................................                          [100%]\n47 passed in 0.30s",
+  "stage2_status": "NOT YET \u2014 C2.2 requires strict recall@4 improvement; baseline is already 1.0.",
+  "notebook_sha256": "7a2114e8b200336e476b1b13deda7ece34ac36db48e994540017970c98fca672"
+}

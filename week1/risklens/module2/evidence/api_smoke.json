@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-12-06T11:07:05.573605+00:00",
+  "purpose": "Actual public API integration check; excluded from frozen benchmark scores.",
+  "question": "What warranty duration is stated for the TS-400 toaster?",
+  "answer": "I don't have enough information in the supplied sources to answer that question.",
+  "hits": [
+    {
+      "source": "spec_toaster",
+      "kind": "doc",
+      "text": "TS-400 two-slot toaster. Lever mechanism part SP-77C revised in 2023-06 to fix reported sticking. Warranty: 12 months.",
+      "score": 0.8306052088737488
+    },
+    {
+      "source": "policy_returns",
+      "kind": "doc",
+      "text": "Return policy for all products (KT-2000, TS-400, BL-900): defective units returnable within 30 days for full refund; after 30 days warranty claims are repair or replacement. Water damage and misuse are excluded.",
+      "score": 0.7177344560623169
+    },
+    {
+      "source": "service_seal",
+      "kind": "doc",
+      "text": "Authored RiskLens simulation: service bulletin SB-S22, version 1, effective 2026-12-06. This bulletin applies to the silicone jar lid seal specified in spec_blender. Inspect this seal every 90 days for flattening or tears. A damaged seal is routed to service queue RMA-SEAL; stop using the jar until assessed. Replacement identification comes from spec_blender. The inspection interval is not a warranty promise. Do not infer seal coverage from a warranty limited to a motor. Return eligibility follows policy_returns. Cross-document links: spec_blender gives the seal part and dishwasher temperature limit; policy_returns gives claim exclusions.",
+      "provenance": {
+        "type": "learner-authored fictional product-world document",
+        "author": "Sachin Mehra with Codex assistance",
+        "not_real_manufacturer_advice": true
+      },
+      "score": 0.7006609439849854
+    },
+    {
+      "source": "spec_blender",
+      "kind": "doc",
+      "text": "BL-900 blender. Motor 900 W. Jar 1.5 L with silicone lid seal, part LS-22. Jar is dishwasher safe up to 60 degrees. Warranty: 12 months on motor.",
+      "score": 0.672991156578064
+    }
+  ],
+  "formatted_evidence": "[spec_toaster] kind=doc\nTS-400 two-slot toaster. Lever mechanism part SP-77C revised in 2023-06 to fix reported sticking. Warranty: 12 months.\n\n[policy_returns] kind=doc\nReturn policy for all products (KT-2000, TS-400, BL-900): defective units returnable within 30 days for full refund; after 30 days warranty claims are repair or replacement. Water damage and misuse are excluded.\n\n[service_seal] kind=doc\nAuthored RiskLens simulation: service bulletin SB-S22, version 1, effective 2026-12-06. This bulletin applies to the silicone jar lid seal specified in spec_blender. Inspect this seal every 90 days for flattening or tears. A damaged seal is routed to service queue RMA-SEAL; stop using the jar until assessed. Replacement identification comes from spec_blender. The inspection interval is not a warranty promise. Do not infer seal coverage from a warranty limited to a motor. Return eligibility follows policy_returns. Cross-document links: spec_blender gives the seal part and dishwasher temperature limit; policy_returns gives claim exclusions.\n\n[spec_blender] kind=doc\nBL-900 blender. Motor 900 W. Jar 1.5 L with silicone lid seal, part LS-22. Jar is dishwasher safe up to 60 degrees. Warranty: 12 months on motor."
+}

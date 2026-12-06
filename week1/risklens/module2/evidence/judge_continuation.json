@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-06T11:03:39.268206+00:00",
+  "reason": "Execution session disappeared; no judging process remained. No terminal error was recorded, so cause is unknown.",
+  "preserved_ids": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10"
+  ],
+  "partial_jsonl_sha256": "ce5f86c50b301a03dc5a82e7352a9cd2272e665d832530a762d53f6799997f0a",
+  "rerun_recorded_cases": false,
+  "same_model_prompt_and_decoder": true
+}
