@@ -1,0 +1,35 @@
+"""Validate saved evidence without performing or inventing model inference."""
+import json,hashlib
+from pathlib import Path
+from course_support import stable_hash,inspection_metrics
+ROOT=Path(__file__).resolve().parent
+E=ROOT/'evidence'
+def load(name):return json.loads((E/name).read_text())
+def verify():
+    split=load('split_v1.json');assert stable_hash(split['payload'])==split['sha256']
+    groups=split['payload']['splits'];seen=set()
+    for group,rows in groups.items():
+        for row in rows:
+            assert row['image_id'] not in seen;seen.add(row['image_id'])
+            assert hashlib.sha256((ROOT/row['path']).read_bytes()).hexdigest()==row['file_sha256']
+    assert all(sum(r['label']==c for r in groups['test'])>=20 for c in ['good','defective'])
+    results=[]
+    for path in sorted(E.glob('*.json')):
+        if not (path.name.startswith(('dev_','resolution_','test_'))):continue
+        obj=json.loads(path.read_text())
+        if 'records' not in obj:continue
+        expected=groups['test' if path.name.startswith('test_') else 'dev']
+        assert [r['image_id'] for r in obj['records']]==[r['image_id'] for r in expected]
+        assert [r['truth'] for r in obj['records']]==[r['label'] for r in expected]
+        assert obj['metrics']==inspection_metrics(obj['records'])
+        assert all(r['seconds']>0 for r in obj['records'])
+        results.append(path.name)
+    if (E/'selection_v1.json').exists():
+        s=load('selection_v1.json');assert s['sha256']==stable_hash(s['payload'])
+        assert s['payload']['split_sha256']==split['sha256']
+        assert s['payload']['plan_sha256']==stable_hash(load('experiment_plan.json'))
+        for p,h in s['payload']['implementation_sha256'].items(): assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h
+        for p in ['test_baseline.json','test_final.json']:
+            if (E/p).exists():assert load(p)['started_utc']>s['created_utc']
+    print(json.dumps({'verified_split_counts':split['payload']['counts'],'verified_result_files':results,'test_f1_improvement':(load('test_final.json')['metrics']['defect_f1']>load('test_baseline.json')['metrics']['defect_f1']) if (E/'test_final.json').exists() else None},indent=2))
+if __name__=='__main__':verify()

@@ -1,0 +1,6 @@
+{
+  "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "license": "apache-2.0",
+  "rationale": "Smaller 500M SmolVLM family checkpoint fits the available 8 GB Apple Silicon host. Official starter uses SmolVLM2-2.2B; baseline and improved arms here use the same smaller model. No fine-tuning; prompt-based adaptation only."
+}
