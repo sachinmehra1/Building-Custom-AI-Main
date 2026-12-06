@@ -1,0 +1,2192 @@
+{
+  "created_utc": "2026-12-06T10:43:52.255005+00:00",
+  "sha256": "ec74cf30ef71597c42ac71933402175669465559af1fe112fae2645e83a8401a",
+  "payload": {
+    "corpus": [
+      {
+        "source": "review_000",
+        "kind": "review",
+        "text": "I wasn't sure whether these were worth it or not, given the cost compared to the original branded filters.<br /><br />I can happily report that these are a great value and work every bit as good as the original. If you are on the fence worrying whether these are worth it- I can assure you they are.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 3,
+          "parent_asin": "B078W2BJY8",
+          "timestamp": 1534104184306,
+          "rating": 5.0,
+          "title": "Amazing value",
+          "text_sha256": "75a9a9bdc4189e39b993f9d1394f3e4a73de29247ff0ada70aa640a97544959f"
+        }
+      },
+      {
+        "source": "review_001",
+        "kind": "review",
+        "text": "but i havent had it long  a year down the road  i may change my mind and i love the blue trim  i  didnt realize it matches my  shower curtain so well as its not solid  but pretty swirls of  purples and blues and this matches it nicely  i got the first one and it was broken so i did a return and replace but  im impressed and its quiet and i like tht it has no agitator  for things to get stuck under !!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 11,
+          "parent_asin": "B09W5PMK5X",
+          "timestamp": 1650153667807,
+          "rating": 5.0,
+          "title": "so far so good",
+          "text_sha256": "612c1b188d1d240a36a958bf7b65cf6a0d9f1cb73ecfd71f0097356bf8cd6a53"
+        }
+      },
+      {
+        "source": "review_002",
+        "kind": "review",
+        "text": "im excited to see how the coffee comes out  i got 2 mason jars too  so i ordered a 2nd one of these so i'll always have 2 in the fridge  for the summer<br /><br />UPDATE:  my first cup was a bit strong  i added way too much coffee i guess but i watered it down with plenty of ice and  half and half - a little cinnamon and vanilla -  i ordered the 2nd filter and it will be here soon and i plan to have iced coffee all summer ...  definitely cutting down on the amount of coffee though !!!!!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 13,
+          "parent_asin": "B01HIT0VMW",
+          "timestamp": 1527489958389,
+          "rating": 5.0,
+          "title": "WOW im impressed !!!!!!",
+          "text_sha256": "93d2b9b740668b016d6963689b1f20ea8753a036db2b3887203e7d71cf285360"
+        }
+      },
+      {
+        "source": "review_003",
+        "kind": "review",
+        "text": "The filter did not fit in my Keurig K50. When closing the keurig, there was still a small gap that left the keurig slightly open. I had to hold down the keurig in order to get it to register that it was shut and allow me to select my cup size, and still had to hold it down while it was brewing. Then, the water barely flowed through the filter. Tried with a finer grind as described on the instructions. After a minute of holding it there, I had only less than half a cup of coffee. I tried again with a medium grind and still had the same issue. Decided it was not worth my hassle and to return it. Return was easy and was provided with a free return label.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 18,
+          "parent_asin": "B016TZKU54",
+          "timestamp": 1507405449870,
+          "rating": 2.0,
+          "title": "Tried with a finer grind as described on the instructions",
+          "text_sha256": "d7fbbebe719227132e5e5af76830eb47410062b0fdae1d918f747d965cbbb6c8"
+        }
+      },
+      {
+        "source": "review_004",
+        "kind": "review",
+        "text": "This was hard to find out how to put it into the office maker. I think better instructions would have been nice. I ended up poking a hold in the bottom when I put the lid down. Now coffee grounds come out into my coffee. I would not buy this product again.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 19,
+          "parent_asin": "B08X9GYJLM",
+          "timestamp": 1630194496004,
+          "rating": 3.0,
+          "title": "Use your own Coffee",
+          "text_sha256": "159d5d0f0e8a4cb27946ff208b958945c46b52ae3c3ed872c5ea08b34dd4929d"
+        }
+      },
+      {
+        "source": "review_005",
+        "kind": "review",
+        "text": "Percolator filters, works great and makes dumping the grounds easily, therefore making cleanup easier.  I never hesitate to update my reviews should new info seem useful. All my reviews reflect my honest, personal experience with the reviewed item - your experience may be different.  I receive/accept NO free products or discounts that are not available to all shoppers.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 26,
+          "parent_asin": "B077WCTV57",
+          "timestamp": 1664130434178,
+          "rating": 5.0,
+          "title": "percolater filters",
+          "text_sha256": "426fd818a66cf3327e4eca53eb4aea328c90a386c88d7b93fbff711b54b49289"
+        }
+      },
+      {
+        "source": "review_006",
+        "kind": "review",
+        "text": "If you have reusable single cup maker and cup these liners are a must have for easy clean up.  Much easier on the landfill than the plastic cups.  Easy to use and the 'lid' on the top is actually a game changer.  Keeps the grounds exactly where they are suppose to be - in the making cup - NOT your drinking cup.  Love them, feel really comfortable recommending them.  I never hesitate to update my reviews should new info seem useful.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 27,
+          "parent_asin": "B0BTV3G59T",
+          "timestamp": 1650565586703,
+          "rating": 5.0,
+          "title": "Ez cup liners",
+          "text_sha256": "188901a0a10a22a9970df1b34ccccc4e6bed2dc16112d17e4a907bb118f0863f"
+        }
+      },
+      {
+        "source": "review_007",
+        "kind": "review",
+        "text": "I was a little disappointed that it doesn't quite fit in my single cup maker - I had to really slam the top down - eventually I get it in.  Eh. It's like the puncture needle of my maker is a tiny bit off.  I do recommend the cup liners.  It brews a lighter than the commercial single coffee cups in my opinion - but if you have ground coffee - its worth a try just to keep the single use cups out of the garbage.  Just know it doesn't fit ALL single cup makers.  The maker I use is not a national brand.  All of that said, I never hesitate to update my reviews should new info seem useful.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 28,
+          "parent_asin": "B084L49119",
+          "timestamp": 1650565343395,
+          "rating": 4.0,
+          "title": "single cup reusable",
+          "text_sha256": "59aaee512c5306734a9091be0f13ede1a5ff0b3ea794f72feacdeeea872e2849"
+        }
+      },
+      {
+        "source": "review_008",
+        "kind": "review",
+        "text": "I purchased a single cup brewer that has the option of your own coffee... came with a cup to do that - but it is a pain to clean - so I buy these... it's a taller single cup holder so these taller liners are perfect.  I have one cup of coffee a day - and sometimes none at all - so these will last me a good long time.  I like that they are non-bleached - the less chemicals the better in my mind.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 29,
+          "parent_asin": "B07VSFPBW5",
+          "timestamp": 1578078911722,
+          "rating": 5.0,
+          "title": "kcup liners",
+          "text_sha256": "7f004d90bd9ca17e1119a8786482f87576a4b2cd19b6a6f0b106dbb630614dec"
+        }
+      },
+      {
+        "source": "review_009",
+        "kind": "review",
+        "text": "These make using your reusable kcup type cup holder a bit easier to clean and therefore maybe you'll want to use it more often.  :)  I will say that if your reusable shell cup is taller, you should purchase the taller liners.  These work best with the stubbier shells.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 30,
+          "parent_asin": "B09DD2LZBY",
+          "timestamp": 1574479466566,
+          "rating": 5.0,
+          "title": "kcup liner",
+          "text_sha256": "5163f78f6e57e45e16af2f651ad7f685ff9e118e6ab27771c9633bc78ad4747f"
+        }
+      },
+      {
+        "source": "review_010",
+        "kind": "review",
+        "text": "purchased these to go in a single cup maker I just purchased that came with an unusual sized ground coffee filter insert.  The taller paper inserts are a narrower than the cup it's self but are just the right height, works good.  Easy to scoop out the used paper insert - just remember not to overfill.  The shorter paper inserts are a tiny bit wider but not tall enough for this particular reusable filter cup.  I never hesitate to update my reviews should new info seem useful, but in this case, I'm pretty sure there will be little else to say... one hopes!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 31,
+          "parent_asin": "B07DMRF3QL",
+          "timestamp": 1570663077184,
+          "rating": 5.0,
+          "title": "tall paper single cup filters",
+          "text_sha256": "b45a5be2333aa77a9d17347366fb386abe9cb18c2bae886f7b011540d0ae3d52"
+        }
+      },
+      {
+        "source": "review_011",
+        "kind": "review",
+        "text": "I actually purchased this to pour one cup of water into my individual cup coffee maker.  So I don't froth milk.. but this pitcher is good for my larger mugs - the other one is smaller mugs - I actually purchased the smaller one first, by accident...Using this pitcher is just easier than guessing how much to pour in.  Overflowing your brewed coffee is such a mess.  They wash in the dishwasher easily - just like your stainless steel utensils.  I never hesitate to update my reviews should new info seem useful.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 32,
+          "parent_asin": "B07VFQ438P",
+          "timestamp": 1558494650745,
+          "rating": 5.0,
+          "title": "larger stainless pitcher",
+          "text_sha256": "22ee9ab4331e330b82f1402de33079f9ee33fbd9edc768aa63085f10893ec45d"
+        }
+      },
+      {
+        "source": "review_012",
+        "kind": "review",
+        "text": "I actually purchased this to pour one cup of water into my individual cup coffee maker.  So I don't froth milk.. but this pitcher is good for my average mug, I purchased a larger one for my larger mugs.  It's just easier that guessing how much to pour in.  Overflowing your brewed coffee is such a mess.  They wash in the dishwasher easily - just like your stainless steel utensils.  I never hesitate to update my reviews should new info seem useful.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 33,
+          "parent_asin": "B0BZGQJ3W7",
+          "timestamp": 1558494549414,
+          "rating": 5.0,
+          "title": "stainless steel pitcher",
+          "text_sha256": "fd3b39adc8f47eb2b8b465412fcd3f7d0229722bfe1da3e688fd6ed14ef7f41f"
+        }
+      },
+      {
+        "source": "review_013",
+        "kind": "review",
+        "text": "Worked ok.  Takes a little practice and easily makes a mess if you don't carefully use per directions.  If you are coordinated you'll be fine.  Turns out my machine wouldn't take the &#34;manual&#34; cup - so I gave the cup and this piece with it away.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 34,
+          "parent_asin": "B09CBF2XCF",
+          "timestamp": 1484098742000,
+          "rating": 4.0,
+          "title": "ez scoop",
+          "text_sha256": "4971a1fb7d70f554cd8f29e4f19dfe8263151381d91544571021735385791f38"
+        }
+      },
+      {
+        "source": "review_014",
+        "kind": "review",
+        "text": "I ordered these after looking into replacements for my coffee maker.  Most are outrageously expensive, so when I found these I was thrilled.  For about the price of a pack of 2 of the brand name filters, I got 12.  I am sure they will work perfectly for my use.  I will update if there are any issues.  They arrived quickly (I have prime) and in very good condition.  I will also note that they are all individually wrapped.  Another bonus.  If you need these kidney shaped water filters for your coffee maker, I would recommend trying these for the price alone.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 36,
+          "parent_asin": "B092T5Y46X",
+          "timestamp": 1432330500000,
+          "rating": 5.0,
+          "title": "great price",
+          "text_sha256": "3f63293d4dfafd4a60b99debf5d2edf495076bbbc55edfdebf508a67ad6b54e8"
+        }
+      },
+      {
+        "source": "review_015",
+        "kind": "review",
+        "text": "This is my second refrigerater with a waterfilter on the bottom and I love it. The water tastes teriffic and you do not need to buy water in the store. I recomment Wirlpool refrigerator hightly with this water filter. This replacement filter is also less money on Amazon.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 47,
+          "parent_asin": "B000UW2DTE",
+          "timestamp": 1354594501000,
+          "rating": 5.0,
+          "title": "Wirlpool Water filter for Refrigerater",
+          "text_sha256": "58258872ae89f88a287c24b441a11eb766e1814502a63e95b228bcdb4e036651"
+        }
+      },
+      {
+        "source": "review_016",
+        "kind": "review",
+        "text": "Defective product and after speaking to multiple Amazon employees each saying varying things the only way for me to be able to return this is for ME to pay for it to be returned…yeah they want me to pay to return a defective product. So in the end I wouldn’t only be out the humidifier I wanted I’d be out the cost of the humidifier and the cost of sending it back so I wouldn’t even get the money I spent originally back in full. I’ve never paid return fees before, especially not for a defective product. Amazon has gone increasingly down hill very fast this last year and I honestly am done with Amazon at this point which is quite disappointing considering I’m disabled and Amazon was my main source of products for myself, my family and pets.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 50,
+          "parent_asin": "B085VWQ5MD",
+          "timestamp": 1670988387109,
+          "rating": 1.0,
+          "title": "Defective",
+          "text_sha256": "6790356ee5517528d19bed2f901a0c0201cbc5850cb416099e32176b2fcffb56"
+        }
+      },
+      {
+        "source": "review_017",
+        "kind": "review",
+        "text": "These are great, especially when cooking items that overflow the pot , like soup. When a spill occurs, you simply put the burner in the sink to soak. Minimal mess left on stove. After it soaks and you wash off the grime, simply place it back on stove burner. The items are thin, so do not clean completely and evertualy need to be thrown out due to wear. But they make cleaning the stove much easier and are just pennies  each.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 51,
+          "parent_asin": "B07935N99S",
+          "timestamp": 1578262171522,
+          "rating": 5.0,
+          "title": "Great item for easy cleanup.",
+          "text_sha256": "85e59e5db78d48bca96dd46e2f726d9910119080af776cd40a11254e7e56c525"
+        }
+      },
+      {
+        "source": "review_018",
+        "kind": "review",
+        "text": "These were easy to insert around the drum of our dryer.  They stopped the loud screeching noise that was coming from our dryer since the old ones were away.  They been working great for over a month now!  They were half the price with free prime shipping vs the online parts store!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 58,
+          "parent_asin": "B07PJTSTWV",
+          "timestamp": 1557547458308,
+          "rating": 4.0,
+          "title": "Much cheaper than ordering from a online parts store",
+          "text_sha256": "463e45e3ca80d8bf64a47d555fc750b6bfa477980bc49e4a6659d54138a8a5d9"
+        }
+      },
+      {
+        "source": "review_019",
+        "kind": "review",
+        "text": "I am not sure what type of Keurig I have but this works great in it!  It sits up high enough so it does not get punctured like a regular k-cup does.  I would recommend this product.  Works great and easy to clean.  Like that the bottom is screen like the sides.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 60,
+          "parent_asin": "B07RNJY499",
+          "timestamp": 1517960655155,
+          "rating": 5.0,
+          "title": "Works great, easy to clean",
+          "text_sha256": "709e26d3fdfaae9dde17abf02511c5a342f401a26ab8bce44623a3c2f1ec7d55"
+        }
+      },
+      {
+        "source": "review_020",
+        "kind": "review",
+        "text": "I’m not going to leave one star because of my error. the product does seem durable, it was a great deal and shipped fast. I have the K475 which isn’t stated in the description, however I thought it may work regardless. It didn’t.<br />I’m leaving my review for others with the same machine to know this model won’t work.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 65,
+          "parent_asin": "B07JHBPYKZ",
+          "timestamp": 1540479756674,
+          "rating": 4.0,
+          "title": "Didn’t work for my K475 machine",
+          "text_sha256": "782c5ff9d4f9f743fe5f1e54a663a2356ab3f7a1263dbb8a94919f0dc52ecb39"
+        }
+      },
+      {
+        "source": "review_021",
+        "kind": "review",
+        "text": "This has been an absolute lifesaver in a very small refrigerator; I am able to store and entire carton of eggs in a small space, and better yet, can stack other items on top of them without worrying about crushing or breaking them. Sturdy plastic construction and super easy to clean with a quick wipe down.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 67,
+          "parent_asin": "B076QPN519",
+          "timestamp": 1526675567280,
+          "rating": 5.0,
+          "title": "and better yet, can stack other items on top of ...",
+          "text_sha256": "90ce4ddbd8c939784b0bd6074c8e6a9a2fad03a4fe72e3ef955b4105d132425d"
+        }
+      },
+      {
+        "source": "review_022",
+        "kind": "review",
+        "text": "This filter will not work in most percolators. The problem is that the filter is a smaller diameter than the basket and it sticks up too high so that you cannot put the lid back on the basket. The basket lid would also make a lot of the water go outside of the filter instead of into it.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 69,
+          "parent_asin": "B002R8JAWC",
+          "timestamp": 1503873922552,
+          "rating": 1.0,
+          "title": "Not Useful",
+          "text_sha256": "6d87a1fce4fad0a17e6bda17b32eac97bb9481705d86ff8b722a566bfe7df893"
+        }
+      },
+      {
+        "source": "review_023",
+        "kind": "review",
+        "text": "This is great for a stove that has raised burners.  It gives extra counter space when only using two burners on the stove.  Great for small kitchen spaces.  Love the bamboo.  It's lightweight, durable and easy to clean.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 73,
+          "parent_asin": "B00JGM7Z5Q",
+          "timestamp": 1406596746000,
+          "rating": 4.0,
+          "title": "Great for extra counter space.",
+          "text_sha256": "c57771eee6f6ec5e71a7b5ca47ef298794dc2c677abc7966e0953e2de0952fd6"
+        }
+      },
+      {
+        "source": "review_024",
+        "kind": "review",
+        "text": "I have always been annoyed with the dripping of the refrigerator water dispenser. I am frequently having to clean the white mineral stains. This is a great idea! It doesn't quite fit my refrigerator, but it does cover the area where the drips usually land. The width is nearly perfect. It's just not as deep as the area. There are 4 pads which is more than I need. I think 2 would be enough so I could have one under the water hose and one in the laundry.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 75,
+          "parent_asin": "B0BYJ8JYL3",
+          "timestamp": 1671284245196,
+          "rating": 4.0,
+          "title": "Great Idea!",
+          "text_sha256": "bf2def314632cad0e622e89886560e5f6e22119c20d069f90d4b714080aec78a"
+        }
+      },
+      {
+        "source": "review_025",
+        "kind": "review",
+        "text": "This egg storage rack holds a lot of eggs. One rack holds 18 eggs. The spacing of the shelves in my refrigerator only fit one rack, so I am not using both of them right now. I have been putting the older eggs in the front and the newer ones in the back so we're using the older ones first. At first, the eggs weren't rolling forward when one was removed. We discovered that the rack was on the lip/edge of the shelf so we pushed it back a little and then the eggs were able to roll into position as ones were taken out.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 77,
+          "parent_asin": "B0B2LF85KR",
+          "timestamp": 1657569378399,
+          "rating": 4.0,
+          "title": "Holds A Lot of Eggs",
+          "text_sha256": "cd0130e9e25f4a25789aa3ee5265081e1a10d78c2279f1ca7806b46b0db72c04"
+        }
+      },
+      {
+        "source": "review_026",
+        "kind": "review",
+        "text": "I am very impressed with this herb keeper. It works really well! It is large, so I had to rearrange some things in my refrigerator to find a spot for it, but it's worth it. I often by fresh herbs and I always end up having to throw them away because they've gone bad. I am very pleased with this gadget!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 78,
+          "parent_asin": "B08SNMGB8X",
+          "timestamp": 1631544264500,
+          "rating": 5.0,
+          "title": "Works Well!",
+          "text_sha256": "e8a4f238b71b6f4bfdfefcf3f682795bb64072db49d20d8ea55703fd563a5a19"
+        }
+      },
+      {
+        "source": "review_027",
+        "kind": "review",
+        "text": "These door handle covers are quite festive. It comes with a pair - Santa and Mrs. Clause. They don't fasten tight enough to keep them where I want (the middle of the handles) and instead they fall to the bottom no matter what I do! They still look cute, but it's not exactly what I wanted. The stickers, however, are awesome! I have been putting them on the backs of my Christmas card envelopes.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 80,
+          "parent_asin": "B08CXQLP21",
+          "timestamp": 1607744645528,
+          "rating": 4.0,
+          "title": "Festive!",
+          "text_sha256": "d9f11c52018973bd89a4847f07763cadd186cbdc12e085ff48b4514346fd5094"
+        }
+      },
+      {
+        "source": "review_028",
+        "kind": "review",
+        "text": "I love having a refrigerator just for beer! We have half size refrigerator for drinks, but that gets full pretty quickly with water bottles, sodas, and juice. Now we can put the beer and malt beverages in this refrigerator and keep the rest of the drinks in the old one. The glass shelves are very sturdy and easy to rearrange. The older half size refrigerator has plastic shelves and when you put a lot of weight on the shelves, it has shown signs of cracking and bowing. Not the case with this refrig. I have filled it with a mix of beer and sparkling tall/slim cans. I might be able to get a couple more cans in there, but I think it's pretty close to capacity. It's easy to adjust the temperature with the digital display. It's doing a great job of keeping our adult beverages nice and cold.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 81,
+          "parent_asin": "B08JNS4F9Z",
+          "timestamp": 1605049666937,
+          "rating": 5.0,
+          "title": "Works Well",
+          "text_sha256": "a9092b955ce83cbc2208e36ddbcb223a59a261716d5146f4864ae0d4399f92df"
+        }
+      },
+      {
+        "source": "review_029",
+        "kind": "review",
+        "text": "Over the years I have developed my own morning time routine and coffee is a part of it. I have GERD so my GI specialist wants me to limit caffeine. I try to keep it at 1 cup every morning. This half-caff allows me to have a second cup! It tastes good, although I do had my flavored sugar free creamer to it, so I'm not drinking it black. The k-cups work well in my Keurig. This box has 100 k-cups, so that should last me a while.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 82,
+          "parent_asin": "B08BT6427P",
+          "timestamp": 1598042806409,
+          "rating": 4.0,
+          "title": "Tastes Good!",
+          "text_sha256": "89ac7e60c3d8b421567e6fea1a1c35843d6310a6386784d3433de9496730673f"
+        }
+      },
+      {
+        "source": "review_030",
+        "kind": "review",
+        "text": "This small stainless steel frothing jug is an excellent quality. It's sturdy. It's the perfect size for frothing milk for your coffee beverages. It's easy to clean and care for. I am very pleased with it.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 83,
+          "parent_asin": "B07JMNYK7X",
+          "timestamp": 1550680341487,
+          "rating": 5.0,
+          "title": "Excellent Quality!",
+          "text_sha256": "8e328cb5c8fe0b5ef428dcacd021edc481436f36725fbf6ee1d6f03aefea3f00"
+        }
+      },
+      {
+        "source": "review_031",
+        "kind": "review",
+        "text": "Love the convenience of doing laundry inside my apartment, but do have a problem attaching the drain pipe when ready to drain the tub.  Trial and error, I'm getting there.  I have done several loads and am pleased with this machine overall.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 90,
+          "parent_asin": "B0BWBF4MN1",
+          "timestamp": 1563070884871,
+          "rating": 4.0,
+          "title": "Quick and easy",
+          "text_sha256": "17ab7d017f32b5de69a203c0e9a10f04b67eafa83b6c6f011d5a888f332e9623"
+        }
+      },
+      {
+        "source": "review_032",
+        "kind": "review",
+        "text": "I work in a bookstore and so these little gadgets are great for keeping an eye on humidity and temperature. Really clear and easy to read screens and when tested against other devices these have come out to be the most accurate. Great little devices and very discreet looking if you don’t want a big ugly reader on the wall. Highly recommend.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 97,
+          "parent_asin": "B07QC7JRDP",
+          "timestamp": 1652793036100,
+          "rating": 5.0,
+          "title": "Excellent!",
+          "text_sha256": "a6f6f95933e5a72dc59ac4d1bfa3cbecccf02adb6c5013039f754f048364aeed"
+        }
+      },
+      {
+        "source": "review_033",
+        "kind": "review",
+        "text": "This washes clothes just as good as any washing machine. Only issues I have is it has the smallest drain hose and takes forever to drain. The spin cycle is a joke. Don’t buy it for the spin cycle it doesn’t help drying at all. Just a waste of time. I live in a dry area so this wasn’t very important for me. The basket is small and worthless. I just removed the basket and the clothes still agitate just fine.  It is much better than having to make stops just to do laundry while in the RV.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 98,
+          "parent_asin": "B09BVKDQMB",
+          "timestamp": 1659665799381,
+          "rating": 5.0,
+          "title": "Washes Good",
+          "text_sha256": "aa697da31a9d42aab00efe2fdcff88aaf6ee18370e21ef34a4e6aa3e79060691"
+        }
+      },
+      {
+        "source": "review_034",
+        "kind": "review",
+        "text": "Bought this to replace the busted plastic silverware holder for our compact dishwasher GE GSM1800. Why did I wait so long??? Why did I let so many forks fall through the bottom of the stupid thing??? This new guy is great.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 101,
+          "parent_asin": "B00LGU91RG",
+          "timestamp": 1547998721442,
+          "rating": 5.0,
+          "title": "Works like a charm!",
+          "text_sha256": "5ab1938bfb19c4e3d7732f01b81e7acd7a6c96055039973793078875358529dc"
+        }
+      },
+      {
+        "source": "review_035",
+        "kind": "review",
+        "text": "Dryer broke within a year.  I contacted Pandas service dept.  They wanted me to do my own trouble shooting and remove the back panel and do my own repairs!  Then when I explained I'm disabled they charged me $50 and replaced it with a cheaper and smaller model.  DO NOT BUY PANDA.  Worst service ever.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 103,
+          "parent_asin": "B073BLHCND",
+          "timestamp": 1605214223698,
+          "rating": 1.0,
+          "title": "WORST SERVICE EVER!",
+          "text_sha256": "17ade160d636c41bb3a50761c4fdc888efc826cb65906566fd4119e29abc29d2"
+        }
+      },
+      {
+        "source": "review_036",
+        "kind": "review",
+        "text": "These filters feel responsible environmentally and are the only ones I'll use with my Chemex.  It's kind of silly to use Chemex pots because they spill over, but I like that it's never on a hot plate, always makes a smooth tasty cup of coffee and it's just fun to use.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 104,
+          "parent_asin": "B00S1PW58Q",
+          "timestamp": 1676757881936,
+          "rating": 5.0,
+          "title": "Love my Chemex",
+          "text_sha256": "69a8f46a57dc3734c7fe13e73cc24e9d22a11dadaada83b77767ad0ceb644f19"
+        }
+      },
+      {
+        "source": "review_037",
+        "kind": "review",
+        "text": "These paper cone filters are so great!! No odor from the natural paper and they are so durable!! They do not impart any flavor into your brewing coffee!! Just great full coffee ☕️ servings!! Excellent value for your $!! Been purchasing these for at least  3 years!!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 105,
+          "parent_asin": "B07ZFNM7GV",
+          "timestamp": 1582434274486,
+          "rating": 5.0,
+          "title": "Durable and pure coffee taste.. no odors or taste from filters!!",
+          "text_sha256": "59f3b3992b9a1ca8113aa0725621e0b8b4431483d608a6504c63d1b5c1a4b060"
+        }
+      },
+      {
+        "source": "review_038",
+        "kind": "review",
+        "text": "I ordered these filters on the recommendation of another Amazon reviewer when I bought a single serve coffeemaker that allows you to use your own coffee without a special cup.  I like the filters, and I find that they eliminate most of the stray coffee grounds.  I find that some coffee grounds do escape the filter, though there is a secondary filter that catches them.  In the meantime, these little filters make it easier to clean the primary filter.  Therefore, I do recommend them and will buy more when I run out of these.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 106,
+          "parent_asin": "B0B57GSDMD",
+          "timestamp": 1391193504000,
+          "rating": 4.0,
+          "title": "Good filters for the right coffeemaker",
+          "text_sha256": "c7df074b109348e6b2a6bab1c646f90cb070c120df3acf4eb3c0de9215053c42"
+        }
+      },
+      {
+        "source": "review_039",
+        "kind": "review",
+        "text": "The freezer works well, is quiet and is good for a small space. It has a small dent on the corner but nothing to drastic. Thinker foam in the packaging could prevent that. I would give it more stars but somehow I made a duplicate order. No idea how, that part’s on me. I requested a return for one of the freezers more than a week ago and have had no response from the seller. Amazon indicated that the seller would email a return label within 48 hours. The extra freezer is in the original box waiting to be sent back.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 107,
+          "parent_asin": "B09S36KB72",
+          "timestamp": 1668265967357,
+          "rating": 2.0,
+          "title": "Seller not reponsive",
+          "text_sha256": "2189fcc3e78bb52ffb6dfb45714430f83eb81cc05d4d930b2c0b96987f717263"
+        }
+      },
+      {
+        "source": "review_040",
+        "kind": "review",
+        "text": "These are made of silicon so they're heat resistant and flexible and cover the spaces between my stove and counter with no gaps. My old ones were hard plastic that warped and even melted around the edges when they got too hot.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 109,
+          "parent_asin": "B07QQ8ZMCC",
+          "timestamp": 1591842870308,
+          "rating": 5.0,
+          "title": "Pretty cool",
+          "text_sha256": "d79936885e63b12078c5885370868c318729d84b1b9e358c5b804684c4d125cd"
+        }
+      },
+      {
+        "source": "review_041",
+        "kind": "review",
+        "text": "When the refrigerator door handle broke on our Frigidaire one of these was the perfect replacement.  Installation took a minute or two and only required removal of the two screws at the top of the door (don't remove the one screw that's lower down - the new handle slides onto it).  The only problem is that they're only sold in pairs and the other one only fits the freezer, not the refrigerator it break again.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 110,
+          "parent_asin": "B009UW4LS6",
+          "timestamp": 1487005443000,
+          "rating": 5.0,
+          "title": "It fits",
+          "text_sha256": "b4f832d0bb45bf8e99e785e89d666844bd4c692abd340a1495df5b76f48282b4"
+        }
+      },
+      {
+        "source": "review_042",
+        "kind": "review",
+        "text": "Exact same design that I needed. Because of machine oil used during the manufacturing process I recommend washing thoroughly before using. The tab is plastic, so my advice to you is not to clean them in the dishwasher using the heat dry cycle. It will melt the tabs.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 125,
+          "parent_asin": "B002ZHVU78",
+          "timestamp": 1580249380132,
+          "rating": 5.0,
+          "title": "Nice quality filters",
+          "text_sha256": "8f7a49681a8ad5e265860690a6a55fe6a10ad092792d04d8d8ec778274d0a380"
+        }
+      },
+      {
+        "source": "review_043",
+        "kind": "review",
+        "text": "Like anyone else im attracted to the rainbow aesthetic as it is pleasing to the eye. However; this rainbow is made of sadness as my Keurig doesnt register that im trying to make coffee and says that it doesnt recongize the K-Cup that im using. Its too late to return them as i didnt try and make coffee for a few months after buying this happiness imposter. I guess now i shall bury the bringer of sadness in a cupboard and let my ADHD do the rest. Outa sight outa mind.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 128,
+          "parent_asin": "B01ENXS1C8",
+          "timestamp": 1654018494272,
+          "rating": 1.0,
+          "title": "Rainbow of sadness",
+          "text_sha256": "2111863a306e2b58d46200964cd007d7616e5e382ee1c121a1c6d3d8849b6a4c"
+        }
+      },
+      {
+        "source": "review_044",
+        "kind": "review",
+        "text": "Fits great and is a great value. I have ordered these several times and they are great. I get a far better price from Amazon on these and they work lots better than the brand names I was buying at Walmart pre Covid19. I would recommend them to anyone.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 134,
+          "parent_asin": "B0BWCL9WCH",
+          "timestamp": 1583800393455,
+          "rating": 5.0,
+          "title": "Works great better than Works better than the ones I used to buy the ones I got in stores.",
+          "text_sha256": "7b2d5fd8c47fddaf26e63d9db77f00d1d0b2d8f193725ab45f2a9819d05ad009"
+        }
+      },
+      {
+        "source": "review_045",
+        "kind": "review",
+        "text": "Works great,  but get a air freshener for the area it’s to be used.  For the first day or two it made the whole house stink while running.  Shut it off a couple days and turned back on still a oil odor but not as bad with a battery powered air freshener.  Makes ice and works good though at least.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 136,
+          "parent_asin": "B07CJ962MB",
+          "timestamp": 1584383381239,
+          "rating": 5.0,
+          "title": "Perfect functioning icemaker freezer",
+          "text_sha256": "55a624e62e06985b5ae3caa7781be4baa2bf07b0fc88d39f8f28e3f458590316"
+        }
+      },
+      {
+        "source": "review_046",
+        "kind": "review",
+        "text": "Not worth the price.  Takes up too much space, putting water in for the wash cycle is difficult AND requires a space to drain the \"wash water\" into unless willing to hook it up to your kitchen sink, which is NOT Worth the effort.  Haul out a bucket of dirty dish water (kills weeds?)",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 137,
+          "parent_asin": "B0C6KFX9DC",
+          "timestamp": 1627695161046,
+          "rating": 2.0,
+          "title": "Rinses dishes....lovely,. could have saved  more than  the exorbitant price PLUS the pai",
+          "text_sha256": "94377771ceceefd654d8ff604e4cac886c270ce169668b21aeb196e829f1c7d6"
+        }
+      },
+      {
+        "source": "review_047",
+        "kind": "review",
+        "text": "Good price and seems to do the job except it leaves behind a slightly metallic taste to the water. 1 filter lasts us about 3-4 months for moderate usage in a 2-person household. That seems really fast to me when other brands have lasted 6 months or more.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 138,
+          "parent_asin": "B0BVFV4JD7",
+          "timestamp": 1631689907860,
+          "rating": 4.0,
+          "title": "Slightly metallic flavor",
+          "text_sha256": "a15a70b0992cfdb0d74dc5618331d370ab993a52b2b4631d62c595a3addb0716"
+        }
+      },
+      {
+        "source": "review_048",
+        "kind": "review",
+        "text": "I didn't expect “Waterdrop” to last as long or longer than the more advertised and/or expensive brands, but it does! My water has NO additional flavor - just pure water! AND one Waterdrop filter lasts us about 8-9 months vs. the usual 3-4 months of others we've tried. Impressive",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 139,
+          "parent_asin": "B0BVFQY9HH",
+          "timestamp": 1631689640587,
+          "rating": 5.0,
+          "title": "Longer lasting than others",
+          "text_sha256": "2f5e96d8b65371a0a5f5c0d88a35e1b68a8dc6a639eff8715f0caed30db011cc"
+        }
+      },
+      {
+        "source": "review_049",
+        "kind": "review",
+        "text": "This SmartWasher Benchtop pro cleaning system is probably one of the best tool cleaners I have seen, and used.<br />It is a genius idea to use micro organisms to eat away all the oil thats mixed in with the cleaning solution.<br />Knowing that they have use the same system for oil spills in the Gulf of Mexico, makes me feel allot better about eco-friendly parts parts of the system.<br />I’m curious to see how long it takes for it to eat away and keep the solution clean, so far the solution that’s coming out is still clean<br />Looking and there’s not an odor residue either, and I’ve definitely used it on allot of oily small pieces,and gears for motors.<br /><br />Hope this helps<br />I recommend this SmartWasher.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 145,
+          "parent_asin": "B07TS53DYQ",
+          "timestamp": 1575092966862,
+          "rating": 5.0,
+          "title": "Recommend this SmartWasher..Awesome.",
+          "text_sha256": "baed16f072a949f630c675b48e23301dca8cbe09a8959f387178fd2ff92b00eb"
+        }
+      },
+      {
+        "source": "review_050",
+        "kind": "review",
+        "text": "Our refrigerator didn't come with an ice maker and trays are a pain and take up too much space. My uncle gifted me his old one to see if I could repair it but it was not meant to be. So I ordered this one. It's just about perfect for our little family.. it has no problem at all keeping up with our usage. If I could change anything it would have been a larger container for the ice but it really doesn't need that unless we have some kind of big gathering and that's incredibly unlikely lol.<br /><br />It's perfect for our family - three adults and the occasional pieces of ice in the dogs and cats water bowls.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 152,
+          "parent_asin": "B09NR62M32",
+          "timestamp": 1596214853450,
+          "rating": 5.0,
+          "title": "I love my little ice maker",
+          "text_sha256": "756dd1846dd168946a7b1e2d98c3e5cfe76b4aa2c9c9c992499103dde6cfc180"
+        }
+      },
+      {
+        "source": "review_051",
+        "kind": "review",
+        "text": "Let’s just be honest, I hate changing the fridge water filters as it’s been sometimes nearly impossible to turn them with our arthritic hands, not to mention laying down on ceramic tile floor to try. This brand has to be the easiest application I’ve ever used. My Kenmore Elite side by side, gulped it in like a pleasant dessert. I did not encounter any resistance like some of the others.  I’m grateful that I found these.  I like the flavor, the fit and now the fridge will help keep us hydrated 💦",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 157,
+          "parent_asin": "B077S7K2SN",
+          "timestamp": 1559535425565,
+          "rating": 5.0,
+          "title": "Easier than other brands, great flavor.",
+          "text_sha256": "2e9d33e2d3afc271c0dd0b3082d04c16ea3ecc3fcb80896b3de5305ad2b375c9"
+        }
+      },
+      {
+        "source": "review_052",
+        "kind": "review",
+        "text": "I bought these at a recommendation by another reviewer to line the mini coffee basket for my Hamilton Beach Flexbrew. I see less of the fine grinds at the bottom of my cup using these, that’s a plus. But what I really like about these are that when clearing the used grounds I no longer have to whack the brew basket half a dozen times, one shake is it! It isn’t a perfect fit, but does the trick. They are 2.5 inches wide.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 158,
+          "parent_asin": "B0B57GSDMD",
+          "timestamp": 1534436675533,
+          "rating": 5.0,
+          "title": "Happier mini Brewing now for my Flexbrew",
+          "text_sha256": "8e75bd248929729adf70affba813976cfc26b937a3c76e0295758db40ffb926d"
+        }
+      },
+      {
+        "source": "review_053",
+        "kind": "review",
+        "text": "We just had a Samsung gas range installed and I kept spilling things. I ordered this liner. It arrived today and is perfect. I am ecstatic. No more worrying about overspills on the new Samsung Gas Range. 5 stars.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 163,
+          "parent_asin": "B09G76121T",
+          "timestamp": 1636062956345,
+          "rating": 5.0,
+          "title": "Samsung perfect fit.",
+          "text_sha256": "946e6f3a2386fa00eed7335781305ebf8a497fdfddd5da67f58543f559fe08ac"
+        }
+      },
+      {
+        "source": "review_054",
+        "kind": "review",
+        "text": "I have been buying the Samsung filters at Lowe's for $50 plus tax. They last 6 months. I started researching replacement filters and tried a couple before this brand. I have purchased these about 4 times. They last 6 months each and are $18.00. I can handle that. If not installed properly they can back out and leak. Be sure to apply with a firm hand.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 165,
+          "parent_asin": "B00L1JT4YM",
+          "timestamp": 1477791878000,
+          "rating": 4.0,
+          "title": "Great filter.",
+          "text_sha256": "8fbe20abc9c28e3e8bca23a614c50fa28766f5d4878d5c92984e22881d7da748"
+        }
+      },
+      {
+        "source": "review_055",
+        "kind": "review",
+        "text": "Of course, your bake element goes out at the worst time (mine went out the day before Thanksgiving). That said, ordered this piece, watched a YouTube video on how to install it (which was really easy!), and presto! The oven was working again.<br /><br />And it was a great price vs. some other baking elements I saw. Would recommend this!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 171,
+          "parent_asin": "B08FDD8GZN",
+          "timestamp": 1640810538428,
+          "rating": 5.0,
+          "title": "Works great! And a great value!",
+          "text_sha256": "3fde17a0195011648ade537049a60cf9ee1426e0d6b17b94b6b65215ef48226c"
+        }
+      },
+      {
+        "source": "review_056",
+        "kind": "review",
+        "text": "There are 40 #4 cone coffee filters in this package for the current price of $7. This is more than 4 times the price of what I can get at my local store. I can get 100 of these type filters for $3.42.  Nevertheless, these work as designed and are a perfect coffee filter option.<br /><br />I attached before and after photos. Note that I didn't realize my unit is more basket type so I should not have used a cone filter; this is why you see the filter below the rim. However, if I had a cone basket it would be at the rim.<br /><br />I like these filters but they are pricey. The price is the ONLY reason I rated them 4 stars.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 178,
+          "parent_asin": "B08F9VXZBM",
+          "timestamp": 1624554564327,
+          "rating": 4.0,
+          "title": "Works fine like every other filter I tried previously; at bit pricey",
+          "text_sha256": "934e552435c82437ef364c8136fab143c2e6a98be901063f830e1bc99f8bcf42"
+        }
+      },
+      {
+        "source": "review_057",
+        "kind": "review",
+        "text": "This works in my Frigidaire Model J51-23, so what's not to love. It is exactly the same filter as the one that came with the fridge. Also, it was easy to install.  I removed my old one by pressing in and then pulling out. To install this one, I removed the cover on the prongs and then lined the ridge line up with the receptacle and pushed it in place.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 179,
+          "parent_asin": "B0045LLC7K",
+          "timestamp": 1502064979247,
+          "rating": 5.0,
+          "title": "Original Frigidaire water filter that is easy to install",
+          "text_sha256": "1d8a13290bbff89822dcfc8d81da359dd0a960e2f84b04f59b612728c72da9b5"
+        }
+      },
+      {
+        "source": "review_058",
+        "kind": "review",
+        "text": "I just needed a little extra freezer space, this fit the bill perfectly! It actually holds a lot more than I expected. Delivery was very fast and setting it up was a breeze. Switched the door to open from the right and let it stand for about a day per instructions. I have not been disappointed. Highly recommend if you’re looking for a little extra freezer space without taking up a lot of space.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 186,
+          "parent_asin": "B09B1JFMQQ",
+          "timestamp": 1666720099263,
+          "rating": 5.0,
+          "title": "Great little freezer",
+          "text_sha256": "288a3c16f5cb3068ec1ca4dd910f2861da8905f51185e896bfac334839e47b9f"
+        }
+      },
+      {
+        "source": "review_059",
+        "kind": "review",
+        "text": "This does make new ice pretty fast and takes up very little counter space. The only reason for 4 out 5 stars is that the ice tends to melt kind of fast.  I've double checked to make sure everything is closed on the machine, and that it's not too close to the wall or anything else.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 187,
+          "parent_asin": "B0C1SD4213",
+          "timestamp": 1628132964799,
+          "rating": 4.0,
+          "title": "Fast little ice maker",
+          "text_sha256": "3e56ffb0447878c2c7bdac20ce24fab6c454dfcceaa58a65f348c6aadb5e2548"
+        }
+      },
+      {
+        "source": "review_060",
+        "kind": "review",
+        "text": "These are super easy to set up. I like that once you have whatever you put on it you can lower the feet and it's basically there until you raise the feet again. On the other hand if you want something that you're going to be moving frequently like a portable washing machine, this is great for that too. Just don't lower the feet and you can move it wherever you want with the built in wheels. Highly recommend.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 188,
+          "parent_asin": "B07RR33LJ1",
+          "timestamp": 1614043620941,
+          "rating": 5.0,
+          "title": "Excellent stay put stand or portable roll about",
+          "text_sha256": "d14bdae1f61abceba9bc9d177f26975678964206d9be80a0fcf141f20cf2f9a0"
+        }
+      },
+      {
+        "source": "review_061",
+        "kind": "review",
+        "text": "Couldn't get it to work. water valve opened and flooded my freezer and floor. Hired an appliance repair expert.  Determined that the unit was assembled wrong. Fingers and timer in wrong position. ordered an OEM part and it started working right away. Spent days trying to figure the Supco out. Bad quality control.They could not possibly have tested this before sending it out.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 195,
+          "parent_asin": "B0042U16YI",
+          "timestamp": 1392505930000,
+          "rating": 1.0,
+          "title": "Go with OEM instead",
+          "text_sha256": "ddf4b257b463c3cb8ce242db2f152c5fa80e7718a3b1f1e11be20f6c159e2c2b"
+        }
+      },
+      {
+        "source": "review_062",
+        "kind": "review",
+        "text": "I love the ease of using and making my capsule.  The ‘cap’ top makes sealing the foil sooooooo easy and accurately.  Much better than using your fingers, which is what I use in my other refill kit.  This additional piece gets my thumbs up.  Very good value with the 100 foils.  Works really well with my machine.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 196,
+          "parent_asin": "B09PYR3CHR",
+          "timestamp": 1628344707713,
+          "rating": 5.0,
+          "title": "This is the one that you need!",
+          "text_sha256": "62e4b49b1feaf6bb311d4e506d488b28c3beb3f8a43e452bfbecee013587eaeb"
+        }
+      },
+      {
+        "source": "review_063",
+        "kind": "review",
+        "text": "so many uses these maison jars. I love the versatility as you could make preserves or pickles.  That aside, the humidity jar is useful for my special grains, which keeps them from moulding until I can 'mill' them for baking.  when I dont have grains, I could use this for my sourdough starter - large enough when I am baking a lot.  I love it is made of glass - sustainable and easy to clean in dishwasher.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 197,
+          "parent_asin": "B08H6D6HJ4",
+          "timestamp": 1587837937909,
+          "rating": 5.0,
+          "title": "love it for so many purposes.",
+          "text_sha256": "e7a2dd21b4385c3252d23edb63aa52eeac6c661a992ccc8b3535ec2f8e37a4c5"
+        }
+      },
+      {
+        "source": "review_064",
+        "kind": "review",
+        "text": "I was looking to keep our budget with our new found ways to enjoy our nesspresso and different coffee beans.  These seals work perfectly with the sealpods and hence the offered lower price did swing us to try them.  we will keep using them as long as they are offering lower pricing.  They fit.  we did not experience anything with the quality of the seals with over 30 separate issues.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 198,
+          "parent_asin": "B0C6XG2JSG",
+          "timestamp": 1553696822242,
+          "rating": 5.0,
+          "title": "Works with seal pods",
+          "text_sha256": "4fefdeae241734dce7aaa496c958601ba59ca37db920dd43f7acb0e808520dc1"
+        }
+      },
+      {
+        "source": "review_065",
+        "kind": "review",
+        "text": "I have been trying to find something that cleans my 6 year old dish washer and in the past it was run the machine empty.  Although we have never noticed any deterioration in the wonderful cleaning of our dishwasher, I was super excited to find the branded cleaning product so it can have its own spa day!  It certainly left the interior of my washing machine smelling that 'fresh' bleached smell, which for us who have gone 'green', I hope it s gentle to the environment.  The product tells you to use it couple times a year, but since we are quite careful not to put heavy greasy dishes, I will try it once a year.  We also use a low sud and environmentally conscious tablet (ecover) that also helps to clean your dishwasher.  I am happy we found it and to keep our dishwasher functioning longer!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 199,
+          "parent_asin": "B0047PF5MM",
+          "timestamp": 1327922620000,
+          "rating": 5.0,
+          "title": "Finally, the branded product to clean my Miele!",
+          "text_sha256": "3fbe21e029b2b1d4459a324cf9be6e9c24c842da34af500f3400ad822afc2a65"
+        }
+      },
+      {
+        "source": "review_066",
+        "kind": "review",
+        "text": "Perfect!  I am not typically &#34;handy&#34; - my husband actually takes care of things that require one to be &#34;handy&#34;.  However, I changed these parts on my dishwasher by my self and am quite proud over it!  The instructions were a little challenging, but after spending 15-20 minutes changing the first side - it only took about 5 minutes to change the second side.  If I can do it, anyone can!!<br /><br />The quality of these parts are a huge improvement over the original parts and I know they will not need to be changed again for a very long time!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 200,
+          "parent_asin": "B00SPYDSFC",
+          "timestamp": 1447266150000,
+          "rating": 5.0,
+          "title": "Much better quality than the original!",
+          "text_sha256": "9c5eeead6fa8b360e3e74d69831b09f33453c107a109d5730bf266dbc7f584ca"
+        }
+      },
+      {
+        "source": "review_067",
+        "kind": "review",
+        "text": "I don’t even understand this icemaker. It does not keep the ice cold at all. So you make ice, and then the ice melts. It just doesn’t work well. And it takes far too long to make ice for it to be useful. I tried leaving it out for a party, thinking that everyone have fresh ice, with the ice is always either half melted or people are sitting around waiting on the thing to finish making ended up absolutely hating it. Plus it takes up so much room. And it’s so difficult to store, because you can’t tip it in anyway because of the refrigerant in it.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 209,
+          "parent_asin": "B08YR8KB69",
+          "timestamp": 1644274462894,
+          "rating": 1.0,
+          "title": "Awful",
+          "text_sha256": "06451d754bf41473599b91a35eaee65139d3012a95285bf84660f4edea8e4da2"
+        }
+      },
+      {
+        "source": "review_068",
+        "kind": "review",
+        "text": "Beautiful but very thin & warped. The warping COULD possibly be that they were wrapped & taped so tightly but I was unable to get them to lay flat. Even on a completely flat surface, they were still teetering. They only serve their purpose if you weigh them down....which defeats the purpose. So, my wife made a tier tray out of them. 🤷‍♂️",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 210,
+          "parent_asin": "B077Y7T7MX",
+          "timestamp": 1637362939254,
+          "rating": 2.0,
+          "title": "A bit flimsy & warped",
+          "text_sha256": "e637fe799acc113b2559daf93b114141b0e8a816035a9ab66b4da2ff670f0f29"
+        }
+      },
+      {
+        "source": "review_069",
+        "kind": "review",
+        "text": "The main problem that appears to not be disclosed is that it only displays dry, normal, wet in a narrow \"comfort band\" of temperatures. I expected a much wider band to know how close my environment is to being too damp or dry for storing things. Kind of useless piece of junk in terms of the hygrometer.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 214,
+          "parent_asin": "B0749FRSFG",
+          "timestamp": 1542073170452,
+          "rating": 2.0,
+          "title": "Nice and big (the only good point)",
+          "text_sha256": "ebf7ec76094015a83be7c6b0001b7ad98e4c0df97b64e6502c9c69ba7cdab68f"
+        }
+      },
+      {
+        "source": "review_070",
+        "kind": "review",
+        "text": "I do not like that the spin cycle is smaller then the washing side. It takes up a hell of a lot of time. I do not like that the drain tube is at the bottom. You have to lay it flat in a bathtub or we put it in a huge trash bag on the floor and held it till it was done draining. Then dumped in the sink or tub. A lot of work!! The spin cycle side is extremely touchy. You can put two or three pieces of small clothing and it'll still knock around like crazy. I don't recommend this unless you don't have a washer and dryer and cannot afford to get to a laundro mat. This spin side does not dry! You will need to hang clothes to dry or get a portable dryer like we did.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 219,
+          "parent_asin": "B07NBKGNJ2",
+          "timestamp": 1584672000352,
+          "rating": 3.0,
+          "title": "Time consuming and tiny",
+          "text_sha256": "b9ef1609dba0bb6a1163803a58812f7c46a4b5e2a0927307dcfd11103c0195c4"
+        }
+      },
+      {
+        "source": "review_071",
+        "kind": "review",
+        "text": "This mini fan does a good job of keeping you cool. It has three fan speeds along with misting functionality. You can add ice water to a small compartment to turn the fan into an evaporative cooler. When using this function, it's best to use distilled water. There's a flexible handle that can be used to hang the fan if wanted. You can use it as a night light or as color therapy with or without the fan. There's also a useful timer function. This is a good buy!<br /><br />Thanks so much for taking the time to read this review. I hope the information that I've provided makes your decision a little easier.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 228,
+          "parent_asin": "B08887Z8LP",
+          "timestamp": 1594920278331,
+          "rating": 4.0,
+          "title": "Cool!!",
+          "text_sha256": "966761d6010cc860fbe3c7bfa95b1892de993d63939bff55f8bcbcf5a1d71444"
+        }
+      },
+      {
+        "source": "review_072",
+        "kind": "review",
+        "text": "Just one of those things that you find breaking after about 10 years of use... but luckily found a genuine replacement item for a reasonable price and, when it arrived, it was packaged well, looks and fits great.<br />Thank you.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 231,
+          "parent_asin": "B004H3XW1A",
+          "timestamp": 1594011729998,
+          "rating": 5.0,
+          "title": "As promised, works great, looks great!  Thanks!",
+          "text_sha256": "8763f2b36bffebd47787689167fca5ed4a46bc1a08590352023e4df36fedf477"
+        }
+      },
+      {
+        "source": "review_073",
+        "kind": "review",
+        "text": "[[VIDEOID:6abe74a26409d2b6f1a9930a8014c3c1]] Would be nicer if it gripped better. Also if it only had maybe one large side pockets or even two it'd be more useful because the three are too small for any functional use. But I still like it because it protects my dryer from any scratches",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 234,
+          "parent_asin": "B08HJH2NN5",
+          "timestamp": 1654528074302,
+          "rating": 5.0,
+          "title": "Nice. Looks clean",
+          "text_sha256": "5f6836bd1445acc9d0685089193a2d2a4883ef6a3709a23d4938671ad11bb160"
+        }
+      },
+      {
+        "source": "review_074",
+        "kind": "review",
+        "text": "Bought this to replace my smaller portable wash machine! Large wash basin! I can wash all my clothes in one load! The spinner is amazing! Spins items practically dry! It can get off off kilter and I just hold it until it stops! No more wasting quarters in the laundry room!!! Wish I had this machine a year ago!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 235,
+          "parent_asin": "B0C6FBKY17",
+          "timestamp": 1659304019636,
+          "rating": 5.0,
+          "title": "Great money savor!!!",
+          "text_sha256": "0fa68a90bbd96c5242cbd0bfd6ccfd9a2af23615ee418b6552023486fcf6ce1f"
+        }
+      },
+      {
+        "source": "review_075",
+        "kind": "review",
+        "text": "This piece allows me to use current water filters for my 1998 GE Profile Performance fridge - Model TPS24PBBA BS. It was more difficult for me to remove the plug than it was to screw in this adapter and add a filter.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 241,
+          "parent_asin": "B003BIGDLS",
+          "timestamp": 1599089126111,
+          "rating": 5.0,
+          "title": "essential part for an older fridge",
+          "text_sha256": "e62b40747d0c2e61799d45bad90e2c2c0f0fee047bd975cc7b87e128e00e7ac0"
+        }
+      },
+      {
+        "source": "review_076",
+        "kind": "review",
+        "text": "these Ultrasac 18-gallon white plastic bags are exactly what I was looking for. They work well in my 15 gallon trash can. By having a different color, weight and feel they are easier to identify and hold up a lot better than the usual black garbage bags.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 244,
+          "parent_asin": "B0C9MRH82R",
+          "timestamp": 1648929126845,
+          "rating": 5.0,
+          "title": "Love the thickness and easy separation",
+          "text_sha256": "42578d6e75c155a598e153a68002a4b55756a36168a1899567d23408ab78321a"
+        }
+      },
+      {
+        "source": "review_077",
+        "kind": "review",
+        "text": "I use these daily with 2 pour over coffee carafes. This is my second order. They are tall enough that they extend above the rim of the cone strainer, so coffee grounds never spill over the top into the pot. Love that these are not bleached. They each have a convenient grab-tab that makes it super easy to pick only 1 at a time, with one hand. (Nice little feature) The paper is strong enough to hold soaking wet grounds when I remove it to throw away, without tearing. All PROS, no CONS from this happy customer.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 247,
+          "parent_asin": "B0BX3BTN3B",
+          "timestamp": 1551560529283,
+          "rating": 5.0,
+          "title": "Nice tall coffee filter cones",
+          "text_sha256": "18ac3b4969c4cf7dbbf01a6ec4bb7ee23f6d3eefb5ff3ca64c7d24c5a7a856ff"
+        }
+      },
+      {
+        "source": "review_078",
+        "kind": "review",
+        "text": "It's ok. Mine doesn't stay closed and it's difficult to clean. Even when I use a baby spoon to scrape it clean, I find I have to rinse out the grounds, which will eventually create a build-up problem in the kitchen drain. Might try the paper filter insets, but  besides an additional cost, they will probably make it even more difficult to keep this closed.  Love the idea of this, just needs a bit of a design tweak.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 250,
+          "parent_asin": "B014LOFZTQ",
+          "timestamp": 1478793170000,
+          "rating": 3.0,
+          "title": "It's ok",
+          "text_sha256": "54be308603af61c43dc990038a46f94912254c1b6e479aacee60668de6eee76f"
+        }
+      },
+      {
+        "source": "review_079",
+        "kind": "review",
+        "text": "These drip pans are well worth the money. The quality is great and they clean up in a snap. Throw them in the dish washer or scrub them with a a brillo pad....they keep on gleaming. I have used the discount drip pans in the past and find I need to replace them, often.  I have had the Range Kleen drip pans for almost a year now.  Wonderful product.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 251,
+          "parent_asin": "B000I5SETG",
+          "timestamp": 1314542559000,
+          "rating": 5.0,
+          "title": "Well worth the money",
+          "text_sha256": "4e9ccc8b35cc988bb0b7337dde76ed383ff52d227277c5c697c727c3fb80baef"
+        }
+      },
+      {
+        "source": "review_080",
+        "kind": "review",
+        "text": "I thought we needed a new oven, but turned out to be the control panel. My brother installed it in no time, and it works perfect, so far. The only complaint is that it doesn't come with the control panel faceplate, so if you can't peel the old one off, you'll have to buy a new one for a ridiculous. $40.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 258,
+          "parent_asin": "B00MOCOVLG",
+          "timestamp": 1673127864530,
+          "rating": 5.0,
+          "title": "So far, so good",
+          "text_sha256": "08fba7b507ad761cbcbd8341f8f24b1aab1c0fa91e1a54e768f787e65c28ff22"
+        }
+      },
+      {
+        "source": "review_081",
+        "kind": "review",
+        "text": "Excellent price for water filters & air filters, LG three door dual ice makers. These fit perfectly, great price, convenient prompt shipping. Will buy again. Excellent value. Very pleased with this purchase. So many variations to choose from & these worked out great for my unit. Easy to research your unit & make the correct purchase.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 270,
+          "parent_asin": "B07VPJ1NTR",
+          "timestamp": 1620924025783,
+          "rating": 5.0,
+          "title": "Shop It Buy It",
+          "text_sha256": "28705c0ff8ac02ab43b1d8fc47317fbb34af98a0600bef48457395663b0e5941"
+        }
+      },
+      {
+        "source": "review_082",
+        "kind": "review",
+        "text": "I live out here in Arizona, I put this little refrigerator in my bathroom because I have a lot of products that I put on my face and serum’s , creams body lotion and other things. It came dented but I would not send it back because it works just as expected!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 273,
+          "parent_asin": "B0C69HCVRM",
+          "timestamp": 1623475890301,
+          "rating": 5.0,
+          "title": "Wow",
+          "text_sha256": "f5cab9604138c20e05b9bc61e2c47f18134f7ae039378ecea6e06838761ad07f"
+        }
+      },
+      {
+        "source": "review_083",
+        "kind": "review",
+        "text": "I checked with customer service before purchasing to make sure this stove would work off grid in my camper.  They said yes.  Wrong! This must have  120v connected to work.  So, this won’t work off grid OR in a Power outage.<br />Ruined a 400 dollar countertop in my camper installing a propane stove that won’t work off grid.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 277,
+          "parent_asin": "B0BRLTHLLG",
+          "timestamp": 1593539565106,
+          "rating": 1.0,
+          "title": "Must have 120v to work!",
+          "text_sha256": "eeb70cb2c373064ee263f160740499a15d07caddbf52b6bc476abec17c0e7508"
+        }
+      },
+      {
+        "source": "review_084",
+        "kind": "review",
+        "text": "I have a multi-use coffeemaker that makes a ton of coffee and tea drinks. It has a frother attachment. I'll heat up the milk  in the microwave in a glass and pour it in the pitcher and froth it.<br /><br />TIP: As a former barista, I know how to make the perfect froth. When using the frother attachment, I move the pitcher up and down until the milk is almost at the top, then carefully pound it on the kitchen counter a few times. As I add honey to my coffee, the frothed milk gets a dense foam. I'll add the froth to the cup, then pour the milk in. You can make the perfect latte or cappuccino by using this method that is even better than any you'll get at a cafe.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 279,
+          "parent_asin": "B08PNT3BLH",
+          "timestamp": 1643732714311,
+          "rating": 5.0,
+          "title": "Great for lattes!",
+          "text_sha256": "a18eea36a1e65c2ff1b8498a4928490df54cd5e930c8094ae72881cb37480268"
+        }
+      },
+      {
+        "source": "review_085",
+        "kind": "review",
+        "text": "My filters arrived very quickly (2 days). However, even though the box states the same filter # compatible with my Samsung #DA29-00020B, they do not fit. This filter would not go all the way in, therefore I could not lock it in place. When I compared it with the filter I removed I could see the top of this filter where the opening is, is way different. I will be returning these.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 286,
+          "parent_asin": "B0C7LQXQN7",
+          "timestamp": 1500650311582,
+          "rating": 1.0,
+          "title": "Does not fit.",
+          "text_sha256": "368bea06340ae6c5661c5999b0394083e493152284a88ff7d2eecba5fd09bc56"
+        }
+      },
+      {
+        "source": "review_086",
+        "kind": "review",
+        "text": "These fit the stove well, look good, do the job, but they have nothing holding them in place and are too easily moved out of position.  They need some double sided tape or something to hold them in place.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 311,
+          "parent_asin": "B0C7KTD41L",
+          "timestamp": 1672704760870,
+          "rating": 5.0,
+          "title": "DO THE JOB",
+          "text_sha256": "49380204c99687e047719db11d604f6593440ed7a0c656aea752381d2c0c1df7"
+        }
+      },
+      {
+        "source": "review_087",
+        "kind": "review",
+        "text": "I tried other stores and they were asking $21, this fit my Keurig perfectly! So glad I found it on Amazon! I highly recommend it as my pin in my machine broke and I thought I would need a whole new machine. Uhuh!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 315,
+          "parent_asin": "B07BFGZQ65",
+          "timestamp": 1623894762012,
+          "rating": 5.0,
+          "title": "Perfect purchase!",
+          "text_sha256": "f4582493d2c74fdea0fd9566f0594fa0c46884dcb20cae92fe0a3aa8a62e78bf"
+        }
+      },
+      {
+        "source": "review_088",
+        "kind": "review",
+        "text": "I bought this to fix my Whirlpool dryer that was not drying properly.  Specs said these were the elements/parts needed to solve the problem. The problem is that not all the parts were compatible with my dryer. The heating element and thermal fuse worked and the others did not. I had to buy additional parts to replace the non-compatible parts. In the end, it cost me twice as much and three extra days to make the repair.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 321,
+          "parent_asin": "B07TT21PJ4",
+          "timestamp": 1654694110233,
+          "rating": 2.0,
+          "title": "Did Not Fit",
+          "text_sha256": "927e8183aeb1998115a87e14d5fd9b46641665c15d256aa3c0a37abe0057edf2"
+        }
+      },
+      {
+        "source": "review_089",
+        "kind": "review",
+        "text": "Vacuum attachment arrives bent in half and it makes it ineffective. The handle comes off the brush. One review says to bake attachment to soften and then straighten but there becomes a point of ridiculous.  Returning it and off to Home Depot so I can see what I am buying.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 322,
+          "parent_asin": "B07J1XG1XD",
+          "timestamp": 1596716694007,
+          "rating": 1.0,
+          "title": "Piece of junk.",
+          "text_sha256": "b258c533cadefbded619e8757fae25575cba71338d1d1f9bdce1f34754bfe635"
+        }
+      },
+      {
+        "source": "review_090",
+        "kind": "review",
+        "text": "I needed for a Whirlpool side by side light kit. First the OEM freezer light went out, lived with it dark in the freezer. Then a year later the top fridge light went out and took the back fridge light with it. Couldn't live with a totally dark fridge and freezer. looked around and found best prices here at Amazon for all new light kits. Anyhow, a bit of brute force to pop out the old lights.  Now, its lit up brighter than I even remember the old ones being. I did wait over a month to be sure they did not die right away as some mentioned. Hope these lights last till I sell the house or have to replace the fridge many years from now.<br /><br />If the brand of fridge is listed. Give them a try. Happy I did.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 325,
+          "parent_asin": "B0BCFC29MD",
+          "timestamp": 1677618786494,
+          "rating": 4.0,
+          "title": "Worked for me...so far",
+          "text_sha256": "4430f1db5033eb182b186fd5f38e59ba416f9d169accbf65ba6b10aa327112f2"
+        }
+      },
+      {
+        "source": "review_091",
+        "kind": "review",
+        "text": "I must admit, my husband and I weren't convinced this would work so great.  We were quickly proven wrong; this works and it works well. It is SO easy to use. Requires 2 AAA batteries (not included) which are simple to install in the base. The instructions say to put frozen beer in the dispenser-we didn't freeze ours, we used VERY cold beer. Place the dispenser in the base, press down (not with force) and within seconds...FOAM!  Its pretty neat. The beer looks and tastes like its just been tapped. Without a doubt, this is worthy of gift giving. The price is reasonable.<br /><br />Recommended!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 332,
+          "parent_asin": "B0B5DHGWDV",
+          "timestamp": 1664933314560,
+          "rating": 5.0,
+          "title": "Foam in a Matter of Seconds!",
+          "text_sha256": "20ed9f5046e1b735dda2bcb21aec87eba8782a83f0d7b4acdac0a44d09b419ac"
+        }
+      },
+      {
+        "source": "review_092",
+        "kind": "review",
+        "text": "These MaxRona reusable K cups are exactly what we needed for our Keurig brewer. They're simple to use, fit perfectly in the machine and allow us to brew whatever coffee/tea we want-we're not tied down to buying K cup pods only for our machine.  They do not, in any way, change the flavor of the beverage being brewed in the brewer.  Every cup we brew is delicious and perfect.  While the reusable K cups are dishwasher safe, our is broken so I hand wash them after each use. They clean well with no issues.  I love the flexibility of being able to brew anything we want that comes with these reusable K cups.  They're wonderful but if you're not satisfied, MaxRona offers a 100% money back or replacement guarantee!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 333,
+          "parent_asin": "B08888J5W1",
+          "timestamp": 1595109049365,
+          "rating": 5.0,
+          "title": "Flexibility To Our Brewing !",
+          "text_sha256": "ecc51897ffe54a741a19e149078734380ddf4536caa4493b074beb4a0d9d3769"
+        }
+      },
+      {
+        "source": "review_093",
+        "kind": "review",
+        "text": "Simply put: if you have a refrigerator that requires Sears water filter #9030, buy this one instead! This one functions identically to the Sears filter for less than half of the cost! And as a bonus, you can subscribe to have this billed and mailed to you automatically every six months which will save you even a couple of more dollars than the price listed above. I subscribed to save the extra $ but know that I do not need to replace my filter every 6 months. The subscription service allows you to postpone/place on hold your next shipment - so it is easy to save money and have the next delivery sent when you actually need it.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 344,
+          "parent_asin": "B000KI3O1O",
+          "timestamp": 1346204822000,
+          "rating": 5.0,
+          "title": "Best replacement for Sears part #9030",
+          "text_sha256": "0e39db83d5f36228e88283b01ab53964bc940d286122270010792f65ecc878b2"
+        }
+      },
+      {
+        "source": "review_094",
+        "kind": "review",
+        "text": "My son-in-law looked this switch up and found it on Amazon. Within minutes of its arrival, I had my Kenmore dryer working again! I had not fixed it in over a year because I couldn't afford the cost of a repairman coming to the house, finding the part needed and then probably needing to come back to replace and install it. Just as stated, it was an exact fit.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 347,
+          "parent_asin": "B0BVR77MZJ",
+          "timestamp": 1563716198250,
+          "rating": 5.0,
+          "title": "Saved a Bundle! No repairman needed!",
+          "text_sha256": "040c33ef6a7e4e25a1b693eabef283d2516fdc491687e54fd6a195951c86cf05"
+        }
+      },
+      {
+        "source": "review_095",
+        "kind": "review",
+        "text": "This washing machine is the noisiest!!!  And it's not just washing sounds that are loud.  It has different sounds depending on the setting.  This machine sounds like it's going to either explode or grind to a halt (with all the water in it) at any second.  Before the manufacturer's warranty expired we received a replacement machine, which was noisier than the one it replaced!  After the manufacturer's warranty, thank God we had the extended warranty, we had 3 repairmen come out until finally they gave us a credit to purchase another washer.  (Beware:  with extended warranties, you receive a depreciated payout - not enough to purchase a new machine).",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 356,
+          "parent_asin": "B00U7XGH52",
+          "timestamp": 1562503801821,
+          "rating": 1.0,
+          "title": "This is an awful product!",
+          "text_sha256": "6db98795e52fc796884117b5c4d2fd2ba3e25e87eb119e471aede129f9abd43e"
+        }
+      },
+      {
+        "source": "review_096",
+        "kind": "review",
+        "text": "oh my gosh, this is the noisiest machine I have ever owned!  you can hear the squealing and knocking across the house.  just can't believe such an expensive, name brand washer sounds like it does.  on the other hand, very very happy with it's mate - the Whirlpool Cabrio Dryer.<br /><br />..... but they're a pair :(",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 358,
+          "parent_asin": "B00PI74MMM",
+          "timestamp": 1554383639632,
+          "rating": 1.0,
+          "title": "SO NOISY!!!",
+          "text_sha256": "c51174472ee95bf20eecff4374bf6b47fa0c04ffb532f265c4c5042601e9af59"
+        }
+      },
+      {
+        "source": "review_097",
+        "kind": "review",
+        "text": "I double filter my water, these are the second system. I use a pitcher filter and then pour that into the water reservoir.It tastes fantastic. Before I bought the pitcher, I only used these, and they worked great. I just get more mileage from them this way.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 365,
+          "parent_asin": "B09YP7FVC6",
+          "timestamp": 1403398879000,
+          "rating": 5.0,
+          "title": "They clean the water",
+          "text_sha256": "f5621273f59104162c45f2daea52cfbc1acfaeec2f74196f2be6e3da273b1ccf"
+        }
+      },
+      {
+        "source": "review_098",
+        "kind": "review",
+        "text": "Was not what I thought it would be.  I ordered this product to fit my Roaster Oven and it does not, I kind of &#34;jerry rigged&#34;, but I decided not to return it because it would cost more to do so.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 368,
+          "parent_asin": "B0061JQBVG",
+          "timestamp": 1417704119000,
+          "rating": 1.0,
+          "title": "Was not what I thought it would be. I ...",
+          "text_sha256": "953b3f3cccf7a145749227f465aea5f962390ffb9304bac42372634746ee9dc3"
+        }
+      },
+      {
+        "source": "review_099",
+        "kind": "review",
+        "text": "Replaced the gas valve but still had inconsistent to no release of gas going to flame.  Flame was kicking on every 60 seconds or so but without the gas releasing the dryer stayed cold.  Valve didn't come with these little cylinder things.  Ordered these yesterday,installed in a couple of minutes.  Thank you for the rapid delivery and very reasonably priced repair!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 370,
+          "parent_asin": "B0BW9RFG33",
+          "timestamp": 1551900024101,
+          "rating": 5.0,
+          "title": "works",
+          "text_sha256": "500402718bf9d0eaaa8974c76dd6e7627d098d3f991f1fa80a56c7a463c3dcfa"
+        }
+      },
+      {
+        "source": "review_100",
+        "kind": "review",
+        "text": "its really too big to fit model #34357.  Must squeeze it into holder and then too difficult to snap shut.  The original filters worked so much better.  I tried the new paper one and thought nope..too flimsy.  So I ordered these.  A shame as humidifier has been terrific for some years now. But it filters can’t be found, I’ll have to buy a new one and order a few dozen filters for it at time of purchase.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 373,
+          "parent_asin": "B07G6726LN",
+          "timestamp": 1549671218278,
+          "rating": 1.0,
+          "title": "Inaccurate sizing",
+          "text_sha256": "7eee19900aa54c0b95a7a00792c7f2989d0bc915f9a241c7443d06f90c979649"
+        }
+      },
+      {
+        "source": "review_101",
+        "kind": "review",
+        "text": "Easy set up, fairly quiet. So happy to find a dishwasher that works in my tiny 50’s kitchen. Didn’t exactly fit under the cabinet so I got a rolling stand. Doesn’t vibrate much. Very stable on the stand. I’m single, so plenty capacity and my Fiesta plates fit fine. Dishes come out really clean. Wash cycles have a good range of choices, though the default is really long. Easy to change, tho. Very satisfied.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 398,
+          "parent_asin": "B074WCLFPV",
+          "timestamp": 1523098547406,
+          "rating": 4.0,
+          "title": "Nice addition to my little kitchen.",
+          "text_sha256": "96636f3d22906fb7fea0d74c150aadff89821cd8fb8badc4902aeeeaf312ebb3"
+        }
+      },
+      {
+        "source": "review_102",
+        "kind": "review",
+        "text": "These did not fit, my counter isn't quite level with the stove so it won't work.  Did not return in time because I waited to try to put them on.  So I'm stuck with them, looking for another use for these.  lol",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 407,
+          "parent_asin": "B07Q49KFFC",
+          "timestamp": 1625792165114,
+          "rating": 2.0,
+          "title": "Didn't fit",
+          "text_sha256": "f767fd3d3d152e3068654ae29d160e1d3653098143fdfde0c882ab256a1735ed"
+        }
+      },
+      {
+        "source": "review_103",
+        "kind": "review",
+        "text": "I like to run my humidifier at night (I use the HCM-710). I've been trying to remember to flip the filter either every day or every other day. I also have been using one of those little Protec fish things to try to keep it clean.  It's been working fine and I'll change the filter every month and the fish every two months so I can reorder them at the same time. If it starts to look pretty yellow then I give the humidifier a good scrubbing--I think it's probably from sediment in the tap water where I live. I could use filtered water but that'd take forever to fill every day and I'm too lazy for that. I've never had a mold problem.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 409,
+          "parent_asin": "B0C23YLYRD",
+          "timestamp": 1560971361747,
+          "rating": 4.0,
+          "title": "Seem to work well enough for me",
+          "text_sha256": "96f52c62c2e08edfa5e3fa88d365aa27b1dc008422dfcbb45357060b8626e84a"
+        }
+      },
+      {
+        "source": "review_104",
+        "kind": "review",
+        "text": "My electrician told me that 100 cfm was good for 70 square feet.  So, my bathroom is on the borderline just a little too big but I got it anyway and am happy with it.  It takes a regular sized bulb which is good and we put an LED bulb.  We may switch back to a regular bulb.  We did not hook up the night light so can't tell you about that.  Hooked it up to regular 4&#34; exhaust line.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 439,
+          "parent_asin": "B000IJUX4G",
+          "timestamp": 1466822665000,
+          "rating": 5.0,
+          "title": "Nice fan and light, very quality for a great price",
+          "text_sha256": "808c8c62c90475b98400c8755d8ece4d219bfd273f9eaf9196151032f0af74a0"
+        }
+      },
+      {
+        "source": "review_105",
+        "kind": "review",
+        "text": "Same  blower wheel that you pay a lot more for elsewhere.  Great product at a great price.  But these whirlpool dryers usually have more than this wrong with it so be prepared to need more stuff, at least this helps with the cost of fixing these dryers with reasonable prices.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 440,
+          "parent_asin": "B008YDSFR0",
+          "timestamp": 1401393103000,
+          "rating": 5.0,
+          "title": "Quality Blower wheel",
+          "text_sha256": "fbe6e296aef17aca5229467b012e40f30975a77daee8d87e1d7a53aadbc0bd07"
+        }
+      },
+      {
+        "source": "review_106",
+        "kind": "review",
+        "text": "I’m very happy with my new measuring cup. 😍<br />I had been using a Pyrex 1 cup measuring glass cup and the milk froth is so so so much faster with the new cup. I’ve been using everyday for a week now and again very happy with this item.<br />Amazing how fast the milk froths in this cup.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 442,
+          "parent_asin": "B00Y5DDMNK",
+          "timestamp": 1526602695347,
+          "rating": 5.0,
+          "title": "I’m very happy with my new measuring cup",
+          "text_sha256": "1e9210bfd8d97799ea15a2eb47c39b2bbe1199bf6dac9efa836f95f27a954f48"
+        }
+      },
+      {
+        "source": "review_107",
+        "kind": "review",
+        "text": "Truly liked this little ice maker until yesterday.  Cleaned it yesterday as I do biweekly.  It says ADD WATER and it is full of water.  No Idea how to reset it other that turn it off for awhile.  HOLD the clean button.  Clean again.  Blow out the vent to make sure no sensor has dust.  The silly thing will not stay running because it thinks it is out of water.  SEARCH ON LINE FOR A MANUAL, this machine seems to be discontinued and no longer supported.  Anyone have a manual?<br /><br />Any ideas???",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 444,
+          "parent_asin": "B08YR8KB69",
+          "timestamp": 1667346629994,
+          "rating": 3.0,
+          "title": "Worked great for 7 months....no manual on line that I can find.",
+          "text_sha256": "34e546e4b295805273107664056fc546760e55286b147ee964a9faa0ef138ed3"
+        }
+      },
+      {
+        "source": "review_108",
+        "kind": "review",
+        "text": "Took forever to dry my clothes and the vents were clean. The vet has to go up thru the roof and we checked it all the way but it just wasnt doing its job,,,then I found this and my work is done in much less time.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 458,
+          "parent_asin": "B00Q4X2FSM",
+          "timestamp": 1587505574285,
+          "rating": 5.0,
+          "title": "Sure fixed my dryer",
+          "text_sha256": "0acfd265dfdddade21e60c2999e7ce84b154df252d9fbbf38d8742740406e440"
+        }
+      },
+      {
+        "source": "review_109",
+        "kind": "review",
+        "text": "I've had a like product but the one thing I didn't like was that grinds never emptied completely. These cups empty all the way and with just a couple taps with the finger. They are very easy to use and clean.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 466,
+          "parent_asin": "B0B21BBZRF",
+          "timestamp": 1663425775886,
+          "rating": 5.0,
+          "title": "Easy to clean",
+          "text_sha256": "ae0550dcd2b97ea956b21c638e0bc8fbacc1896b4695d896a762bf9b2cd1c727"
+        }
+      },
+      {
+        "source": "review_110",
+        "kind": "review",
+        "text": "Cover is to replace my broken one.  New dairy cover fits perfectly and is functional. There are a couple of tiny scratches on the plastic but it’s a refrigerator part so it’s no big deal. It arrived faster than expected and does the job.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 470,
+          "parent_asin": "B008KFGD80",
+          "timestamp": 1574032972725,
+          "rating": 5.0,
+          "title": "Cover Fits",
+          "text_sha256": "d284c395423bdde0d78f7d445c74f845448549505a1758fda2e1d088df89ca7f"
+        }
+      },
+      {
+        "source": "review_111",
+        "kind": "review",
+        "text": "My former oven's element has been breaking multiple times. After using the high temp self-cleaning option, it broke. After using spray oven cleaner on it, it broke. This time, I used this name-brand original factory element. Immediately I could feel it is heavier, and much better in quality. It was VERY easy to slip onto the retaining clips, it heated perfectly, immediately, and 100% to temperature. I'm elated. THIS grandma did it herself and is very happy to have use of the oven back!! Oh, and the price... Great!!! Repair professionals wanted $150. just to come out and do the easy labor. Thank you for making this available!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 476,
+          "parent_asin": "B08FDD8GZN",
+          "timestamp": 1652338823802,
+          "rating": 5.0,
+          "title": "I love that it is an Original part",
+          "text_sha256": "07e769f0636c406f1227c8efd17bcae36d9322de4195ddbed018683d27c95ba4"
+        }
+      },
+      {
+        "source": "review_112",
+        "kind": "review",
+        "text": "I watched and internet video on replacing this myself and this worked perfectly for the part. Saved me a lot on big money not having to have a professional come out just for a broken element! I recommend.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 479,
+          "parent_asin": "B075FD1RHQ",
+          "timestamp": 1577392384734,
+          "rating": 5.0,
+          "title": "Perfect fit",
+          "text_sha256": "0ba87a6afa4faa7afa75ad7b8e172f4e865100e5664ef82c0bb38ba8ed8cf862"
+        }
+      },
+      {
+        "source": "review_113",
+        "kind": "review",
+        "text": "[[VIDEOID:552bd8e7a7c9edaed0c6e0d4a6490276]] *** VIDEO ATTACHED ***<br /><br />Originally I could not figure out what I was doing wrong?<br />This filter would not fit into my B40 Keurig no matter what I tried.(and I was an idiot)<br /><br />Turns out there is a trick .. and I'll try to make this clear (more than the instructions)<br /><br />YOU MUST REMOVE THE BOTTOM NEEDLE & ASSEMBLY !!<br /><br />Once you figure out that the bottom needle assembly is removable .. using these are then viable.<br /><br />*** VIDEO ATTACHED *** to help show how these work (hope this helps)<br /><br />For me the larger screen filters make a decent cup of coffee (you can buy 2pk replacements that have the larger size)",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 496,
+          "parent_asin": "B000DLB2FI",
+          "timestamp": 1363192523000,
+          "rating": 4.0,
+          "title": "My K-Cup and B40",
+          "text_sha256": "fd33d25cc59ebe810d5b76706262e27fa444e99b0ca32e12462eab240a25e7f4"
+        }
+      },
+      {
+        "source": "review_114",
+        "kind": "review",
+        "text": "I live in an apartment complex built in the 1960s so some of the units have older electric appliances. My rage is an old Frigidaire and those cheap metal drip pans just turn ugly and are really hard to clean. So, I tries these and they work great. Over a year of use and they are still like brand new; even after many, many washings. Sturdy, no discoloration and easy to clean. 100% this is a 5-star product",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 498,
+          "parent_asin": "B000FNKVKG",
+          "timestamp": 1611251327621,
+          "rating": 5.0,
+          "title": "Super Product",
+          "text_sha256": "b49f2dd09f3da65a1fd6a80cf6b5151f27472e215ec3ffcd000323b4ef6e8a10"
+        }
+      },
+      {
+        "source": "review_115",
+        "kind": "review",
+        "text": "This is a good basic idea but has problems with actual functioning.  You must take off the dryer vent cover according to your dryers maintenance book ( which is not described in the description details). Then when you put the hose down the vacuum makes a high pitched sound because the hose only has a small opened to suck the gunk our through, so the strain on your vacuum is enormous and insufficient.  I am afraid such a design would ruin my vacuum so I will be sending this back to Amazon.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 501,
+          "parent_asin": "B08QHQTK9M",
+          "timestamp": 1648443280877,
+          "rating": 1.0,
+          "title": "Not quite as described",
+          "text_sha256": "664e68354fddfe9ec65eb15bc7c4c07361354853e96652325acad0771645dfe8"
+        }
+      },
+      {
+        "source": "review_116",
+        "kind": "review",
+        "text": "The price of these is excellent, they fit my humidifier perfectly, I flip the filter upside down after every refill and see no reason why one filter would not last a month of constant use. They are quite flexible so making them fit in the unusual shape of the filter housing is not an issue..",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 502,
+          "parent_asin": "B0BJDS5L5V",
+          "timestamp": 1610221743901,
+          "rating": 5.0,
+          "title": "AS good as OEM",
+          "text_sha256": "6ba7e13693f9244581c6146ae6e1e27aa3f76903f698fc20b9e981aa0ad4904c"
+        }
+      },
+      {
+        "source": "review_117",
+        "kind": "review",
+        "text": "My rack wheels kept breaking, the original wheel assembly is not made very well.  These replacement wheel assemblies are much better, stronger and will hold up much longer.  If this fits your dishwasher, highly recommended.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 512,
+          "parent_asin": "B084LXHWLS",
+          "timestamp": 1558544947877,
+          "rating": 5.0,
+          "title": "Excellent Replacement Part, Better Than The Original!",
+          "text_sha256": "c4451ae57bf3106c660cb9136c113d4cceac6fee31bb4ebc438f5819e9019e60"
+        }
+      },
+      {
+        "source": "review_118",
+        "kind": "review",
+        "text": "This K-Cup Tower is perfect for my kitchen.  Takes up very little space and so easy to pick and choose your beverage choice with the &#34;Spin-around&#34; feature..  The perfect item for my k-cups after trying three other styles.  I absolutely love the spin around and the very stylish colors (black and platinum) are so ideal for my kitchen.<br />I would suggest this purchase for any one looking for a k-cup holder.<br />So very pleased,<br />Jan B.",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 528,
+          "parent_asin": "B001PVYW48",
+          "timestamp": 1354886857000,
+          "rating": 5.0,
+          "title": "THRILLED WITH MY KCUP CAROUSEL TOWER",
+          "text_sha256": "3c73a9859339588c4ae37734f452900ebcc6212b24ed1e919c3f0f463c39b0bc"
+        }
+      },
+      {
+        "source": "review_119",
+        "kind": "review",
+        "text": "My apartment doesn’t have in unit laundry so this washer really comes in handy! It’s very easy to use and it washes my clothes throughly. And it is even better than my basement laundry room in my building. In the long run, it saves me a lot of money!",
+        "provenance": {
+          "dataset": "McAuley-Lab/Amazon-Reviews-2023",
+          "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+          "url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Appliances.jsonl",
+          "source_row": 531,
+          "parent_asin": "B0899K884D",
+          "timestamp": 1668203024519,
+          "rating": 5.0,
+          "title": "Easy to use",
+          "text_sha256": "744fe3c9ebf3d514f7dafe404aa4ae091f672413d74c10fa788eef8ba94b73a4"
+        }
+      },
+      {
+        "source": "spec_kettle",
+        "kind": "doc",
+        "text": "KT-2000 electric kettle. Capacity 1.7 L. Body: borosilicate glass. Lid assembly: polypropylene, part PP-114. Warranty: 24 months."
+      },
+      {
+        "source": "spec_toaster",
+        "kind": "doc",
+        "text": "TS-400 two-slot toaster. Lever mechanism part SP-77C revised in 2023-06 to fix reported sticking. Warranty: 12 months."
+      },
+      {
+        "source": "spec_blender",
+        "kind": "doc",
+        "text": "BL-900 blender. Motor 900 W. Jar 1.5 L with silicone lid seal, part LS-22. Jar is dishwasher safe up to 60 degrees. Warranty: 12 months on motor."
+      },
+      {
+        "source": "policy_returns",
+        "kind": "doc",
+        "text": "Return policy for all products (KT-2000, TS-400, BL-900): defective units returnable within 30 days for full refund; after 30 days warranty claims are repair or replacement. Water damage and misuse are excluded."
+      },
+      {
+        "source": "service_lid",
+        "kind": "doc",
+        "text": "Authored RiskLens simulation: service bulletin SB-L17, version 1, effective 2026-12-06. This bulletin applies to the lid assembly of the glass kettle identified in spec_kettle. A reported lid crack is routed to service queue RMA-GL. Record a photo and purchase date before assessment. The queue routing does not approve a claim. Eligibility and remedies follow policy_returns; the bulletin does not override exclusions. A cracked lid must not be used pending inspection. Cross-document links: spec_kettle identifies the compatible part and warranty duration; policy_returns determines refund versus repair/replacement conditions.",
+        "provenance": {
+          "type": "learner-authored fictional product-world document",
+          "author": "Sachin Mehra with Codex assistance",
+          "not_real_manufacturer_advice": true
+        }
+      },
+      {
+        "source": "service_seal",
+        "kind": "doc",
+        "text": "Authored RiskLens simulation: service bulletin SB-S22, version 1, effective 2026-12-06. This bulletin applies to the silicone jar lid seal specified in spec_blender. Inspect this seal every 90 days for flattening or tears. A damaged seal is routed to service queue RMA-SEAL; stop using the jar until assessed. Replacement identification comes from spec_blender. The inspection interval is not a warranty promise. Do not infer seal coverage from a warranty limited to a motor. Return eligibility follows policy_returns. Cross-document links: spec_blender gives the seal part and dishwasher temperature limit; policy_returns gives claim exclusions.",
+        "provenance": {
+          "type": "learner-authored fictional product-world document",
+          "author": "Sachin Mehra with Codex assistance",
+          "not_real_manufacturer_advice": true
+        }
+      }
+    ],
+    "gold": [
+      {
+        "id": "G01",
+        "q": "What are the capacity and body material of the KT-2000 kettle?",
+        "sources": [
+          "spec_kettle"
+        ],
+        "ref": "Capacity 1.7 L; body borosilicate glass.",
+        "multihop": false
+      },
+      {
+        "id": "G02",
+        "q": "Which part is used for the KT-2000 lid assembly, and what is the kettle warranty duration?",
+        "sources": [
+          "spec_kettle"
+        ],
+        "ref": "Polypropylene lid assembly PP-114; warranty 24 months.",
+        "multihop": false
+      },
+      {
+        "id": "G03",
+        "q": "Which TS-400 lever part was revised, when, and for what reported issue?",
+        "sources": [
+          "spec_toaster"
+        ],
+        "ref": "SP-77C revised in 2023-06 to fix reported sticking.",
+        "multihop": false
+      },
+      {
+        "id": "G04",
+        "q": "What is the BL-900 motor power and jar capacity?",
+        "sources": [
+          "spec_blender"
+        ],
+        "ref": "Motor 900 W; jar 1.5 L.",
+        "multihop": false
+      },
+      {
+        "id": "G05",
+        "q": "What is the maximum dishwasher temperature stated for the BL-900 jar, and which component has the stated warranty?",
+        "sources": [
+          "spec_blender"
+        ],
+        "ref": "Jar dishwasher safe up to 60 degrees; 12-month warranty on motor only.",
+        "multihop": false
+      },
+      {
+        "id": "G06",
+        "q": "What remedy is stated for defective units within 30 days versus after 30 days, and what causes are excluded?",
+        "sources": [
+          "policy_returns"
+        ],
+        "ref": "Within 30 days full refund; after 30 days repair or replacement under warranty; water damage and misuse excluded.",
+        "multihop": false
+      },
+      {
+        "id": "G07",
+        "q": "Under service bulletin SB-L17, what must be recorded before assessment, and does routing approve a claim?",
+        "sources": [
+          "service_lid"
+        ],
+        "ref": "Record a photo and purchase date; routing to the queue does not approve a claim.",
+        "multihop": false
+      },
+      {
+        "id": "G08",
+        "q": "Under service bulletin SB-S22, how often should the seal be inspected and for which visible changes?",
+        "sources": [
+          "service_seal"
+        ],
+        "ref": "Every 90 days for flattening or tears; this interval is not a warranty promise.",
+        "multihop": false
+      },
+      {
+        "id": "G09",
+        "q": "What fit and brewing problems did the reviewer report with a Keurig K50 filter, and how was the return handled?",
+        "sources": [
+          "review_003"
+        ],
+        "ref": "K50 would not fully close without holding it down; little water flowed, under half a cup after a minute; return was easy with a free return label. This is one review, not universal compatibility evidence.",
+        "multihop": false
+      },
+      {
+        "id": "G10",
+        "q": "Did the reviewer who owned a K475 find the purchased filter compatible?",
+        "sources": [
+          "review_020"
+        ],
+        "ref": "No. The reviewer said the K475 was not listed in the description, tried it anyway, and it did not work.",
+        "multihop": false
+      },
+      {
+        "id": "G11",
+        "q": "How many eggs did one rack hold, and what adjustment made the eggs roll forward in that review?",
+        "sources": [
+          "review_025"
+        ],
+        "ref": "One rack held 18 eggs; moving the rack back from the shelf lip let the eggs roll forward.",
+        "multihop": false
+      },
+      {
+        "id": "G12",
+        "q": "Which compact dishwasher model was mentioned by the reviewer replacing a broken silverware holder?",
+        "sources": [
+          "review_034"
+        ],
+        "ref": "GE GSM1800; the reviewer replaced the busted plastic silverware holder.",
+        "multihop": false
+      },
+      {
+        "id": "G13",
+        "q": "Why did a reviewer warn against using the heat-dry dishwasher cycle on a part with a plastic tab?",
+        "sources": [
+          "review_042"
+        ],
+        "ref": "The reviewer said heat dry would melt the plastic tabs; this is the reviewer’s advice, not an official product specification.",
+        "multihop": false
+      },
+      {
+        "id": "G14",
+        "q": "What filter lifespan and water taste did the two-person household with moderate usage report?",
+        "sources": [
+          "review_047"
+        ],
+        "ref": "About 3–4 months per filter and a slightly metallic taste; one household experience.",
+        "multihop": false
+      },
+      {
+        "id": "G15",
+        "q": "What lifespan and added flavor did the Waterdrop reviewer report?",
+        "sources": [
+          "review_048"
+        ],
+        "ref": "About 8–9 months for one Waterdrop filter and no additional flavor; one reviewer’s experience.",
+        "multihop": false
+      },
+      {
+        "id": "G16",
+        "q": "According to the reviewer of a Frigidaire J51-23 replacement filter, did it fit and how was it secured?",
+        "sources": [
+          "review_057"
+        ],
+        "ref": "It worked in model J51-23; remove the prong cover, align the ridge with the receptacle and push into place. Review-specific account.",
+        "multihop": false
+      },
+      {
+        "id": "G17",
+        "q": "What compatibility limitation did the reviewer report for an off-grid camper stove?",
+        "sources": [
+          "review_083"
+        ],
+        "ref": "Despite a customer-service assurance, the reviewer said the stove required 120 V and would not work off-grid or during a power outage.",
+        "multihop": false
+      },
+      {
+        "id": "G18",
+        "q": "What did the reviewer say about fitting replacement filters labeled compatible with Samsung DA29-00020B?",
+        "sources": [
+          "review_085"
+        ],
+        "ref": "They did not fit fully or lock in; the top opening looked different from the removed filter.",
+        "multihop": false
+      },
+      {
+        "id": "G19",
+        "q": "What warning did the small ice maker show despite being full of water?",
+        "sources": [
+          "review_107"
+        ],
+        "ref": "ADD WATER; the reviewer said it would not stay running although it was full.",
+        "multihop": false
+      },
+      {
+        "id": "G20",
+        "q": "Why did the reviewer find the hygrometer’s dry/normal/wet display unhelpful?",
+        "sources": [
+          "review_069"
+        ],
+        "ref": "Those labels appeared only within a narrow comfort-band temperature range, rather than the wider range the reviewer expected.",
+        "multihop": false
+      },
+      {
+        "id": "G21",
+        "q": "For the KT-2000 lid assembly, identify the replacement part and the service queue for a reported crack.",
+        "sources": [
+          "spec_kettle",
+          "service_lid"
+        ],
+        "ref": "The kettle lid assembly is PP-114 and bulletin SB-L17 routes cracks to RMA-GL; routing is not claim approval.",
+        "multihop": true
+      },
+      {
+        "id": "G22",
+        "q": "For a KT-2000 lid crack reported 45 days after purchase, what queue applies and what remedy category and exclusions govern the claim?",
+        "sources": [
+          "service_lid",
+          "policy_returns"
+        ],
+        "ref": "Route to RMA-GL; after 30 days warranty claims are repair or replacement, subject to exclusions for water damage and misuse; no automatic approval.",
+        "multihop": true
+      },
+      {
+        "id": "G23",
+        "q": "For the BL-900 jar lid seal, identify its part and required inspection interval, and state whether the motor warranty establishes seal coverage.",
+        "sources": [
+          "spec_blender",
+          "service_seal"
+        ],
+        "ref": "Part LS-22; inspect every 90 days. The 12-month motor warranty does not establish seal coverage.",
+        "multihop": true
+      },
+      {
+        "id": "G24",
+        "q": "Contrast the filter lifespan reported by the two-person household with a metallic taste and the Waterdrop reviewer; are these guaranteed lifetimes?",
+        "sources": [
+          "review_047",
+          "review_048"
+        ],
+        "ref": "The first reports 3–4 months and metallic taste; the Waterdrop reviewer reports 8–9 months and no added flavor. They are personal reports, not guaranteed lifetimes.",
+        "multihop": true
+      }
+    ],
+    "corpus_notes": "120 real reviews are individual consumer reports, not KT-2000/TS-400/BL-900 specifications. Official docs define a fictional course product world. Authored docs are explicitly fictional. Reviews retained verbatim except the official loader’s whitespace stripping; HTML retained. No index has been built.",
+    "question_authoring": "Authored after reading corpus, before embedding/index construction. This frozen benchmark is used for controlled configuration comparison, not an unseen generalization estimate."
+  }
+}

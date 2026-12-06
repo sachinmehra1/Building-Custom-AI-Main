@@ -1,0 +1,22 @@
+[
+  {
+    "source": "spec_kettle",
+    "kind": "doc",
+    "text": "KT-2000 electric kettle. Capacity 1.7 L. Body: borosilicate glass. Lid assembly: polypropylene, part PP-114. Warranty: 24 months."
+  },
+  {
+    "source": "spec_toaster",
+    "kind": "doc",
+    "text": "TS-400 two-slot toaster. Lever mechanism part SP-77C revised in 2023-06 to fix reported sticking. Warranty: 12 months."
+  },
+  {
+    "source": "spec_blender",
+    "kind": "doc",
+    "text": "BL-900 blender. Motor 900 W. Jar 1.5 L with silicone lid seal, part LS-22. Jar is dishwasher safe up to 60 degrees. Warranty: 12 months on motor."
+  },
+  {
+    "source": "policy_returns",
+    "kind": "doc",
+    "text": "Return policy for all products (KT-2000, TS-400, BL-900): defective units returnable within 30 days for full refund; after 30 days warranty claims are repair or replacement. Water damage and misuse are excluded."
+  }
+]

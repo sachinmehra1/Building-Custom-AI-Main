@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-06T10:43:52.257166+00:00",
+  "sha256": "f1015b4a800489ae5984b8ca693b2e470afe356783ee6bd1af3705d51250d8d9",
+  "payload": {
+    "retrieval_arms": [
+      "baseline_unprefixed_BGE",
+      "prefixed_BGE",
+      "hybrid_BGE_BM25_RRF"
+    ],
+    "embedding": "BAAI/bge-small-en-v1.5, pinned revision; normalized vectors; exact FAISS inner-product search; CPU; one whole source per passage, max 512 tokens",
+    "hybrid": "BM25 k1=1.5 b=0.75, lowercase alphanumeric/hyphen tokens; reciprocal rank fusion constant 10 with equal dense/lexical weights; zero-score lexical hits excluded. No gold source IDs or answers used by retrievers.",
+    "selection": "Choose highest frozen-benchmark all-source recall@4, ties prefer simpler baseline then prefix then hybrid. Final must strictly beat baseline for C2.2; otherwise report Not Yet. No corpus/gold changes after indexing.",
+    "ks": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "generation": "Qwen2.5-1.5B-Instruct 4-bit MLX, greedy max 384 tokens. Context first, rules second, question last; no corpus-independent answers. k=4 selected retriever.",
+    "judge": "Qwen3-4B-Instruct-2507 4-bit MLX, independent weights, greedy max 384 tokens; separate 0/1/2 faithfulness and relevance, preserve raw JSON and invalids; all 24 gold answers. Review citation support and five refusals separately; AI-assisted manual audit is not an independent human grade.",
+    "no_training": true
+  }
+}
