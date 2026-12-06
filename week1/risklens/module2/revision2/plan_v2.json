@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-06T14:29:47.975999+00:00",
+  "sha256": "6714d799d8320fd339eb5f32f9e60c9c87cfe463eadbd450459e31e97b0a99f6",
+  "payload": {
+    "baseline": "unchanged retrieve_v0 BGE dense no prefix",
+    "candidate": "exact service-code seed + one-hop explicit source-link expansion + dense fill; code matching uses input query, never gold answers/source IDs",
+    "selection": "adopt if all-source recall@4 strictly exceeds baseline; otherwise retain baseline and report Not Yet",
+    "k": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "gold_frozen_before_index": true,
+    "upgrade": "source-linked retrieval beyond query prefix",
+    "limit": "Synthetic controlled service-label stress test; no claim of broad superiority; entire v2 frozen before any v2 retrieval measurements",
+    "generation": "same final 4B Module 2 generator and quote validation, actual hits saved",
+    "refusal_cases": [
+      "What is the exact serial number of my KT-2000 kettle?",
+      "What is the current retail price in Indian rupees of the BL-900?",
+      "What firmware version will the TS-400 receive next year?",
+      "What is the exact factory torque specification in newton-metres for installing PP-114?",
+      "What was the confirmed laboratory root cause of the crack in my personal kettle, and on what date was it manufactured?"
+    ]
+  }
+}
