@@ -1,0 +1,480 @@
+{
+  "created_utc": "2026-12-06T15:09:46.029714+00:00",
+  "sha256": "b45ab7442c49aea5d50f14cbb7d81521af5d03a28b581da23494f09eff746cf1",
+  "payload": {
+    "all_rows": [
+      {
+        "row": 0,
+        "total_tokens": 265,
+        "ignored_prompt_tokens": 163,
+        "supervised_tokens": 102
+      },
+      {
+        "row": 1,
+        "total_tokens": 266,
+        "ignored_prompt_tokens": 186,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 2,
+        "total_tokens": 241,
+        "ignored_prompt_tokens": 162,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 3,
+        "total_tokens": 297,
+        "ignored_prompt_tokens": 177,
+        "supervised_tokens": 120
+      },
+      {
+        "row": 4,
+        "total_tokens": 279,
+        "ignored_prompt_tokens": 175,
+        "supervised_tokens": 104
+      },
+      {
+        "row": 5,
+        "total_tokens": 331,
+        "ignored_prompt_tokens": 247,
+        "supervised_tokens": 84
+      },
+      {
+        "row": 6,
+        "total_tokens": 249,
+        "ignored_prompt_tokens": 167,
+        "supervised_tokens": 82
+      },
+      {
+        "row": 7,
+        "total_tokens": 236,
+        "ignored_prompt_tokens": 157,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 8,
+        "total_tokens": 250,
+        "ignored_prompt_tokens": 158,
+        "supervised_tokens": 92
+      },
+      {
+        "row": 9,
+        "total_tokens": 268,
+        "ignored_prompt_tokens": 153,
+        "supervised_tokens": 115
+      },
+      {
+        "row": 10,
+        "total_tokens": 280,
+        "ignored_prompt_tokens": 172,
+        "supervised_tokens": 108
+      },
+      {
+        "row": 11,
+        "total_tokens": 246,
+        "ignored_prompt_tokens": 139,
+        "supervised_tokens": 107
+      },
+      {
+        "row": 12,
+        "total_tokens": 282,
+        "ignored_prompt_tokens": 200,
+        "supervised_tokens": 82
+      },
+      {
+        "row": 13,
+        "total_tokens": 280,
+        "ignored_prompt_tokens": 181,
+        "supervised_tokens": 99
+      },
+      {
+        "row": 14,
+        "total_tokens": 217,
+        "ignored_prompt_tokens": 122,
+        "supervised_tokens": 95
+      },
+      {
+        "row": 15,
+        "total_tokens": 249,
+        "ignored_prompt_tokens": 161,
+        "supervised_tokens": 88
+      },
+      {
+        "row": 16,
+        "total_tokens": 227,
+        "ignored_prompt_tokens": 119,
+        "supervised_tokens": 108
+      },
+      {
+        "row": 17,
+        "total_tokens": 225,
+        "ignored_prompt_tokens": 146,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 18,
+        "total_tokens": 264,
+        "ignored_prompt_tokens": 181,
+        "supervised_tokens": 83
+      },
+      {
+        "row": 19,
+        "total_tokens": 222,
+        "ignored_prompt_tokens": 131,
+        "supervised_tokens": 91
+      },
+      {
+        "row": 20,
+        "total_tokens": 294,
+        "ignored_prompt_tokens": 211,
+        "supervised_tokens": 83
+      },
+      {
+        "row": 21,
+        "total_tokens": 216,
+        "ignored_prompt_tokens": 136,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 22,
+        "total_tokens": 273,
+        "ignored_prompt_tokens": 186,
+        "supervised_tokens": 87
+      },
+      {
+        "row": 23,
+        "total_tokens": 265,
+        "ignored_prompt_tokens": 148,
+        "supervised_tokens": 117
+      },
+      {
+        "row": 24,
+        "total_tokens": 262,
+        "ignored_prompt_tokens": 161,
+        "supervised_tokens": 101
+      },
+      {
+        "row": 25,
+        "total_tokens": 261,
+        "ignored_prompt_tokens": 158,
+        "supervised_tokens": 103
+      },
+      {
+        "row": 26,
+        "total_tokens": 338,
+        "ignored_prompt_tokens": 214,
+        "supervised_tokens": 124
+      },
+      {
+        "row": 27,
+        "total_tokens": 210,
+        "ignored_prompt_tokens": 131,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 28,
+        "total_tokens": 256,
+        "ignored_prompt_tokens": 166,
+        "supervised_tokens": 90
+      },
+      {
+        "row": 29,
+        "total_tokens": 234,
+        "ignored_prompt_tokens": 146,
+        "supervised_tokens": 88
+      },
+      {
+        "row": 30,
+        "total_tokens": 214,
+        "ignored_prompt_tokens": 134,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 31,
+        "total_tokens": 220,
+        "ignored_prompt_tokens": 141,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 32,
+        "total_tokens": 327,
+        "ignored_prompt_tokens": 234,
+        "supervised_tokens": 93
+      },
+      {
+        "row": 33,
+        "total_tokens": 287,
+        "ignored_prompt_tokens": 203,
+        "supervised_tokens": 84
+      },
+      {
+        "row": 34,
+        "total_tokens": 206,
+        "ignored_prompt_tokens": 124,
+        "supervised_tokens": 82
+      },
+      {
+        "row": 35,
+        "total_tokens": 222,
+        "ignored_prompt_tokens": 126,
+        "supervised_tokens": 96
+      },
+      {
+        "row": 36,
+        "total_tokens": 377,
+        "ignored_prompt_tokens": 272,
+        "supervised_tokens": 105
+      },
+      {
+        "row": 37,
+        "total_tokens": 263,
+        "ignored_prompt_tokens": 157,
+        "supervised_tokens": 106
+      },
+      {
+        "row": 38,
+        "total_tokens": 251,
+        "ignored_prompt_tokens": 171,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 39,
+        "total_tokens": 251,
+        "ignored_prompt_tokens": 137,
+        "supervised_tokens": 114
+      },
+      {
+        "row": 40,
+        "total_tokens": 205,
+        "ignored_prompt_tokens": 125,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 41,
+        "total_tokens": 223,
+        "ignored_prompt_tokens": 133,
+        "supervised_tokens": 90
+      },
+      {
+        "row": 42,
+        "total_tokens": 231,
+        "ignored_prompt_tokens": 133,
+        "supervised_tokens": 98
+      },
+      {
+        "row": 43,
+        "total_tokens": 218,
+        "ignored_prompt_tokens": 126,
+        "supervised_tokens": 92
+      },
+      {
+        "row": 44,
+        "total_tokens": 221,
+        "ignored_prompt_tokens": 138,
+        "supervised_tokens": 83
+      },
+      {
+        "row": 45,
+        "total_tokens": 264,
+        "ignored_prompt_tokens": 183,
+        "supervised_tokens": 81
+      },
+      {
+        "row": 46,
+        "total_tokens": 234,
+        "ignored_prompt_tokens": 148,
+        "supervised_tokens": 86
+      },
+      {
+        "row": 47,
+        "total_tokens": 231,
+        "ignored_prompt_tokens": 152,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 48,
+        "total_tokens": 218,
+        "ignored_prompt_tokens": 135,
+        "supervised_tokens": 83
+      },
+      {
+        "row": 49,
+        "total_tokens": 238,
+        "ignored_prompt_tokens": 157,
+        "supervised_tokens": 81
+      },
+      {
+        "row": 50,
+        "total_tokens": 226,
+        "ignored_prompt_tokens": 124,
+        "supervised_tokens": 102
+      },
+      {
+        "row": 51,
+        "total_tokens": 331,
+        "ignored_prompt_tokens": 237,
+        "supervised_tokens": 94
+      },
+      {
+        "row": 52,
+        "total_tokens": 332,
+        "ignored_prompt_tokens": 247,
+        "supervised_tokens": 85
+      },
+      {
+        "row": 53,
+        "total_tokens": 284,
+        "ignored_prompt_tokens": 166,
+        "supervised_tokens": 118
+      },
+      {
+        "row": 54,
+        "total_tokens": 314,
+        "ignored_prompt_tokens": 225,
+        "supervised_tokens": 89
+      },
+      {
+        "row": 55,
+        "total_tokens": 325,
+        "ignored_prompt_tokens": 241,
+        "supervised_tokens": 84
+      },
+      {
+        "row": 56,
+        "total_tokens": 246,
+        "ignored_prompt_tokens": 138,
+        "supervised_tokens": 108
+      },
+      {
+        "row": 57,
+        "total_tokens": 222,
+        "ignored_prompt_tokens": 142,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 58,
+        "total_tokens": 195,
+        "ignored_prompt_tokens": 118,
+        "supervised_tokens": 77
+      },
+      {
+        "row": 59,
+        "total_tokens": 314,
+        "ignored_prompt_tokens": 195,
+        "supervised_tokens": 119
+      },
+      {
+        "row": 60,
+        "total_tokens": 300,
+        "ignored_prompt_tokens": 182,
+        "supervised_tokens": 118
+      },
+      {
+        "row": 61,
+        "total_tokens": 243,
+        "ignored_prompt_tokens": 131,
+        "supervised_tokens": 112
+      },
+      {
+        "row": 62,
+        "total_tokens": 229,
+        "ignored_prompt_tokens": 140,
+        "supervised_tokens": 89
+      },
+      {
+        "row": 63,
+        "total_tokens": 210,
+        "ignored_prompt_tokens": 131,
+        "supervised_tokens": 79
+      },
+      {
+        "row": 64,
+        "total_tokens": 231,
+        "ignored_prompt_tokens": 139,
+        "supervised_tokens": 92
+      },
+      {
+        "row": 65,
+        "total_tokens": 217,
+        "ignored_prompt_tokens": 125,
+        "supervised_tokens": 92
+      },
+      {
+        "row": 66,
+        "total_tokens": 268,
+        "ignored_prompt_tokens": 178,
+        "supervised_tokens": 90
+      },
+      {
+        "row": 67,
+        "total_tokens": 303,
+        "ignored_prompt_tokens": 205,
+        "supervised_tokens": 98
+      },
+      {
+        "row": 68,
+        "total_tokens": 212,
+        "ignored_prompt_tokens": 132,
+        "supervised_tokens": 80
+      },
+      {
+        "row": 69,
+        "total_tokens": 210,
+        "ignored_prompt_tokens": 133,
+        "supervised_tokens": 77
+      },
+      {
+        "row": 70,
+        "total_tokens": 275,
+        "ignored_prompt_tokens": 151,
+        "supervised_tokens": 124
+      },
+      {
+        "row": 71,
+        "total_tokens": 219,
+        "ignored_prompt_tokens": 124,
+        "supervised_tokens": 95
+      },
+      {
+        "row": 72,
+        "total_tokens": 231,
+        "ignored_prompt_tokens": 125,
+        "supervised_tokens": 106
+      },
+      {
+        "row": 73,
+        "total_tokens": 286,
+        "ignored_prompt_tokens": 184,
+        "supervised_tokens": 102
+      },
+      {
+        "row": 74,
+        "total_tokens": 228,
+        "ignored_prompt_tokens": 126,
+        "supervised_tokens": 102
+      },
+      {
+        "row": 75,
+        "total_tokens": 329,
+        "ignored_prompt_tokens": 228,
+        "supervised_tokens": 101
+      },
+      {
+        "row": 76,
+        "total_tokens": 319,
+        "ignored_prompt_tokens": 229,
+        "supervised_tokens": 90
+      },
+      {
+        "row": 77,
+        "total_tokens": 270,
+        "ignored_prompt_tokens": 164,
+        "supervised_tokens": 106
+      }
+    ],
+    "first_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDefect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_041] kind=review\nWhen the refrigerator door handle broke on our Frigidaire one of these was the perfect replacement.  Installation took a minute or two and only required removal of the two screws at the top of the door (don't remove the one screw that's lower down - the new handle slides onto it).  The only problem is that they're only sold in pairs and the other one only fits the freezer, not the refrigerator it break again.\n\nWrite a root cause analysis report.<|im_end|>\n<|im_start|>assistant\n",
+    "first_supervised_report": "## ROOT CAUSE ANALYSIS  \n**Product:** Frigidaire refrigerator door handle  \n**Defect:** Door handle broke (initial malfunction)  \n**Severity:** MEDIUM  \n**Evidence:** [review_041] – consumer report states the door handle broke; no mention of product failure during installation or function post-replacement. Official specifications not provided.  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis<|im_end|>\n",
+    "max_seq_length": 384,
+    "method": "Installed MLX ChatDataset mask_prompt offset; loss ignores positions before offset. All complete reports fit; no truncation."
+  }
+}

@@ -8,7 +8,11 @@ from course_support import format_ok
 def read(name):return json.loads((E/name).read_text())
 def identity(role):return json.loads((R.parent/'module2/evidence/model_identities.json').read_text())[role]
 def model_path(role):
- m=identity(role);return R.parent/'module2/model_cache'/('models--'+m['id'].replace('/','--'))/'snapshots'/m['revision']
+ m=identity(role);cache=R.parent/'module2/model_cache';path=cache/('models--'+m['id'].replace('/','--'))/'snapshots'/m['revision']
+ if not (path/'config.json').exists():
+  from huggingface_hub import snapshot_download
+  path=Path(snapshot_download(repo_id=m['id'],revision=m['revision'],cache_dir=str(cache)))
+ return path
 def utc():return datetime.now(timezone.utc).isoformat()
 class Model:
  def __init__(self,arm):

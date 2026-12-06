@@ -1,7 +1,8 @@
 """Executed deterministic curation; freezes evaluation BEFORE any training."""
 import os
 os.environ['OMP_NUM_THREADS']='1';os.environ['TOKENIZERS_PARALLELISM']='false'
-import json,sys,random,hashlib
+import json,sys,random,hashlib,re
+from collections import Counter
 from pathlib import Path
 import numpy as np
 import torch
@@ -12,11 +13,18 @@ def main():
  torch.set_num_threads(1)
  from sentence_transformers import SentenceTransformer
  raw=[json.loads(s) for s in (E/'teacher_raw_v2.jsonl').read_text().splitlines()];assert len(raw)>=150
- removed=[];valid=[]
+ removed=[];valid=[];edits=[]
  audit=json.loads((E/'teacher_sample_audit.json').read_text());manual_reject=set(audit['reject_ids'])
- for r in raw:
+ for original in raw:
+  r=dict(original)
+  if r['scenario_kind'].startswith('explicitly fictional'):
+   revised=re.sub(r'consumer (report|observation|note)', 'authored scenario note',r['output'],flags=re.I)
+   if revised!=r['output']:
+    r['teacher_original_output']=r['output'];r['output']=revised;r['curation_edit']='Correct provenance wording only: authored scenario is not a consumer report'
+    edits.append({'id':r['id'],'reason':r['curation_edit']})
   reason=None
   if r['id'] in manual_reject:reason='Codex-assisted source audit: '+audit['findings'][r['id']]
+  elif r['scenario_kind'].startswith('explicitly fictional') and re.search(r'frayed|burn mark|power cord appears damaged|dark mark.*electrical',r['input'],re.I) and re.search(r'\*\*Severity:\*\*\s*LOW',r['output']):reason='Conservative curation: LOW triage for explicit electrical-damage scenario'
   elif not format_ok(r['output']):reason='required report structure/severity invalid'
   elif r['finish_reason']!='stop':reason='generation truncated'
   elif not any(w in r['output'].lower() for w in ['not established','unknown','cannot','may','could','possible','unclear','insufficient','not confirmed','not determined']):reason='no explicit uncertainty marker: conservative review filter'
@@ -47,7 +55,11 @@ def main():
  data={'train':[valid[i] for i in train],'validation':[valid[i] for i in val],'test':[valid[i] for i in test]}
  freeze_record(E/'data_v1.json',data)
  card={'teacher_model':json.loads((E/'teacher_identity.json').read_text())['payload']['model']['id'],'teacher_revision_and_settings':json.loads((E/'teacher_identity.json').read_text())['payload'],'embedding_model_revision_and_method':{'model':ids,'text':'complete make_input string, no target, no query prefix','method':'L2-normalized vectors, dot product cosine, CPU float32','max_token_length':max(lengths),'truncation':False},'frozen_split_record':'test_frozen_v1.json and pretraining Git commit','generation_strategy':'120 real review contexts with authored inconclusive notes plus 60 explicitly fictional product defect scenarios; actual teacher reports, no template targets. Teacher and evaluator share lineage; no human-ground-truth claim.','n_raw':len(raw),'n_rejected_quality':sum(r['stage']=='quality' for r in removed),'dedup_threshold':.90,'n_after_dedup':len(kept),'n_dropped_decontamination':sum(r['stage']=='decontamination' for r in removed),'max_train_test_similarity':maximum,'n_train':len(train),'n_test':25,'n_validation':10,'limitations':'Similarity is a heuristic; related facts/teacher style remain. Source observations are not validated diagnoses. Review filter is automated and supplemented by a Codex-assisted sample audit, not independent human annotation.'}
- freeze_record(E/'dataset_card_v1.json',card);freeze_record(E/'cleaning_v1.json',{'removed':removed,'nearest_train_test':neighbors,'retained_ids':{k:[r['id'] for r in v] for k,v in data.items()}})
+ card['severity_counts_by_split']={k:dict(Counter(re.search(r'\*\*Severity:\*\*\s*(\w+)',r['output']).group(1) for r in v)) for k,v in data.items()}
+ card['assisted_sample_audit']=audit
+ card['target_provenance_edit_count']=len(edits)
+ card['target_edit_policy']='For explicitly fictional notes only, replace consumer report/observation/note with authored scenario note. Preserve teacher_original_output and original raw response; no factual report content invented.'
+ freeze_record(E/'dataset_card_v1.json',card);freeze_record(E/'cleaning_v1.json',{'removed':removed,'target_provenance_edits':edits,'nearest_train_test':neighbors,'retained_ids':{k:[r['id'] for r in v] for k,v in data.items()}})
  (R/'data').mkdir(exist_ok=True)
  for key,name in [('train','train'),('validation','valid')]:
   (R/'data'/f'{name}.jsonl').write_text(''.join(json.dumps({'messages':[{'role':'user','content':r['input']},{'role':'assistant','content':r['output']}]})+'\n' for r in data[key]))

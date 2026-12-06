@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-06T15:09:46.036998+00:00",
+  "sha256": "754a2566c0b8ba790aad61f64a50de03e448dbf316141883c34f48ec518a7d7f",
+  "payload": {
+    "configuration": {
+      "model": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module2/model_cache/models--mlx-community--Qwen2.5-1.5B-Instruct-4bit/snapshots/8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+      "train": true,
+      "fine_tune_type": "lora",
+      "optimizer": "adam",
+      "data": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/data",
+      "seed": 42,
+      "num_layers": 8,
+      "batch_size": 1,
+      "iters": 78,
+      "val_batches": 10,
+      "learning_rate": 0.0001,
+      "steps_per_report": 1,
+      "steps_per_eval": 78,
+      "save_every": 78,
+      "max_seq_length": 384,
+      "grad_checkpoint": true,
+      "grad_accumulation_steps": 1,
+      "lora_parameters": {
+        "rank": 8,
+        "dropout": 0.0,
+        "scale": 16.0
+      },
+      "mask_prompt": true,
+      "adapter_path": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/adapters/run_b"
+    },
+    "base_identity": {
+      "id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+    },
+    "data_sha256": "2622495b53b28741d5d4a75de45571930915f1b313888b720f6ff4e281a3e658",
+    "planned_epochs": 1,
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.26.0"
+    },
+    "quantization": {
+      "group_size": 64,
+      "bits": 4
+    },
+    "ablation": "learning_rate only; same seed, data, steps, rank, module selection, sequence limit"
+  }
+}

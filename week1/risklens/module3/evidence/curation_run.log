@@ -1,0 +1,136 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5732.91it/s]
+{
+  "teacher_model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "teacher_revision_and_settings": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "device": "Apple M1 Metal, 8 GB unified memory",
+    "model": {
+      "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+    },
+    "quantization": {
+      "group_size": 64,
+      "bits": 4
+    },
+    "seed": 42,
+    "temperature": 0,
+    "max_tokens": 384,
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.26.0"
+    },
+    "role": "teacher"
+  },
+  "embedding_model_revision_and_method": {
+    "model": {
+      "id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "text": "complete make_input string, no target, no query prefix",
+    "method": "L2-normalized vectors, dot product cosine, CPU float32",
+    "max_token_length": 270,
+    "truncation": false
+  },
+  "frozen_split_record": "test_frozen_v1.json and pretraining Git commit",
+  "generation_strategy": "120 real review contexts with authored inconclusive notes plus 60 explicitly fictional product defect scenarios; actual teacher reports, no template targets. Teacher and evaluator share lineage; no human-ground-truth claim.",
+  "n_raw": 180,
+  "n_rejected_quality": 10,
+  "dedup_threshold": 0.9,
+  "n_after_dedup": 113,
+  "n_dropped_decontamination": 0,
+  "max_train_test_similarity": 0.894507646560669,
+  "n_train": 78,
+  "n_test": 25,
+  "n_validation": 10,
+  "limitations": "Similarity is a heuristic; related facts/teacher style remain. Source observations are not validated diagnoses. Review filter is automated and supplemented by a Codex-assisted sample audit, not independent human annotation.",
+  "severity_counts_by_split": {
+    "train": {
+      "MEDIUM": 37,
+      "LOW": 41
+    },
+    "validation": {
+      "LOW": 6,
+      "MEDIUM": 4
+    },
+    "test": {
+      "LOW": 13,
+      "MEDIUM": 12
+    }
+  },
+  "assisted_sample_audit": {
+    "reviewer": "Codex-assisted source comparison, not independent human annotation",
+    "scope": "Pre-training v2 sample source comparison; raw reports remain unchanged",
+    "sampled_ids": [
+      "T001",
+      "T002",
+      "T003",
+      "T010",
+      "T020",
+      "T030",
+      "T040",
+      "T050",
+      "T075",
+      "T019",
+      "T051",
+      "T029",
+      "T055",
+      "T100",
+      "T121",
+      "T122",
+      "T136",
+      "T145",
+      "T146",
+      "T113",
+      "T156",
+      "T104",
+      "T155",
+      "T165",
+      "T173",
+      "T175"
+    ],
+    "reject_ids": [
+      "T040",
+      "T075",
+      "T019",
+      "T051",
+      "T136",
+      "T145",
+      "T146",
+      "T113",
+      "T156"
+    ],
+    "findings": {
+      "T040": "Missed explicit physical corner dent and substituted a seller-response issue as the defect. Reject rather than edit teacher target.",
+      "T001": "No malfunction reported; uncertainty preserved.",
+      "T002": "Correctly retained initially broken unit and avoided invented product identity.",
+      "T003": "Taste adjustment is not established physical defect.",
+      "T010": "No malfunction reported; loses compatibility detail but relevant conservative report.",
+      "T020": "No malfunction reported; uncertainty retained.",
+      "T030": "No malfunction reported; avoids converting health-related consumer statements into advice.",
+      "T050": "Explicit SmartWasher identity correctly retained; performance statements attributed to consumer review. Recommended identity verification remains repetitive even when product is named; retain with limitation.",
+      "T075": "Review explicitly mentions spinner going off kilter and user holding it; report incorrectly says no mention of malfunction. Reject missed relevant concern without inventing a cause.",
+      "T019": "Misses the historical loud dryer screeching that the replacement resolved; the generated target says no malfunction reported.",
+      "T051": "Misattributes the positive report to refrigerator operation; source is a new ice maker and distinguishes an old failed one.",
+      "T029": "Correctly distinguishes prior refrigerator shelf cracking from current product; retain.",
+      "T055": "Conditional installation/leak warning is not proof of an actual current failure; retain, but qualification omission is a dataset limitation.",
+      "T100": "Retains gas-release/temperature symptoms as a consumer report without inventing a causal diagnosis or repair procedure; conservative action remains generic.",
+      "T121": "Product/material and uncertainty supported, but recommended action is generic and omits applicable policy detail. Defect-note label refers to authored scenario, not an actual inspection; teacher consumer-report attribution is imprecise. Retained as an imperfect real teacher target, with limitation disclosed.",
+      "T122": "Product/material and uncertainty supported, but recommended action is generic and omits applicable policy detail. Defect-note label refers to authored scenario, not an actual inspection; teacher consumer-report attribution is imprecise. Retained as an imperfect real teacher target, with limitation disclosed.",
+      "T136": "Overcompresses policy into only-within-30-days wording, omitting post-30-day warranty branch; reject this misleading target.",
+      "T145": "Frayed power cord target labels severity LOW and says no specification provided despite actual specification. Reject misleading low-priority triage and evidence omission.",
+      "T146": "Frayed cord given LOW severity and unsupported statement that spec_toaster specifies no cord defects; reject both under-triage and invented negative specification.",
+      "T113": "Defect field says none reported while its own evidence acknowledges a broken element; reject contradictory target.",
+      "T156": "Visible burn mark at plug assigned LOW severity; rejected as electrical-damage under-triage.",
+      "T104": "Yellowing described as maintenance observation, no reported mold problem; report preserves uncertainty rather than asserting sediment cause.",
+      "T155": "Burn-mark observation preserved without causal diagnosis; generic recommendation and MEDIUM triage remain limitations, not validated safety labels.",
+      "T165": "Seal tear and part identity supported, cause qualified; generic action omits policy detail. Provenance wording corrected during curation.",
+      "T173": "Cosmetic scratch accurately retained with uncertainty; not an independently validated severity label.",
+      "T175": "Cord damage preserved and cause qualified. MEDIUM triage and generic action are not validated safety advice; this dataset is not suitable for autonomous safety decisions."
+    },
+    "limitations": "Unknown product identity targets are deliberately conservative but repetitive. Additional authored-product cases broaden scope; full dataset is not independently human verified. Authored-product targets can omit policy conditions and use imprecise consumer-report attribution for authored notes; data quality and content evaluation must not be equated with format compliance.",
+    "provenance_correction": "Deterministic wording correction for fictional inputs: consumer report/observation/note becomes authored scenario note. Original targets preserved separately."
+  },
+  "target_provenance_edit_count": 60,
+  "target_edit_policy": "For explicitly fictional notes only, replace consumer report/observation/note with authored scenario note. Preserve teacher_original_output and original raw response; no factual report content invented."
+}

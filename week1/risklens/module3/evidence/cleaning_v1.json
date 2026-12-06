@@ -1,0 +1,1155 @@
+{
+  "created_utc": "2026-12-06T15:09:43.527085+00:00",
+  "sha256": "252aa5baad5853ddfe7d1aa7879dea543aee30aad1f8c0c0f22c606eaf8868e1",
+  "payload": {
+    "removed": [
+      {
+        "id": "T019",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Misses the historical loud dryer screeching that the replacement resolved; the generated target says no malfunction reported."
+      },
+      {
+        "id": "T040",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Missed explicit physical corner dent and substituted a seller-response issue as the defect. Reject rather than edit teacher target."
+      },
+      {
+        "id": "T051",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Misattributes the positive report to refrigerator operation; source is a new ice maker and distinguishes an old failed one."
+      },
+      {
+        "id": "T075",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Review explicitly mentions spinner going off kilter and user holding it; report incorrectly says no mention of malfunction. Reject missed relevant concern without inventing a cause."
+      },
+      {
+        "id": "T113",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Defect field says none reported while its own evidence acknowledges a broken element; reject contradictory target."
+      },
+      {
+        "id": "T134",
+        "stage": "quality",
+        "reason": "Conservative curation: LOW triage for explicit electrical-damage scenario"
+      },
+      {
+        "id": "T136",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Overcompresses policy into only-within-30-days wording, omitting post-30-day warranty branch; reject this misleading target."
+      },
+      {
+        "id": "T145",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Frayed power cord target labels severity LOW and says no specification provided despite actual specification. Reject misleading low-priority triage and evidence omission."
+      },
+      {
+        "id": "T146",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Frayed cord given LOW severity and unsupported statement that spec_toaster specifies no cord defects; reject both under-triage and invented negative specification."
+      },
+      {
+        "id": "T156",
+        "stage": "quality",
+        "reason": "Codex-assisted source audit: Visible burn mark at plug assigned LOW severity; rejected as electrical-damage under-triage."
+      },
+      {
+        "id": "T011",
+        "stage": "dedup",
+        "nearest_id": "T008",
+        "cosine": 0.9110848903656006
+      },
+      {
+        "id": "T013",
+        "stage": "dedup",
+        "nearest_id": "T012",
+        "cosine": 0.9633257389068604
+      },
+      {
+        "id": "T078",
+        "stage": "dedup",
+        "nearest_id": "T009",
+        "cosine": 0.9078993201255798
+      },
+      {
+        "id": "T099",
+        "stage": "dedup",
+        "nearest_id": "T087",
+        "cosine": 0.900700569152832
+      },
+      {
+        "id": "T110",
+        "stage": "dedup",
+        "nearest_id": "T014",
+        "cosine": 0.901979923248291
+      },
+      {
+        "id": "T122",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9965564012527466
+      },
+      {
+        "id": "T123",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9805979132652283
+      },
+      {
+        "id": "T124",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9800781607627869
+      },
+      {
+        "id": "T125",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9785293936729431
+      },
+      {
+        "id": "T126",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9784345626831055
+      },
+      {
+        "id": "T127",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9856833219528198
+      },
+      {
+        "id": "T128",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9852375984191895
+      },
+      {
+        "id": "T129",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9855345487594604
+      },
+      {
+        "id": "T130",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9861464500427246
+      },
+      {
+        "id": "T131",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9930304884910583
+      },
+      {
+        "id": "T132",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9897896647453308
+      },
+      {
+        "id": "T133",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9823745489120483
+      },
+      {
+        "id": "T135",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9909875392913818
+      },
+      {
+        "id": "T137",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9841395616531372
+      },
+      {
+        "id": "T138",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9759230017662048
+      },
+      {
+        "id": "T139",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9943862557411194
+      },
+      {
+        "id": "T140",
+        "stage": "dedup",
+        "nearest_id": "T121",
+        "cosine": 0.9912477731704712
+      },
+      {
+        "id": "T142",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.994770884513855
+      },
+      {
+        "id": "T143",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.979966402053833
+      },
+      {
+        "id": "T144",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9769056439399719
+      },
+      {
+        "id": "T147",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9610541462898254
+      },
+      {
+        "id": "T148",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9592369794845581
+      },
+      {
+        "id": "T149",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9847449064254761
+      },
+      {
+        "id": "T150",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9834725260734558
+      },
+      {
+        "id": "T151",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9829257726669312
+      },
+      {
+        "id": "T152",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9804342985153198
+      },
+      {
+        "id": "T153",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9744741916656494
+      },
+      {
+        "id": "T154",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9783788323402405
+      },
+      {
+        "id": "T155",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9555743336677551
+      },
+      {
+        "id": "T157",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9855015277862549
+      },
+      {
+        "id": "T158",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9845188856124878
+      },
+      {
+        "id": "T159",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9842910766601562
+      },
+      {
+        "id": "T160",
+        "stage": "dedup",
+        "nearest_id": "T141",
+        "cosine": 0.9826346635818481
+      },
+      {
+        "id": "T162",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.994476318359375
+      },
+      {
+        "id": "T163",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9817476868629456
+      },
+      {
+        "id": "T164",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9759044647216797
+      },
+      {
+        "id": "T165",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9839128255844116
+      },
+      {
+        "id": "T166",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9767675399780273
+      },
+      {
+        "id": "T167",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9898034334182739
+      },
+      {
+        "id": "T168",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9871964454650879
+      },
+      {
+        "id": "T169",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9852232336997986
+      },
+      {
+        "id": "T170",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9788973331451416
+      },
+      {
+        "id": "T171",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.983026385307312
+      },
+      {
+        "id": "T172",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9780513644218445
+      },
+      {
+        "id": "T173",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9879885315895081
+      },
+      {
+        "id": "T174",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.98197340965271
+      },
+      {
+        "id": "T175",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9775062799453735
+      },
+      {
+        "id": "T176",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9725945591926575
+      },
+      {
+        "id": "T177",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9884205460548401
+      },
+      {
+        "id": "T178",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9876015782356262
+      },
+      {
+        "id": "T179",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.9907657504081726
+      },
+      {
+        "id": "T180",
+        "stage": "dedup",
+        "nearest_id": "T161",
+        "cosine": 0.982458233833313
+      }
+    ],
+    "target_provenance_edits": [
+      {
+        "id": "T121",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T122",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T123",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T124",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T125",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T126",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T127",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T128",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T129",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T130",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T131",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T132",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T133",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T134",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T135",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T136",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T137",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T138",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T139",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T140",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T141",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T142",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T143",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T144",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T145",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T146",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T147",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T148",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T149",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T150",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T151",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T152",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T153",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T154",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T155",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T156",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T157",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T158",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T159",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T160",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T161",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T162",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T163",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T164",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T165",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T166",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T167",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T168",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T169",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T170",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T171",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T172",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T173",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T174",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T175",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T176",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T177",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T178",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T179",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      },
+      {
+        "id": "T180",
+        "reason": "Correct provenance wording only: authored scenario is not a consumer report"
+      }
+    ],
+    "nearest_train_test": [
+      {
+        "train_id": "T042",
+        "test_id": "T081",
+        "cosine": 0.7680538892745972
+      },
+      {
+        "train_id": "T012",
+        "test_id": "T009",
+        "cosine": 0.8944903612136841
+      },
+      {
+        "train_id": "T058",
+        "test_id": "T052",
+        "cosine": 0.7756944894790649
+      },
+      {
+        "train_id": "T101",
+        "test_id": "T002",
+        "cosine": 0.8068988919258118
+      },
+      {
+        "train_id": "T116",
+        "test_id": "T095",
+        "cosine": 0.8291999101638794
+      },
+      {
+        "train_id": "T066",
+        "test_id": "T043",
+        "cosine": 0.8135597705841064
+      },
+      {
+        "train_id": "T007",
+        "test_id": "T009",
+        "cosine": 0.8700333833694458
+      },
+      {
+        "train_id": "T055",
+        "test_id": "T057",
+        "cosine": 0.7942118644714355
+      },
+      {
+        "train_id": "T069",
+        "test_id": "T087",
+        "cosine": 0.8545734882354736
+      },
+      {
+        "train_id": "T062",
+        "test_id": "T068",
+        "cosine": 0.818740725517273
+      },
+      {
+        "train_id": "T141",
+        "test_id": "T056",
+        "cosine": 0.6996837258338928
+      },
+      {
+        "train_id": "T047",
+        "test_id": "T098",
+        "cosine": 0.849331259727478
+      },
+      {
+        "train_id": "T003",
+        "test_id": "T009",
+        "cosine": 0.8455458879470825
+      },
+      {
+        "train_id": "T105",
+        "test_id": "T025",
+        "cosine": 0.7511170506477356
+      },
+      {
+        "train_id": "T073",
+        "test_id": "T002",
+        "cosine": 0.8300695419311523
+      },
+      {
+        "train_id": "T074",
+        "test_id": "T002",
+        "cosine": 0.8739454746246338
+      },
+      {
+        "train_id": "T041",
+        "test_id": "T087",
+        "cosine": 0.8571362495422363
+      },
+      {
+        "train_id": "T027",
+        "test_id": "T020",
+        "cosine": 0.7885833382606506
+      },
+      {
+        "train_id": "T044",
+        "test_id": "T002",
+        "cosine": 0.8531051874160767
+      },
+      {
+        "train_id": "T045",
+        "test_id": "T087",
+        "cosine": 0.8731569647789001
+      },
+      {
+        "train_id": "T092",
+        "test_id": "T009",
+        "cosine": 0.7756707668304443
+      },
+      {
+        "train_id": "T022",
+        "test_id": "T025",
+        "cosine": 0.7640129327774048
+      },
+      {
+        "train_id": "T161",
+        "test_id": "T043",
+        "cosine": 0.7332808375358582
+      },
+      {
+        "train_id": "T100",
+        "test_id": "T095",
+        "cosine": 0.7868922352790833
+      },
+      {
+        "train_id": "T028",
+        "test_id": "T056",
+        "cosine": 0.7555012702941895
+      },
+      {
+        "train_id": "T065",
+        "test_id": "T053",
+        "cosine": 0.8078367710113525
+      },
+      {
+        "train_id": "T008",
+        "test_id": "T009",
+        "cosine": 0.8868914842605591
+      },
+      {
+        "train_id": "T038",
+        "test_id": "T009",
+        "cosine": 0.8578309416770935
+      },
+      {
+        "train_id": "T064",
+        "test_id": "T043",
+        "cosine": 0.7522537708282471
+      },
+      {
+        "train_id": "T006",
+        "test_id": "T087",
+        "cosine": 0.8623505234718323
+      },
+      {
+        "train_id": "T037",
+        "test_id": "T009",
+        "cosine": 0.7721439599990845
+      },
+      {
+        "train_id": "T049",
+        "test_id": "T098",
+        "cosine": 0.7117319107055664
+      },
+      {
+        "train_id": "T050",
+        "test_id": "T043",
+        "cosine": 0.7846261262893677
+      },
+      {
+        "train_id": "T015",
+        "test_id": "T057",
+        "cosine": 0.8932814002037048
+      },
+      {
+        "train_id": "T054",
+        "test_id": "T081",
+        "cosine": 0.8047353625297546
+      },
+      {
+        "train_id": "T111",
+        "test_id": "T087",
+        "cosine": 0.85907381772995
+      },
+      {
+        "train_id": "T114",
+        "test_id": "T020",
+        "cosine": 0.8865824341773987
+      },
+      {
+        "train_id": "T084",
+        "test_id": "T087",
+        "cosine": 0.7506605386734009
+      },
+      {
+        "train_id": "T102",
+        "test_id": "T081",
+        "cosine": 0.7936692237854004
+      },
+      {
+        "train_id": "T023",
+        "test_id": "T098",
+        "cosine": 0.7915902733802795
+      },
+      {
+        "train_id": "T088",
+        "test_id": "T020",
+        "cosine": 0.847510814666748
+      },
+      {
+        "train_id": "T048",
+        "test_id": "T098",
+        "cosine": 0.8193843364715576
+      },
+      {
+        "train_id": "T106",
+        "test_id": "T097",
+        "cosine": 0.8172292709350586
+      },
+      {
+        "train_id": "T024",
+        "test_id": "T087",
+        "cosine": 0.8287692666053772
+      },
+      {
+        "train_id": "T001",
+        "test_id": "T057",
+        "cosine": 0.8350013494491577
+      },
+      {
+        "train_id": "T119",
+        "test_id": "T009",
+        "cosine": 0.8360553979873657
+      },
+      {
+        "train_id": "T107",
+        "test_id": "T020",
+        "cosine": 0.8107954859733582
+      },
+      {
+        "train_id": "T063",
+        "test_id": "T009",
+        "cosine": 0.7816140651702881
+      },
+      {
+        "train_id": "T117",
+        "test_id": "T057",
+        "cosine": 0.8270992040634155
+      },
+      {
+        "train_id": "T059",
+        "test_id": "T056",
+        "cosine": 0.8335593342781067
+      },
+      {
+        "train_id": "T109",
+        "test_id": "T002",
+        "cosine": 0.8123672604560852
+      },
+      {
+        "train_id": "T091",
+        "test_id": "T052",
+        "cosine": 0.7994645833969116
+      },
+      {
+        "train_id": "T029",
+        "test_id": "T009",
+        "cosine": 0.7909541726112366
+      },
+      {
+        "train_id": "T079",
+        "test_id": "T025",
+        "cosine": 0.7952175736427307
+      },
+      {
+        "train_id": "T104",
+        "test_id": "T098",
+        "cosine": 0.831238865852356
+      },
+      {
+        "train_id": "T085",
+        "test_id": "T020",
+        "cosine": 0.7225984334945679
+      },
+      {
+        "train_id": "T070",
+        "test_id": "T002",
+        "cosine": 0.768796980381012
+      },
+      {
+        "train_id": "T033",
+        "test_id": "T087",
+        "cosine": 0.8486567139625549
+      },
+      {
+        "train_id": "T031",
+        "test_id": "T009",
+        "cosine": 0.7859610319137573
+      },
+      {
+        "train_id": "T108",
+        "test_id": "T068",
+        "cosine": 0.8658915162086487
+      },
+      {
+        "train_id": "T121",
+        "test_id": "T020",
+        "cosine": 0.7069828510284424
+      },
+      {
+        "train_id": "T005",
+        "test_id": "T020",
+        "cosine": 0.8408631086349487
+      },
+      {
+        "train_id": "T060",
+        "test_id": "T068",
+        "cosine": 0.8721187114715576
+      },
+      {
+        "train_id": "T083",
+        "test_id": "T002",
+        "cosine": 0.8331832885742188
+      },
+      {
+        "train_id": "T014",
+        "test_id": "T087",
+        "cosine": 0.8620545864105225
+      },
+      {
+        "train_id": "T076",
+        "test_id": "T052",
+        "cosine": 0.7313296794891357
+      },
+      {
+        "train_id": "T115",
+        "test_id": "T009",
+        "cosine": 0.7952765226364136
+      },
+      {
+        "train_id": "T094",
+        "test_id": "T052",
+        "cosine": 0.7956887483596802
+      },
+      {
+        "train_id": "T016",
+        "test_id": "T052",
+        "cosine": 0.827879786491394
+      },
+      {
+        "train_id": "T120",
+        "test_id": "T002",
+        "cosine": 0.8100317120552063
+      },
+      {
+        "train_id": "T021",
+        "test_id": "T002",
+        "cosine": 0.848968505859375
+      },
+      {
+        "train_id": "T032",
+        "test_id": "T002",
+        "cosine": 0.8459524512290955
+      },
+      {
+        "train_id": "T035",
+        "test_id": "T002",
+        "cosine": 0.8474964499473572
+      },
+      {
+        "train_id": "T039",
+        "test_id": "T009",
+        "cosine": 0.8945077657699585
+      },
+      {
+        "train_id": "T103",
+        "test_id": "T087",
+        "cosine": 0.8844736814498901
+      },
+      {
+        "train_id": "T004",
+        "test_id": "T020",
+        "cosine": 0.8360360860824585
+      },
+      {
+        "train_id": "T017",
+        "test_id": "T002",
+        "cosine": 0.8177111744880676
+      },
+      {
+        "train_id": "T089",
+        "test_id": "T095",
+        "cosine": 0.8716192245483398
+      }
+    ],
+    "retained_ids": {
+      "train": [
+        "T042",
+        "T012",
+        "T058",
+        "T101",
+        "T116",
+        "T066",
+        "T007",
+        "T055",
+        "T069",
+        "T062",
+        "T141",
+        "T047",
+        "T003",
+        "T105",
+        "T073",
+        "T074",
+        "T041",
+        "T027",
+        "T044",
+        "T045",
+        "T092",
+        "T022",
+        "T161",
+        "T100",
+        "T028",
+        "T065",
+        "T008",
+        "T038",
+        "T064",
+        "T006",
+        "T037",
+        "T049",
+        "T050",
+        "T015",
+        "T054",
+        "T111",
+        "T114",
+        "T084",
+        "T102",
+        "T023",
+        "T088",
+        "T048",
+        "T106",
+        "T024",
+        "T001",
+        "T119",
+        "T107",
+        "T063",
+        "T117",
+        "T059",
+        "T109",
+        "T091",
+        "T029",
+        "T079",
+        "T104",
+        "T085",
+        "T070",
+        "T033",
+        "T031",
+        "T108",
+        "T121",
+        "T005",
+        "T060",
+        "T083",
+        "T014",
+        "T076",
+        "T115",
+        "T094",
+        "T016",
+        "T120",
+        "T021",
+        "T032",
+        "T035",
+        "T039",
+        "T103",
+        "T004",
+        "T017",
+        "T089"
+      ],
+      "validation": [
+        "T067",
+        "T090",
+        "T036",
+        "T080",
+        "T086",
+        "T082",
+        "T093",
+        "T061",
+        "T096",
+        "T026"
+      ],
+      "test": [
+        "T030",
+        "T018",
+        "T034",
+        "T025",
+        "T053",
+        "T077",
+        "T010",
+        "T097",
+        "T020",
+        "T118",
+        "T046",
+        "T098",
+        "T068",
+        "T087",
+        "T071",
+        "T072",
+        "T002",
+        "T057",
+        "T095",
+        "T081",
+        "T043",
+        "T009",
+        "T056",
+        "T052",
+        "T112"
+      ]
+    }
+  }
+}

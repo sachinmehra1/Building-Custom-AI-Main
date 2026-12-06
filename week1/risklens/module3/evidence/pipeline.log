@@ -1,0 +1,5 @@
+START ['/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/bin/python', '/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/curate.py']
+EXIT 0 ['/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/bin/python', '/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/curate.py']
+START ['/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/bin/python', '/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/train.py', 'prepare']
+EXIT 0 ['/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/.venv/bin/python', '/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/train.py', 'prepare']
+START ['git', 'add', 'week1/risklens/module3', 'week1/risklens/module2/revision2']
