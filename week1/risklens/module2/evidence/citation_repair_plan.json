@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-06T10:48:50.574105+00:00",
+  "sha256": "b89ee0ee0a5a3c3569c9a38607178db921e151d70b0de60f1e949a4968e8200e",
+  "payload": {
+    "observed_symptoms": "Early v2 gold rows: bracket-wrapped source IDs and exact quotes assigned to the wrong retrieved passage.",
+    "repair": "Normalize one enclosing bracket pair; if quote does not match claimed source, correct it only when exactly one actual retrieved passage contains the exact quote. Otherwise refuse. Preserve raw output, previous answer, every correction.",
+    "no_new_generation": true,
+    "limitation": "Exact quotation establishes text provenance, not source truth or completeness. This is a disclosed postprocessing revision, not an untouched final test.",
+    "implementation_sha256": "3627a8e44ce1e9561ee26dbed07845bbe46ecadc6b8263254e309fdcd66357e6"
+  }
+}

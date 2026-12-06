@@ -18,7 +18,7 @@ def main():
  lm=LanguageModel('judge');gold={g['id']:g for g in read('corpus_gold_v1.json')['payload']['gold']};records=[]
  calibration=[{'id':'CAL01','q':'What is the kettle warranty?','answer':'The kettle has a 1.7 L capacity. [spec_kettle]','expected':{'faithfulness':2,'relevance':0}}, {'id':'CAL02','q':'What is the kettle warranty?','answer':'The kettle warranty is 60 months. [spec_kettle]','expected':{'faithfulness':0,'relevance':2}}, {'id':'CAL03','q':'What is the kettle warranty?','answer':'The kettle warranty is 24 months. [spec_kettle]','expected':{'faithfulness':2,'relevance':2}}]
  with (E/'judgments_v2.jsonl').open('x') as out:
-  for row in read('answers_v2.json')['records']:
+  for row in read('answers_final.json')['records']:
    if row['group']!='gold':continue
    g=gold[row['id']];result=lm.call(prompt(row['question'],row['answer'],row['hits'],g['ref']))
    record={'id':row['id'],'group':'gold',**result,**parse(result['raw'])};records.append(record);out.write(json.dumps(record)+'\n');out.flush();print(row['id'],record['faithfulness'],record['relevance'],flush=True)

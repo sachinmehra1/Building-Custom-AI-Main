@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-06T10:50:15.191370+00:00",
+  "sha256": "d7958cef87f6a5696c773afb3be20f3c80e9a7016c91298c1941a33522a973ec",
+  "payload": {
+    "reason": "1.5B structured run selected irrelevant product evidence and produced malformed/unsupported quotations. Exact-span validation improved provenance but not relevance.",
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit, pinned revision already recorded under judge role",
+    "change": "Model only: reuse v2 prompt, max 384, greedy decoding, same retriever, corpus, all gold and unsupported questions, and the declared quotation validator.",
+    "judging": "Use this 4B checkpoint for subsequent judging too; shared-weight self-evaluation bias is a material limitation. Preserve a separate Codex-assisted claim/refusal audit; do not call it independent human grading.",
+    "selection": "Adopt 4B only if fewer gold validation fallbacks and at least four meaningful unsupported refusals; otherwise retain prior validated answer version and disclose limitations. Retrieval criterion remains Not Yet regardless.",
+    "predeclared": true,
+    "implementation_sha256": "e3c446a213884025b446f6edcc8446fcb6013a96cd79b923c3d12297b83cbb87"
+  }
+}
