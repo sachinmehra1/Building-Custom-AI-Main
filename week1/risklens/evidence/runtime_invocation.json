@@ -1,0 +1,6 @@
+{
+  "recorded_utc": "2026-12-06T08:36:14.178466+00:00",
+  "PYTORCH_MPS_HIGH_WATERMARK_RATIO": "1.0",
+  "PYTORCH_MPS_LOW_WATERMARK_RATIO": "0.8",
+  "notes": "Low ratio explicitly reduced below high ratio after a startup configuration error; no evaluation rows had been produced in failed startups."
+}

@@ -1,0 +1,1469 @@
+{
+  "started_utc": "2026-12-06T09:51:42.299414+00:00",
+  "finished_utc": "2026-12-06T09:54:34.616964+00:00",
+  "prompt": "You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.",
+  "longest_edge": 512,
+  "baseline": false,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.14",
+    "machine": "arm64",
+    "device": "Apple Metal via MLX",
+    "seed": 42,
+    "runtime": "mlx-vlm",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-vlm": "0.8.3",
+      "transformers": "5.26.0",
+      "pillow": "13.0.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "processor": {
+      "patch_size": 16,
+      "temporal_patch_size": 2,
+      "merge_size": 2,
+      "min_pixels": 65536,
+      "max_pixels": 16777216,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "Qwen3VLImageProcessor"
+    },
+    "model": {
+      "model_id": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+      "quantization": "4-bit affine, group size 64; community conversion",
+      "license": "apache-2.0",
+      "runtime": "mlx-vlm",
+      "rationale": "Qwen2-VL development study produced usable JSON but missed all defective cases in its few-shot arm. Try a newer same-size quantized VLM within the demonstrated memory budget. Selection uses development only; test remains unopened."
+    },
+    "temperature": 0.0,
+    "batch_size": 1,
+    "memory_limit_bytes": 5368709120,
+    "cache_limit_bytes": 268435456,
+    "hourly_price_usd": 0.0,
+    "price_assumption": "Existing local Mac: zero incremental cloud rental charge. Electricity, device depreciation and labor excluded; not a total economic cost estimate."
+  },
+  "records": [
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.75006102,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4496f1c8141099dfcf9616d295db94b6dc007f3c599fc1222bb464bcdbe89e74",
+      "path": "data/images/train/bottle/good/111.png",
+      "truth": "good",
+      "seconds": 7.968516624998301,
+      "recorded_utc": "2026-12-06T09:51:50.268074+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "1782e640ec7d141c88294f389229cfeee68048c2c7a7c45c8e936c01aa222734",
+      "path": "data/images/train/bottle/good/140.png",
+      "truth": "good",
+      "seconds": 7.985191415995359,
+      "recorded_utc": "2026-12-06T09:51:58.254916+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d55440dc1b947edfa1c71894fe2e2e55e5a1f32f8ecbf88a6c8e33d71ab2f5d9",
+      "path": "data/images/train/bottle/good/152.png",
+      "truth": "good",
+      "seconds": 7.993748958004289,
+      "recorded_utc": "2026-12-06T09:52:06.250238+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "70dacb94cd7a8e26e4866eb8a37ae650db6684b4e0d94bbfc1df93fc88179353",
+      "path": "data/images/train/bottle/good/015.png",
+      "truth": "good",
+      "seconds": 8.056926584002213,
+      "recorded_utc": "2026-12-06T09:52:14.308213+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b059879bdd07565742986bc8e33521f6e3435930932b7547042a8ae1507f8461",
+      "path": "data/images/train/bottle/good/045.png",
+      "truth": "good",
+      "seconds": 8.505062625001301,
+      "recorded_utc": "2026-12-06T09:52:22.814862+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "b7bbe8751669e75eba6556f06ca0a9d1cb4861e4bc28f92985d785f6cd0b25e7",
+      "path": "data/images/train/bottle/good/182.png",
+      "truth": "good",
+      "seconds": 8.230118374995072,
+      "recorded_utc": "2026-12-06T09:52:31.047168+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3c1dd18609f31c7024f21b8a88d7c154d3e31de14db3050987abc0b648b44cbc",
+      "path": "data/images/train/bottle/good/002.png",
+      "truth": "good",
+      "seconds": 8.299663166995742,
+      "recorded_utc": "2026-12-06T09:52:39.350408+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4bdb6855e9f27a299c54068148cf17605b51eb9ed6a764b7e61276d6f6aef234",
+      "path": "data/images/train/bottle/good/187.png",
+      "truth": "good",
+      "seconds": 8.273431541005266,
+      "recorded_utc": "2026-12-06T09:52:47.625938+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "d0d6c130abb1315e9a82162494fb5af9656febad066433943932648c6805739a",
+      "path": "data/images/train/bottle/good/030.png",
+      "truth": "good",
+      "seconds": 8.749373667000327,
+      "recorded_utc": "2026-12-06T09:52:56.377658+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "fb2a2a712044302f2662b826a1d5dbca7410877988a7b1d4112d0faeb0d307fc",
+      "path": "data/images/train/bottle/good/169.png",
+      "truth": "good",
+      "seconds": 8.778918791998876,
+      "recorded_utc": "2026-12-06T09:53:05.158890+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "3e13a32383fc911d84d378fc396bc0e3fdca1b2aef0dc04d5e698852824c5200",
+      "path": "data/images/test/bottle/broken_small/000.png",
+      "truth": "defective",
+      "seconds": 8.709740541002247,
+      "recorded_utc": "2026-12-06T09:53:13.870162+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 36,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "8b637e8ee9d4ccfac1f98c9d0c21c1af216d5a7eb0ed30d6d07f04944ecc6606",
+      "path": "data/images/test/bottle/contamination/015.png",
+      "truth": "defective",
+      "seconds": 8.960897166994982,
+      "recorded_utc": "2026-12-06T09:53:22.837892+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "312deec361334f9664dd2fa762501681ed7ca9da1cef5fa3e74209477a381bcf",
+      "path": "data/images/test/bottle/contamination/004.png",
+      "truth": "defective",
+      "seconds": 8.876001791999443,
+      "recorded_utc": "2026-12-06T09:53:31.719306+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "chipped rim",
+        "description": "A chipped area is visible on the inner rim of the bottle.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A chipped area is visible on the inner rim of the bottle.\"}",
+        "normalizations": []
+      },
+      "prediction": "defective",
+      "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A chipped area is visible on the inner rim of the bottle.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 39,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "c28d537ac7d6f0285b716a98ec849990e8ecc400bebee9911649efdd1aa0f429",
+      "path": "data/images/test/bottle/broken_small/004.png",
+      "truth": "defective",
+      "seconds": 8.956891165988054,
+      "recorded_utc": "2026-12-06T09:53:40.683191+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "f079ef800de429b61c4fcd3e9a9e16bc979c2e35797f037abb93f751543ecffb",
+      "path": "data/images/test/bottle/broken_small/018.png",
+      "truth": "defective",
+      "seconds": 8.368587082994054,
+      "recorded_utc": "2026-12-06T09:53:49.055748+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 36,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "a75c75ba4129133e9d778ce8fce1de17071009f993c0ead3c978f24199111765",
+      "path": "data/images/test/bottle/broken_large/011.png",
+      "truth": "defective",
+      "seconds": 8.503945249991375,
+      "recorded_utc": "2026-12-06T09:53:57.561522+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "53b2d9e583ede14ae59be14caaf1c51c4b62cc9ce6b6c10ea16e5310bde6321d",
+      "path": "data/images/test/bottle/contamination/011.png",
+      "truth": "defective",
+      "seconds": 8.626049791986588,
+      "recorded_utc": "2026-12-06T09:54:06.188394+00:00"
+    },
+    {
+      "note": {
+        "verdict": "GOOD",
+        "defect_type": null,
+        "description": "The circular rim is continuous and the central opening is unobstructed and dark.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+        "normalizations": []
+      },
+      "prediction": "good",
+      "raw": "{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is unobstructed and dark.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 37,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "6ec3e274df0b39aa2d09a63c46bf57d6a2d733f48206f481ef9d1c495a5e162c",
+      "path": "data/images/test/bottle/contamination/001.png",
+      "truth": "defective",
+      "seconds": 8.588824334001401,
+      "recorded_utc": "2026-12-06T09:54:14.779018+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "chipped rim",
+        "description": "A chipped fragment is visible on the inner rim of the bottle.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A chipped fragment is visible on the inner rim of the bottle.\"}",
+        "normalizations": []
+      },
+      "prediction": "defective",
+      "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A chipped fragment is visible on the inner rim of the bottle.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 39,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "4f1bc843e1bc072bc5fa3dade92b8d20e40275177879d8967ba8cc73fb3b19ee",
+      "path": "data/images/test/bottle/broken_small/009.png",
+      "truth": "defective",
+      "seconds": 8.860442499993951,
+      "recorded_utc": "2026-12-06T09:54:23.640637+00:00"
+    },
+    {
+      "note": {
+        "verdict": "DEFECTIVE",
+        "defect_type": "contamination",
+        "description": "A light-colored, fibrous foreign object is visible in the center of the opening.",
+        "fallback": false,
+        "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"A light-colored, fibrous foreign object is visible in the center of the opening.\"}",
+        "normalizations": []
+      },
+      "prediction": "defective",
+      "raw": "{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"A light-colored, fibrous foreign object is visible in the center of the opening.\"}",
+      "input_tokens": 1876,
+      "reported_prompt_tokens": 1876,
+      "image_token_count": 1024,
+      "output_tokens": 41,
+      "processor_shapes": {
+        "attention_mask": [
+          1,
+          1876
+        ],
+        "input_ids": [
+          1,
+          1876
+        ],
+        "pixel_values": [
+          4096,
+          1536
+        ],
+        "image_grid_thw": [
+          4,
+          3
+        ]
+      },
+      "image_grid_thw": [
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ],
+        [
+          1,
+          32,
+          32
+        ]
+      ],
+      "resized_dimensions": [
+        512,
+        512
+      ],
+      "max_new_tokens": 128,
+      "peak_memory_gb": 2.750062044,
+      "cached_tokens": 0,
+      "rendered_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"GOOD\", \"defect_type\": null, \"description\": \"The circular rim is continuous and the central opening is dark and unobstructed.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"chipped rim\", \"description\": \"A jagged bright chip interrupts the upper inner rim.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n{\"verdict\": \"DEFECTIVE\", \"defect_type\": \"contamination\", \"description\": \"Brown foreign material occupies the central opening.\"}<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>You inspect EMPTY glass bottles for an industrial quality-control task. The bottle is viewed from above. DEFECTIVE means chipped or missing glass interrupting the circular rim, a crack, or foreign material occupying the opening. Jagged bright fragments on the inner rim can be broken glass. Brown, white, or opaque material inside the center is contamination, not an acceptable beverage: the bottle must be empty. GOOD requires an intact continuous circular rim AND an unobstructed dark opening. Smooth circular reflections alone are normal. Check the rim and center separately, then decide from the visible evidence. Return only JSON with verdict (GOOD or DEFECTIVE), defect_type (unquoted null for GOOD, a short type for DEFECTIVE), and description (one short sentence naming the visible condition and its location). Do not assume the bottle is good and do not invent a manufacturing cause.<|im_end|>\n<|im_start|>assistant\n",
+      "image_id": "591195e564740b52b64f14d93920e76106d7eb1158ae11eee81578a6d5ef77f9",
+      "path": "data/images/test/bottle/contamination/005.png",
+      "truth": "defective",
+      "seconds": 10.966651165988878,
+      "recorded_utc": "2026-12-06T09:54:34.608695+00:00"
+    }
+  ],
+  "metrics": {
+    "n": 20,
+    "accuracy": 0.65,
+    "defect_precision": 1.0,
+    "defect_recall": 0.3,
+    "defect_f1": 0.46153846153846156,
+    "invalid_count": 0,
+    "confusion_rows_good_defective_columns_good_defective_invalid": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        7,
+        3,
+        0
+      ]
+    ]
+  },
+  "mean_seconds_per_image": 8.612949127046885,
+  "mean_input_tokens": 1876,
+  "estimated_cost_per_1000_usd": 0.0
+}

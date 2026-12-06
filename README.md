@@ -1,5 +1,11 @@
 # Build Custom AI · course labs
 
+## Sachin Mehra — Module 1 submission
+
+[RiskLens project and evidence](week1/risklens/README.md) · [Continuing Module 1 notebook](week1/risklens/RiskLens_Module1.ipynb)
+
+The learner project preserves the original starter, frozen data, all development attempts and actual evaluation evidence. Read its milestone status before Campus submission.
+
 Build RiskLens across five modules: visual inspection → grounded retrieval → a trained Analyst → measured compression → an integrated, defensible system.
 
 | Module | Model lab in Colab | CPU practice | Worked solutions |

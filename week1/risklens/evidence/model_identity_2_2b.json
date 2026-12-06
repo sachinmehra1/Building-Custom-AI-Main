@@ -1,0 +1,6 @@
+{
+  "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+  "revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+  "license": "apache-2.0",
+  "rationale": "Official course checkpoint. Separate development study motivated by observed JSON compliance and exemplar-copying failures of the 500M model; test set remains unopened."
+}

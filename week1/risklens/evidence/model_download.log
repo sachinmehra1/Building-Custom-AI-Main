@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/download_model.py", line 3, in <module>
+    from huggingface_hub import HfApi,snapshot_download
+ModuleNotFoundError: No module named 'huggingface_hub'

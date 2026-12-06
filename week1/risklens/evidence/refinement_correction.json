@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-12-06T09:58:48.692484+00:00",
+  "corrects": "experiment_plan.json/refinement_reason",
+  "explanation": "The phrase First three Qwen3 prompts missed all development defects was a premature progress-note error. The completed v1 and v2 each detected 0/10 defects; completed v3 detected3/10 (65% accuracy, defectF1=0.461538). The follow-up plan itself was based on v1/v2 failures and was declared before v3 completion. All actual raw outputs and metrics were retained unchanged. Final prompt selection uses the complete results and chooses v3 over tied v5 because v3 uses fewer input tokens.",
+  "actual_results": {
+    "v1": {
+      "accuracy": 0.5,
+      "defect_f1": 0.0
+    },
+    "v2": {
+      "accuracy": 0.5,
+      "defect_f1": 0.0
+    },
+    "v3_fewshot": {
+      "accuracy": 0.65,
+      "defect_f1": 0.46153846153846156
+    },
+    "v4_empty_bottle": {
+      "accuracy": 0.6,
+      "defect_f1": 0.3333333333333333
+    },
+    "v5_empty_fewshot": {
+      "accuracy": 0.65,
+      "defect_f1": 0.46153846153846156
+    }
+  },
+  "test_exposed": false
+}

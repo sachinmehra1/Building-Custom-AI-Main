@@ -2,6 +2,7 @@
 import json,hashlib
 from pathlib import Path
 from course_support import stable_hash,inspection_metrics
+from inspector import parse_note
 ROOT=Path(__file__).resolve().parent
 E=ROOT/'evidence'
 def load(name):return json.loads((E/name).read_text())
@@ -14,7 +15,7 @@ def verify():
             assert hashlib.sha256((ROOT/row['path']).read_bytes()).hexdigest()==row['file_sha256']
     assert all(sum(r['label']==c for r in groups['test'])>=20 for c in ['good','defective'])
     results=[]
-    for path in sorted(E.glob('*.json')):
+    for path in sorted(E.rglob('*.json')):
         if not (path.name.startswith(('dev_','resolution_','test_'))):continue
         obj=json.loads(path.read_text())
         if 'records' not in obj:continue
@@ -23,10 +24,22 @@ def verify():
         assert [r['truth'] for r in obj['records']]==[r['label'] for r in expected]
         assert obj['metrics']==inspection_metrics(obj['records'])
         assert all(r['seconds']>0 for r in obj['records'])
-        results.append(path.name)
+        for row in obj['records']:
+            if 'reported_prompt_tokens' in row:assert row['input_tokens']==row['reported_prompt_tokens']
+        if path.parent==E:
+            assert obj['environment']['model']==load('model_identity.json')
+            for row in obj['records']:
+                if 'error' in row:
+                    assert row['prediction']=='invalid'
+                    continue
+                expected_note=({'verdict':'DEFECTIVE' if 'DEFECT' in row['raw'].upper() else 'GOOD','defect_type':None,'description':''} if obj['baseline'] else parse_note(row['raw']))
+                assert row['note']==expected_note
+                assert row['prediction']==expected_note['verdict'].lower()
+        results.append(str(path.relative_to(E)))
     if (E/'selection_v1.json').exists():
         s=load('selection_v1.json');assert s['sha256']==stable_hash(s['payload'])
         assert s['payload']['split_sha256']==split['sha256']
+        assert s['payload']['model']==load('model_identity.json')
         assert s['payload']['plan_sha256']==stable_hash(load('experiment_plan.json'))
         for p,h in s['payload']['implementation_sha256'].items(): assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h
         for p in ['test_baseline.json','test_final.json']:

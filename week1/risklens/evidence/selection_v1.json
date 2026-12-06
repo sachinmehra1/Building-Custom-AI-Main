@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-06T10:04:39.289184+00:00",
+  "sha256": "ad10e41bbe624226cd4a2256e6aba063b0cc5e97a7231ca5d512b5e8e3d58e32",
+  "payload": {
+    "prompt": {
+      "id": "v3_fewshot",
+      "text": "You are a visual quality inspector examining a top-down photograph of a glass bottle mouth. A normal bottle has a continuous circular rim and a dark open center. Look for a broken or missing rim segment, jagged chipped glass, cracks, or foreign material blocking the opening. Smooth circular highlights, reflections, and the dark hole are normal, not defects. Judge the image itself; do not invent manufacturing causes or warranty information. Return only one JSON object with keys verdict (GOOD or DEFECTIVE), defect_type (null for GOOD; a short defect name for DEFECTIVE), and description (one short sentence describing visible evidence). Use double-quoted JSON keys exactly: \"verdict\", \"defect_type\", \"description\". If GOOD, defect_type must be null and the description must explain the intact visible condition. Do not copy a defect from an example into a GOOD image. Use JSON null without quotes, never the string \"null\".",
+      "reason": "Test whether two disjoint visual examples clarify a good rim versus a chipped rim; measure added input tokens.",
+      "examples": [
+        {
+          "image_id": "5b3e08e272435d565a937da09c48d82793e0f496bb147461466825005b3b9883",
+          "note": {
+            "verdict": "GOOD",
+            "defect_type": null,
+            "description": "The circular bottle rim is continuous and the center is dark and open."
+          }
+        },
+        {
+          "image_id": "9e9a77737b6e2cb27e9bd0aee9fc3995d1b4d1f5c09502a3f4415c891917c8e7",
+          "note": {
+            "verdict": "DEFECTIVE",
+            "defect_type": "chipped rim",
+            "description": "A small jagged bright chip interrupts the upper inner rim."
+          }
+        }
+      ]
+    },
+    "longest_edge": 256,
+    "split_sha256": "848174ef119b1e1f275ce99621238c39c4769de0b50f89caada0748231505d17",
+    "plan_sha256": "d1ebb2ebf19401592dcab63a22eb813e8b7859f08c9ac4a0ec1c1666435f8d09",
+    "implementation_sha256": {
+      "inspector.py": "0907756fda1b5ee8f54c41ed032c631dcefb6bb0b878ff19296ffea4e657a7b7",
+      "experiment.py": "68fb42695983010a568069ea06b50c6c9f6cc19238f17e458c08ddd46a9916e0"
+    },
+    "model": {
+      "model_id": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+      "quantization": "4-bit affine, group size 64; community conversion",
+      "license": "apache-2.0",
+      "runtime": "mlx-vlm",
+      "rationale": "Qwen2-VL development study produced usable JSON but missed all defective cases in its few-shot arm. Try a newer same-size quantized VLM within the demonstrated memory budget. Selection uses development only; test remains unopened."
+    },
+    "selection_rule": "Choose prompt by highest dev accuracy, then fewest fallbacks, then fewest input tokens, then original prompt order. Choose resolution by highest dev accuracy, then lowest mean seconds/image. Reject all-fallback studies; no test score until useful structured notes exist.",
+    "dev_accuracy": 0.65,
+    "resolution_accuracy": 0.65,
+    "test_exposed": false
+  }
+}
