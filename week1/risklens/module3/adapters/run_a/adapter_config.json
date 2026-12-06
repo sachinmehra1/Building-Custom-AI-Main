@@ -1,0 +1,42 @@
+{
+    "adapter_path": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/adapters/run_a",
+    "batch_size": 1,
+    "clear_cache_threshold": 0,
+    "config": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/run_a.yaml",
+    "data": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module3/data",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 78,
+    "learning_rate": 0.0002,
+    "lora_parameters": {
+        "dropout": 0.0,
+        "rank": 8,
+        "scale": 16.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 384,
+    "model": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module2/model_cache/models--mlx-community--Qwen2.5-1.5B-Instruct-4bit/snapshots/8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+    "num_layers": 8,
+    "optimizer": "adam",
+    "optimizer_config": {
+        "adam": {},
+        "adamw": {},
+        "muon": {},
+        "sgd": {},
+        "adafactor": {}
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 78,
+    "seed": 42,
+    "steps_per_eval": 78,
+    "steps_per_report": 1,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "trust_remote_code": false,
+    "val_batches": 10
+}
