@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-06T15:32:03.015800+00:00",
+  "sha256": "a0addd61ce376fbde9a1dad0a794c8a1bfec24c992e11382b6e9da08135a29ee",
+  "payload": {
+    "maximum": 0.894507646560669,
+    "train_id": "T039",
+    "test_id": "T009",
+    "shape": [
+      78,
+      25
+    ],
+    "method": "Independent CPU rerun of pinned normalized full-input embeddings; no targets, no split changes"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reviewer": "Codex-assisted inspection, not human ground truth",
+  "calibration": "3/3 simple constructed pair cases correct; not proof of full rubric reliability",
+  "disagreements": [
+    {
+      "key": "T036:content:run_a",
+      "judge_score": 4,
+      "finding": "Judge claims the recommended action is justified and consistent, but actual truncated report ends in repeated product-name text and contains no Recommended action field. It appears to import reference content into the report. This score is retained, not corrected in primary metrics."
+    }
+  ],
+  "implication": "Shared teacher/judge weights and reference anchoring can inflate content scores even when simple calibration passes. Format and truncation measures must remain separate; no human-validated quality claim."
+}

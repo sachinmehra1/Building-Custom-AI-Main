@@ -1,0 +1,28 @@
+{
+  "reviewer": "Codex-assisted inspection, not independent human grading",
+  "timing": "During fixed evaluation; no prompts, training settings or test membership changed",
+  "observations": [
+    {
+      "arm": "base",
+      "id": "T067",
+      "finding": "Invents that visual inspection revealed defects although the input describes an unverified concern and a positive parts review; report truncates at fixed limit."
+    },
+    {
+      "arm": "run_a",
+      "id": "T067",
+      "finding": "Concise conservative report, source ID retained; product identity unresolved and generic action."
+    },
+    {
+      "arm": "run_a",
+      "id": "T036",
+      "finding": "Repeats a product-name parenthetical until output limit; incomplete report. Real degeneration failure, retained without regeneration."
+    },
+    {
+      "arm": "run_b",
+      "id": "T046",
+      "finding": "Repeats air-freshener phrase and truncates; only test format failure for run B. No regenerated replacement."
+    }
+  ],
+  "limitations": "Samples do not establish overall quality. Aggregate scores and all raw outputs remain separately available.",
+  "fixed_limit_caveat": "Every base report reaches the predeclared 384-token cap. Conclusions apply to this same-prompt, same-budget delivery setting, not the best achievable base with prompt optimization or a longer budget."
+}
