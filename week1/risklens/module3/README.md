@@ -1,6 +1,6 @@
 # Module 3 — trained Analyst evidence
 
-This folder continues `../RiskLens_Module1.ipynb`. The submission is the same GitHub fork, not a separate project. See `evidence/stage3_summary.json` for completed evaluation results when available; configuration alone is not evidence of completed training.
+This folder continues `../RiskLens_Module1.ipynb`. The submission is the same GitHub fork, not a separate project. See [the completed milestone](MILESTONE.md) and `evidence/stage3_summary.json` for actual evaluation results. Both training runs and fresh reloads completed.
 
 ## Data and chronology
 
@@ -38,3 +38,5 @@ Selection uses validation content then format, with run A breaking a tie. Both t
 Observed delivery-budget limitation: all 25 base test reports reached the fixed 384-token limit. Run A passed format on 14/25 test rows (11 truncations); run B passed 24/25 (one truncation). Both use exactly the same test inputs and decoding budget. This compares the specified delivery setting, not an optimized long-budget base. Repetition failures are preserved in `evidence/generation_audit.json`.
 
 Judge calibration passed three simple constructed cases, but the semantic audit found a substantive error: T036/run A received content score 4 while the rationale credited a recommendation missing from the actual truncated report. Primary scores remain unchanged and the disagreement is saved in `evidence/judge_semantic_audit.json`. This illustrates reference anchoring and limits on automated content scores.
+
+Split composition limitation: aggressive full-input deduplication retained only three explicitly fictional product scenarios in training and none in the test set. The 25 test rows therefore assess review-based contexts; they do not validate performance on the authored specification/policy scenarios or all severity classes. The frozen split was not altered after discovering this limitation.

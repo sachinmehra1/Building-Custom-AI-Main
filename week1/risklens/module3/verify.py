@@ -30,6 +30,10 @@ def verify():
    assert r['format_ok']==format_ok(r['output'])
    expected=None if arm=='base' else hashlib.sha256((R/'adapters'/arm/'adapters.safetensors').read_bytes()).hexdigest()
    assert r['adapter_sha256']==expected
+ judgments=[json.loads(x) for x in (E/'judgments_v1.jsonl').read_text().splitlines()]
+ tasks=json.loads((E/'judge_tasks_v1.json').read_text())['payload']['tasks'];by={r['key']:r for r in tasks}
+ assert len(judgments)==len(tasks)==210 and len({r['key'] for r in judgments})==210
+ assert all(all(r[k]==v for k,v in by[r['key']].items()) for r in judgments)
  print('Verified frozen IDs/counts, actual adapters, one-variable plans, clean baseline identity and saved format results.')
  return {'n_train':card['n_train'],'n_test':card['n_test'],'maximum_cosine':card['max_train_test_similarity'],'selected_adapter':summary['selected_adapter']}
 if __name__=='__main__':print(verify())

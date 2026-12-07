@@ -1,3 +1,5 @@
+> **7 December revision:** [Completed prospective revision and limitations](revision2/MILESTONE.md). New frozen comparison improves recall@4 from 0.875 to 1.0; original v1 record below remains historical.
+
 # RiskLens Module 2 — measured evidence engine
 
 **Status: Not Yet for C2.2.** The inherited baseline already achieved 100% recall@4, and the measured prefix/hybrid candidates did not exceed it. Implementation and genuine evaluations are preserved; this is not a claim of Module 2 mastery.

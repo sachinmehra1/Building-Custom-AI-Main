@@ -1,0 +1,5 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Verified frozen IDs/counts, actual adapters, one-variable plans, clean baseline identity and saved format results.
+Recorded stage2_revision2; retain the ledger history and full experiment outputs.
+Recorded stage3_analyst; retain the ledger history and full experiment outputs.
+Appended and executed saved-evidence review cells; prior outputs unchanged.

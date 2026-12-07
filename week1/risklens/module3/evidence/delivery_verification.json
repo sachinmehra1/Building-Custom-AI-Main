@@ -1,0 +1,12 @@
+{
+  "prior_cells": 38,
+  "prior_cells_sha256": "6084452129ee53346838e5cb434e72faf2192b5f09b46dd4567d76392a0264c7",
+  "new_code_cells": 6,
+  "notebook_sha256": "8e5363ca4972c59d6df11d4945b4dac6bbccd2eee1886a0fa098c276b65ba911",
+  "verified": {
+    "n_train": 78,
+    "n_test": 25,
+    "maximum_cosine": 0.894507646560669,
+    "selected_adapter": "run_b"
+  }
+}

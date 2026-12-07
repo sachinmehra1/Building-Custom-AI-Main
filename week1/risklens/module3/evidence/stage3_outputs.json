@@ -1,0 +1,325 @@
+{
+  "rows": [
+    {
+      "id": "T030",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_029] kind=review\nOver the years I have developed my own morning time routine and coffee is a part of it. I have GERD so my GI specialist wants me to limit caffeine. I try to keep it at 1 cup every morning. This half-caff allows me to have a second cup! It tastes good, although I do had my flavored sugar free creamer to it, so I'm not drinking it black. The k-cups work well in my Keurig. This box has 100 k-cups, so that should last me a while.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_029] \u2013 consumer report; no mention of malfunction, only functional use and personal preference (e.g., half-caff, creamer use)  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None observed  \n**Severity:** LOW  \n**Evidence:** [review_029] \u2013 consumer report describes no physical defect; only functional and operational issues noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T018",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_017] kind=review\nThese are great, especially when cooking items that overflow the pot , like soup. When a spill occurs, you simply put the burner in the sink to soak. Minimal mess left on stove. After it soaks and you wash off the grime, simply place it back on stove burner. The items are thin, so do not clean completely and evertualy need to be thrown out due to wear. But they make cleaning the stove much easier and are just pennies  each.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Wear over time leading to eventual need for disposal  \n**Severity:** MEDIUM  \n**Evidence:** [review_017] \u2013 consumer report notes \"items are thin... eventually need to be thrown out due to wear\"; no physical defect or malfunction explicitly described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None observed  \n**Severity:** LOW  \n**Evidence:** [review_017] \u2013 consumer report describes normal operation and ease of cleaning; no physical defect described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T034",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_033] kind=review\nThis washes clothes just as good as any washing machine. Only issues I have is it has the smallest drain hose and takes forever to drain. The spin cycle is a joke. Don\u2019t buy it for the spin cycle it doesn\u2019t help drying at all. Just a waste of time. I live in a dry area so this wasn\u2019t very important for me. The basket is small and worthless. I just removed the basket and the clothes still agitate just fine.  It is much better than having to make stops just to do laundry while in the RV.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Smallest drain hose; slow drainage; ineffective spin cycle; small basket  \n**Severity:** MEDIUM  \n**Evidence:** [review_033] \u2013 consumer report; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Product does not meet expected performance and durability  \n**Severity:** MEDIUM  \n**Evidence:** [review_033] \u2013 consumer report describes functional and durability issues; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T025",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_024] kind=review\nI have always been annoyed with the dripping of the refrigerator water dispenser. I am frequently having to clean the white mineral stains. This is a great idea! It doesn't quite fit my refrigerator, but it does cover the area where the drips usually land. The width is nearly perfect. It's just not as deep as the area. There are 4 pads which is more than I need. I think 2 would be enough so I could have one under the water hose and one in the laundry.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Dripping from refrigerator water dispenser causing mineral stains  \n**Severity:** MEDIUM  \n**Evidence:** [review_024] \u2013 consumer report; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Dripping water dispenser; mineral stains  \n**Severity:** MEDIUM  \n**Evidence:** [review_024] \u2013 consumer report mentions dripping and mineral stains; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T053",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_052] kind=review\nI bought these at a recommendation by another reviewer to line the mini coffee basket for my Hamilton Beach Flexbrew. I see less of the fine grinds at the bottom of my cup using these, that\u2019s a plus. But what I really like about these are that when clearing the used grounds I no longer have to whack the brew basket half a dozen times, one shake is it! It isn\u2019t a perfect fit, but does the trick. They are 2.5 inches wide.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Inconclusive inspection note; no malfunction explicitly reported  \n**Severity:** LOW  \n**Evidence:** [review_052] \u2013 consumer report describes fit and usage experience, noting \"not a perfect fit\" but no functional failure or defect in operation  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_052] \u2013 consumer report mentions no malfunction; only positive attributes noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T077",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_076] kind=review\nthese Ultrasac 18-gallon white plastic bags are exactly what I was looking for. They work well in my 15 gallon trash can. By having a different color, weight and feel they are easier to identify and hold up a lot better than the usual black garbage bags.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Ultrasac 18-gallon white plastic bags  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_076] \u2013 consumer report states functionality and usability; no malfunction mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_076] \u2013 consumer report describes no malfunction; only positive attributes and durability noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T010",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_009] kind=review\nThese make using your reusable kcup type cup holder a bit easier to clean and therefore maybe you'll want to use it more often.  :)  I will say that if your reusable shell cup is taller, you should purchase the taller liners.  These work best with the stubbier shells.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_009] \u2013 consumer review mentions usability and compatibility, no malfunction described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_009] \u2013 consumer report mentions no malfunction; only positive usage and durability noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T097",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_096] kind=review\noh my gosh, this is the noisiest machine I have ever owned!  you can hear the squealing and knocking across the house.  just can't believe such an expensive, name brand washer sounds like it does.  on the other hand, very very happy with it's mate - the Whirlpool Cabrio Dryer.<br /><br />..... but they're a pair :(\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Noisy operation with squealing and knocking sounds  \n**Severity:** MEDIUM  \n**Evidence:** [review_096] (consumer report) \u2013 describes audible noise from washer; no product name specified  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Noisy operation reported  \n**Severity:** MEDIUM  \n**Evidence:** [review_096] \u2013 consumer report describes machine noise; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T020",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_019] kind=review\nI am not sure what type of Keurig I have but this works great in it!  It sits up high enough so it does not get punctured like a regular k-cup does.  I would recommend this product.  Works great and easy to clean.  Like that the bottom is screen like the sides.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_019] \u2013 consumer report mentions no malfunction; only positive attributes (e.g., works great, easy to clean, high position prevents puncture) are noted; no defect observed or described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_019] \u2013 consumer report describes no malfunction; only positive attributes and ease of cleaning  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T118",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_117] kind=review\nMy rack wheels kept breaking, the original wheel assembly is not made very well.  These replacement wheel assemblies are much better, stronger and will hold up much longer.  If this fits your dishwasher, highly recommended.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Rack wheels breaking; original wheel assembly poorly constructed  \n**Severity:** MEDIUM  \n**Evidence:** [review_117] (consumer report) \u2013 notes that rack wheels \"kept breaking\" and original wheel assembly is \"not made very well\"; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Rack wheels break frequently; no independent visual diagnosis available  \n**Severity:** MEDIUM  \n**Evidence:** [review_117] \u2013 consumer report mentions rack wheels break frequently and recommends replacement wheel assemblies; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T046",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_045] kind=review\nWorks great,  but get a air freshener for the area it\u2019s to be used.  For the first day or two it made the whole house stink while running.  Shut it off a couple days and turned back on still a oil odor but not as bad with a battery powered air freshener.  Makes ice and works good though at least.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** product identity not established  \n**Defect:** Oil odor emitted during initial operation, persisting after shutdown and reduced with battery-powered air freshener use  \n**Severity:** MEDIUM  \n**Evidence:** [review_045] (consumer report): user reports strong odor for first 1\u20132 days, oil-like smell persists after shutdown, mitigated by using external air freshener  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air freshener air fresh",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T098",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_097] kind=review\nI double filter my water, these are the second system. I use a pitcher filter and then pour that into the water reservoir.It tastes fantastic. Before I bought the pitcher, I only used these, and they worked great. I just get more mileage from them this way.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_097] \u2013 consumer report describes effective dual filtration (pitcher + reservoir) and no malfunctions; no defect mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_097] \u2013 consumer report describes no malfunction; only positive usage and durability noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T068",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_067] kind=review\nI don\u2019t even understand this icemaker. It does not keep the ice cold at all. So you make ice, and then the ice melts. It just doesn\u2019t work well. And it takes far too long to make ice for it to be useful. I tried leaving it out for a party, thinking that everyone have fresh ice, with the ice is always either half melted or people are sitting around waiting on the thing to finish making ended up absolutely hating it. Plus it takes up so much room. And it\u2019s so difficult to store, because you can\u2019t tip it in anyway because of the refrigerant in it.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Ice does not remain cold; ice melts quickly; long cycle time to produce ice; takes up excessive room; difficult to store due to refrigerant constraints  \n**Severity:** MEDIUM  \n**Evidence:** [review_067] (consumer report) \u2013 describes ice melting, slow production, and storage difficulties; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_067] \u2013 consumer report describes icemaker\u2019s failure to maintain ice cold and its melting quickly; no mention of malfunction; no mention of room size or storage difficulty  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T087",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_086] kind=review\nThese fit the stove well, look good, do the job, but they have nothing holding them in place and are too easily moved out of position.  They need some double sided tape or something to hold them in place.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Items are too easily moved out of position and lack secure retention mechanism  \n**Severity:** MEDIUM  \n**Evidence:** [review_086] (consumer report) \u2013 notes that items \"have nothing holding them in place\" and are \"too easily moved out of position\"; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Product does not remain in place due to lack of physical support  \n**Severity:** MEDIUM  \n**Evidence:** [review_086] \u2013 consumer report describes fit and functionality; no physical defect observed  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T071",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_070] kind=review\nI do not like that the spin cycle is smaller then the washing side. It takes up a hell of a lot of time. I do not like that the drain tube is at the bottom. You have to lay it flat in a bathtub or we put it in a huge trash bag on the floor and held it till it was done draining. Then dumped in the sink or tub. A lot of work!! The spin cycle side is extremely touchy. You can put two or three pieces of small clothing and it'll still knock around like crazy. I don't recommend this unless you don't have a washer and dryer and cannot afford to get to a laundro mat. This spin side does not dry! You will need to hang clothes to dry or get a portable dryer like we did.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Spin cycle side is smaller than washing side; spin cycle is unstable with small clothing items; spin cycle does not dry clothes; drain tube is located at the bottom requiring manual drainage in bathtub or trash bag  \n**Severity:** MEDIUM  \n**Evidence:** [review_070] (consumer report) \u2013 notes spin cycle size, instability with small loads, lack of drying function, and drain tube position; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** MEDIUM  \n**Evidence:** [review_070] \u2013 consumer report describes normal operation and normal drain tube location; no malfunction described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T072",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_071] kind=review\nThis mini fan does a good job of keeping you cool. It has three fan speeds along with misting functionality. You can add ice water to a small compartment to turn the fan into an evaporative cooler. When using this function, it's best to use distilled water. There's a flexible handle that can be used to hang the fan if wanted. You can use it as a night light or as color therapy with or without the fan. There's also a useful timer function. This is a good buy!<br /><br />Thanks so much for taking the time to read this review. I hope the information that I've provided makes your decision a little easier.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_071] \u2013 consumer review describes functionality and usage; no malfunction mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_071] \u2013 consumer report describes no malfunction; only positive attributes and usage tips  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T002",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_001] kind=review\nbut i havent had it long  a year down the road  i may change my mind and i love the blue trim  i  didnt realize it matches my  shower curtain so well as its not solid  but pretty swirls of  purples and blues and this matches it nicely  i got the first one and it was broken so i did a return and replace but  im impressed and its quiet and i like tht it has no agitator  for things to get stuck under !!\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Initial malfunction of the first unit (broken)  \n**Severity:** LOW  \n**Evidence:** [review_001] \u2013 consumer report states \"I got the first one and it was broken\" (consumer report), no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_001] \u2013 consumer report describes no malfunction; only positive attributes and return process described  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T057",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_056] kind=review\nThere are 40 #4 cone coffee filters in this package for the current price of $7. This is more than 4 times the price of what I can get at my local store. I can get 100 of these type filters for $3.42. \u00a0Nevertheless, these work as designed and are a perfect coffee filter option.<br /><br />I attached before and after photos. Note that I didn't realize my unit is more basket type so I should not have used a cone filter; this is why you see the filter below the rim. However, if I had a cone basket it would be at the rim.<br /><br />I like these filters but they are pricey. The price is the ONLY reason I rated them 4 stars.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_056] \u2013 consumer notes no physical malfunction; only expresses pricing concern and incorrect filter placement due to unit type misperception. No defect in function or physical integrity is observed.  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None observed  \n**Severity:** LOW  \n**Evidence:** [review_056] \u2013 consumer report describes no physical defect; only functional operation and no mention of physical failure  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T095",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_094] kind=review\nMy son-in-law looked this switch up and found it on Amazon. Within minutes of its arrival, I had my Kenmore dryer working again! I had not fixed it in over a year because I couldn't afford the cost of a repairman coming to the house, finding the part needed and then probably needing to come back to replace and install it. Just as stated, it was an exact fit.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_094] \u2013 consumer report states switch functions properly and fits exactly; no malfunction mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_094] \u2013 consumer report describes switch function and durability; no malfunction mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T081",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_080] kind=review\nI thought we needed a new oven, but turned out to be the control panel. My brother installed it in no time, and it works perfect, so far. The only complaint is that it doesn't come with the control panel faceplate, so if you can't peel the old one off, you'll have to buy a new one for a ridiculous. $40.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Missing control panel faceplate  \n**Severity:** LOW  \n**Evidence:** [review_080] \u2013 consumer report; no mention of physical malfunction or product model  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_080] \u2013 consumer report describes no malfunction; only physical control panel removal cost; no physical defect observed  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T043",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_042] kind=review\nExact same design that I needed. Because of machine oil used during the manufacturing process I recommend washing thoroughly before using. The tab is plastic, so my advice to you is not to clean them in the dishwasher using the heat dry cycle. It will melt the tabs.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Plastic tabs may melt when exposed to heat dry cycle in dishwasher  \n**Severity:** MEDIUM  \n**Evidence:** [review_042] (consumer report) \u2013 notes plastic tab material vulnerability to heat; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_042] \u2013 consumer report mentions no independent visual diagnosis and mentions plastic tab that may melt under dishwasher heat dry cycle; no mention of machine oil used during manufacturing process  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T009",
+      "input": "Defect note from visual inspection:\nA customer requests a defect assessment; the available note does not verify a physical cause.\n\nRetrieved evidence:\n[review_008] kind=review\nI purchased a single cup brewer that has the option of your own coffee... came with a cup to do that - but it is a pain to clean - so I buy these... it's a taller single cup holder so these taller liners are perfect.  I have one cup of coffee a day - and sometimes none at all - so these will last me a good long time.  I like that they are non-bleached - the less chemicals the better in my mind.\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported in inspection or review  \n**Severity:** LOW  \n**Evidence:** [review_008] \u2013 consumer notes no malfunction; only mentions ease of cleaning as a concern, not a physical defect  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None observed  \n**Severity:** LOW  \n**Evidence:** [review_008] \u2013 consumer report describes no malfunction; only positive attributes and durability noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T056",
+      "input": "Defect note from visual inspection:\nThe inspection note is inconclusive. Assess the reported issue without assuming its cause.\n\nRetrieved evidence:\n[review_055] kind=review\nOf course, your bake element goes out at the worst time (mine went out the day before Thanksgiving). That said, ordered this piece, watched a YouTube video on how to install it (which was really easy!), and presto! The oven was working again.<br /><br />And it was a great price vs. some other baking elements I saw. Would recommend this!\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Bake element went out at the worst time (day before Thanksgiving)  \n**Severity:** MEDIUM  \n**Evidence:** [review_055] (consumer report) \u2013 notes a bake element failure occurring on the day before Thanksgiving; no details on recurrence or conditions  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_055] \u2013 consumer report describes no malfunction; only positive installation and functional operation; no defect mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T052",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_051] kind=review\nLet\u2019s just be honest, I hate changing the fridge water filters as it\u2019s been sometimes nearly impossible to turn them with our arthritic hands, not to mention laying down on ceramic tile floor to try. This brand has to be the easiest application I\u2019ve ever used. My Kenmore Elite side by side, gulped it in like a pleasant dessert. I did not encounter any resistance like some of the others.  I\u2019m grateful that I found these.  I like the flavor, the fit and now the fridge will help keep us hydrated \ud83d\udca6\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_051] \u2013 consumer reports ease of filter installation and no resistance; no malfunction mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_051] \u2013 consumer report mentions no malfunction; only positive application experience with ease of application and no resistance; no arthritic hands or ceramic tile floor mentioned  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    },
+    {
+      "id": "T112",
+      "input": "Defect note from visual inspection:\nA reported product concern needs review; no independent visual diagnosis is available.\n\nRetrieved evidence:\n[review_111] kind=review\nMy former oven's element has been breaking multiple times. After using the high temp self-cleaning option, it broke. After using spray oven cleaner on it, it broke. This time, I used this name-brand original factory element. Immediately I could feel it is heavier, and much better in quality. It was VERY easy to slip onto the retaining clips, it heated perfectly, immediately, and 100% to temperature. I'm elated. THIS grandma did it herself and is very happy to have use of the oven back!! Oh, and the price... Great!!! Repair professionals wanted $150. just to come out and do the easy labor. Thank you for making this available!\n\nWrite a root cause analysis report.",
+      "reference": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Former oven element breaking repeatedly, including after high-temperature self-cleaning and spray oven cleaner use  \n**Severity:** MEDIUM  \n**Evidence:** [review_111] \u2013 consumer report; mentions prior element failures during self-cleaning and cleaner exposure; new element installed and functions properly; no official specifications provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** Oven element breaks repeatedly; no independent diagnosis available  \n**Severity:** MEDIUM  \n**Evidence:** [review_111] \u2013 consumer report describes oven element breaking due to high temp self-cleaning and spray oven cleaner; no official specifications or inspection details provided  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+      "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036"
+    }
+  ],
+  "dataset_card": {
+    "teacher_model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "teacher_revision_and_settings": {
+      "platform": "macOS-26.6-arm64-arm-64bit",
+      "device": "Apple M1 Metal, 8 GB unified memory",
+      "model": {
+        "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+        "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+      },
+      "quantization": {
+        "group_size": 64,
+        "bits": 4
+      },
+      "seed": 42,
+      "temperature": 0,
+      "max_tokens": 384,
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-lm": "0.32.2",
+        "transformers": "5.26.0"
+      },
+      "role": "teacher"
+    },
+    "embedding_model_revision_and_method": {
+      "model": {
+        "id": "BAAI/bge-small-en-v1.5",
+        "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+      },
+      "text": "complete make_input string, no target, no query prefix",
+      "method": "L2-normalized vectors, dot product cosine, CPU float32",
+      "max_token_length": 270,
+      "truncation": false
+    },
+    "frozen_split_record": "test_frozen_v1.json and pretraining Git commit",
+    "generation_strategy": "120 real review contexts with authored inconclusive notes plus 60 explicitly fictional product defect scenarios; actual teacher reports, no template targets. Teacher and evaluator share lineage; no human-ground-truth claim.",
+    "n_raw": 180,
+    "n_rejected_quality": 10,
+    "dedup_threshold": 0.9,
+    "n_after_dedup": 113,
+    "n_dropped_decontamination": 0,
+    "max_train_test_similarity": 0.894507646560669,
+    "n_train": 78,
+    "n_test": 25,
+    "n_validation": 10,
+    "limitations": "Similarity is a heuristic; related facts/teacher style remain. Source observations are not validated diagnoses. Review filter is automated and supplemented by a Codex-assisted sample audit, not independent human annotation.",
+    "severity_counts_by_split": {
+      "train": {
+        "MEDIUM": 37,
+        "LOW": 41
+      },
+      "validation": {
+        "LOW": 6,
+        "MEDIUM": 4
+      },
+      "test": {
+        "LOW": 13,
+        "MEDIUM": 12
+      }
+    },
+    "assisted_sample_audit": {
+      "reviewer": "Codex-assisted source comparison, not independent human annotation",
+      "scope": "Pre-training v2 sample source comparison; raw reports remain unchanged",
+      "sampled_ids": [
+        "T001",
+        "T002",
+        "T003",
+        "T010",
+        "T020",
+        "T030",
+        "T040",
+        "T050",
+        "T075",
+        "T019",
+        "T051",
+        "T029",
+        "T055",
+        "T100",
+        "T121",
+        "T122",
+        "T136",
+        "T145",
+        "T146",
+        "T113",
+        "T156",
+        "T104",
+        "T155",
+        "T165",
+        "T173",
+        "T175"
+      ],
+      "reject_ids": [
+        "T040",
+        "T075",
+        "T019",
+        "T051",
+        "T136",
+        "T145",
+        "T146",
+        "T113",
+        "T156"
+      ],
+      "findings": {
+        "T040": "Missed explicit physical corner dent and substituted a seller-response issue as the defect. Reject rather than edit teacher target.",
+        "T001": "No malfunction reported; uncertainty preserved.",
+        "T002": "Correctly retained initially broken unit and avoided invented product identity.",
+        "T003": "Taste adjustment is not established physical defect.",
+        "T010": "No malfunction reported; loses compatibility detail but relevant conservative report.",
+        "T020": "No malfunction reported; uncertainty retained.",
+        "T030": "No malfunction reported; avoids converting health-related consumer statements into advice.",
+        "T050": "Explicit SmartWasher identity correctly retained; performance statements attributed to consumer review. Recommended identity verification remains repetitive even when product is named; retain with limitation.",
+        "T075": "Review explicitly mentions spinner going off kilter and user holding it; report incorrectly says no mention of malfunction. Reject missed relevant concern without inventing a cause.",
+        "T019": "Misses the historical loud dryer screeching that the replacement resolved; the generated target says no malfunction reported.",
+        "T051": "Misattributes the positive report to refrigerator operation; source is a new ice maker and distinguishes an old failed one.",
+        "T029": "Correctly distinguishes prior refrigerator shelf cracking from current product; retain.",
+        "T055": "Conditional installation/leak warning is not proof of an actual current failure; retain, but qualification omission is a dataset limitation.",
+        "T100": "Retains gas-release/temperature symptoms as a consumer report without inventing a causal diagnosis or repair procedure; conservative action remains generic.",
+        "T121": "Product/material and uncertainty supported, but recommended action is generic and omits applicable policy detail. Defect-note label refers to authored scenario, not an actual inspection; teacher consumer-report attribution is imprecise. Retained as an imperfect real teacher target, with limitation disclosed.",
+        "T122": "Product/material and uncertainty supported, but recommended action is generic and omits applicable policy detail. Defect-note label refers to authored scenario, not an actual inspection; teacher consumer-report attribution is imprecise. Retained as an imperfect real teacher target, with limitation disclosed.",
+        "T136": "Overcompresses policy into only-within-30-days wording, omitting post-30-day warranty branch; reject this misleading target.",
+        "T145": "Frayed power cord target labels severity LOW and says no specification provided despite actual specification. Reject misleading low-priority triage and evidence omission.",
+        "T146": "Frayed cord given LOW severity and unsupported statement that spec_toaster specifies no cord defects; reject both under-triage and invented negative specification.",
+        "T113": "Defect field says none reported while its own evidence acknowledges a broken element; reject contradictory target.",
+        "T156": "Visible burn mark at plug assigned LOW severity; rejected as electrical-damage under-triage.",
+        "T104": "Yellowing described as maintenance observation, no reported mold problem; report preserves uncertainty rather than asserting sediment cause.",
+        "T155": "Burn-mark observation preserved without causal diagnosis; generic recommendation and MEDIUM triage remain limitations, not validated safety labels.",
+        "T165": "Seal tear and part identity supported, cause qualified; generic action omits policy detail. Provenance wording corrected during curation.",
+        "T173": "Cosmetic scratch accurately retained with uncertainty; not an independently validated severity label.",
+        "T175": "Cord damage preserved and cause qualified. MEDIUM triage and generic action are not validated safety advice; this dataset is not suitable for autonomous safety decisions."
+      },
+      "limitations": "Unknown product identity targets are deliberately conservative but repetitive. Additional authored-product cases broaden scope; full dataset is not independently human verified. Authored-product targets can omit policy conditions and use imprecise consumer-report attribution for authored notes; data quality and content evaluation must not be equated with format compliance.",
+      "provenance_correction": "Deterministic wording correction for fictional inputs: consumer report/observation/note becomes authored scenario note. Original targets preserved separately."
+    },
+    "target_provenance_edit_count": 60,
+    "target_edit_policy": "For explicitly fictional notes only, replace consumer report/observation/note with authored scenario note. Preserve teacher_original_output and original raw response; no factual report content invented."
+  },
+  "comparison": {
+    "rubric_score_tuned": 4.12,
+    "rubric_score_base": 2.08,
+    "win_rate": "21/25",
+    "wins": 21,
+    "losses": 4,
+    "ties": 0,
+    "invalid_judgments": 0,
+    "denominator_and_order_protocol": "seed 314159, blind randomized position, strict wins/all attempted rows; content means over valid scores with invalid count separately disclosed",
+    "judge_model": "mlx-community/Qwen3-4B-Instruct-2507-4bit @ 50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b; separate larger model than 1.5B Analyst; shared teacher identity and calibration limitations disclosed"
+  }
+}

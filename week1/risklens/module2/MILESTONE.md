@@ -1,3 +1,5 @@
+> **7 December revision:** [Completed prospective revision and limitations](revision2/MILESTONE.md). New frozen comparison improves recall@4 from 0.875 to 1.0; original v1 record below remains historical.
+
 # Module 2 milestone — 6 December 2026
 
 **Overall: Not Yet.** D2.1–D2.7 have implementation and saved measured evidence, but **C2.2 is not satisfied**: the unchanged inherited retriever already scored 100% recall@4, so the measured candidates cannot strictly exceed it on this frozen benchmark. This is an honest evaluation snapshot, not a claim of mastery. No model training was performed. Codex assisted implementation, source review and the audit; the official assessor determines criterion status.

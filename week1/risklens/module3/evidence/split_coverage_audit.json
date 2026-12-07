@@ -1,0 +1,17 @@
+{
+  "split_scenario_counts": {
+    "train": {
+      "review_context": 75,
+      "authored_product_scenario": 3
+    },
+    "validation": {
+      "review_context": 10,
+      "authored_product_scenario": 0
+    },
+    "test": {
+      "review_context": 25,
+      "authored_product_scenario": 0
+    }
+  },
+  "interpretation": "Test is review-context only after predeclared dedup/shuffle. No retrospective rebalancing. Raw generation diversity does not imply retained/test coverage."
+}

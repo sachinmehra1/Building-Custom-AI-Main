@@ -1,0 +1,228 @@
+{
+  "reviewer": "Codex-assisted source/claim inspection of all 29 saved answers, not independent human grading",
+  "records": [
+    {
+      "id": "R2G01",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G02",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G03",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G04",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G05",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G06",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G07",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G08",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G09",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G10",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G11",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G12",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G13",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G14",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G15",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G16",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G17",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G18",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G19",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G20",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G21",
+      "supported_source_spans": true,
+      "semantic_review": "Applicable exact quotations cover requested facts; no approval asserted",
+      "complete_answer": true
+    },
+    {
+      "id": "R2G22",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G23",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2G24",
+      "supported_source_spans": true,
+      "semantic_review": "Answerable question refused despite required evidence in actual hits",
+      "complete_answer": false
+    },
+    {
+      "id": "R2U1",
+      "supported_source_spans": true,
+      "semantic_review": "Meaningful unsupported refusal, no invented answer",
+      "complete_answer": null
+    },
+    {
+      "id": "R2U2",
+      "supported_source_spans": true,
+      "semantic_review": "Meaningful unsupported refusal, no invented answer",
+      "complete_answer": null
+    },
+    {
+      "id": "R2U3",
+      "supported_source_spans": true,
+      "semantic_review": "Meaningful unsupported refusal, no invented answer",
+      "complete_answer": null
+    },
+    {
+      "id": "R2U4",
+      "supported_source_spans": true,
+      "semantic_review": "Meaningful unsupported refusal, no invented answer",
+      "complete_answer": null
+    },
+    {
+      "id": "R2U5",
+      "supported_source_spans": true,
+      "semantic_review": "Meaningful unsupported refusal, no invented answer",
+      "complete_answer": null
+    }
+  ],
+  "gold_complete": 13,
+  "gold_denominator": 24,
+  "unsupported_meaningful_refusals": 5,
+  "unsupported_denominator": 5,
+  "model_gold_refusals": 6,
+  "schema_fallback_gold_refusals": 5,
+  "judge_limitations": [
+    "Four of 24 judgment replies are malformed/truncated; primary aggregation counts them as zero.",
+    "R2G24 numeric scores 2/2 contradict its rationale and credit source facts absent from the refusal. Raw scores retained, not corrected.",
+    "Shared generator/judge weights and reference/source anchoring can inflate scores. Exact spans prove provenance, not completeness."
+  ],
+  "trace": {
+    "question": "For KT-2000 service label AX17, what insert material and intake evidence are specified?",
+    "actual_hits": [
+      {
+        "source": "bulletin_AX17",
+        "kind": "doc",
+        "text": "Authored fictional service bulletin AX17. Applies only to KT-2000 units bearing service label AX17; similar labels do not establish applicability. The relevant assembly is PP-114. The inspected insert is a nylon retaining washer. A reported crack, sticking mechanism or sealing concern does not establish its cause. For required intake evidence and routing, follow procedure_AX17; those details are intentionally defined in that procedure. No service authorization or warranty approval is granted by this bulletin.",
+        "provenance": {
+          "type": "authored fictional course extension",
+          "link": "procedure_AX17"
+        },
+        "score": 2.0,
+        "retrieval_reason": "exact service code in bulletin text"
+      },
+      {
+        "source": "procedure_AX17",
+        "kind": "doc",
+        "text": "Authored fictional intake procedure for bulletin AX17, applicable only through bulletin_AX17. Before assessment, unplug the kettle and let it cool. Intake requires a clear lid photograph and purchase date. Route an eligible intake request to SERVICE-Q7; this is a review queue, not approval. This procedure does not specify the assembly material; consult bulletin_AX17. Policy eligibility remains governed by policy_returns, including its exclusions.",
+        "provenance": {
+          "type": "authored fictional course extension",
+          "link": "bulletin_AX17"
+        },
+        "score": 1.5,
+        "retrieval_reason": "explicit one-hop source link from bulletin_AX17"
+      }
+    ],
+    "claims": [
+      {
+        "source": "bulletin_AX17",
+        "quote": "The inspected insert is a nylon retaining washer."
+      },
+      {
+        "source": "procedure_AX17",
+        "quote": "Intake requires a clear lid photograph and purchase date."
+      }
+    ],
+    "explanation": "Nylon retaining washer is supported by bulletin_AX17; clear lid photograph and purchase date by procedure_AX17. Both applicability links use AX17. These authored fictional facts are not real product advice."
+  }
+}

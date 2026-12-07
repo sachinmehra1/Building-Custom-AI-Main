@@ -1,0 +1,132 @@
+{
+  "selected": "run_b",
+  "results": {
+    "rubric_score_tuned": 4.12,
+    "rubric_score_base": 2.08,
+    "win_rate": "21/25",
+    "wins": 21,
+    "losses": 4,
+    "ties": 0,
+    "invalid_judgments": 0,
+    "denominator_and_order_protocol": "seed 314159, blind randomized position, strict wins/all attempted rows; content means over valid scores with invalid count separately disclosed",
+    "judge_model": "mlx-community/Qwen3-4B-Instruct-2507-4bit @ 50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b; separate larger model than 1.5B Analyst; shared teacher identity and calibration limitations disclosed"
+  },
+  "summary": {
+    "validation": {
+      "n": 10,
+      "arms": {
+        "base": {
+          "format_rate": 0.0,
+          "content_mean_valid": 1.9,
+          "content_invalid": 0,
+          "content_attempted": 10,
+          "truncated_outputs": 10,
+          "mean_seconds": 9.767134045799503
+        },
+        "run_a": {
+          "format_rate": 0.8,
+          "content_mean_valid": 4.1,
+          "content_invalid": 0,
+          "content_attempted": 10,
+          "truncated_outputs": 2,
+          "mean_seconds": 4.793640737699934
+        },
+        "run_b": {
+          "format_rate": 1.0,
+          "content_mean_valid": 4.6,
+          "content_invalid": 0,
+          "content_attempted": 10,
+          "truncated_outputs": 0,
+          "mean_seconds": 2.960946429199976
+        }
+      },
+      "pairs": {
+        "run_a_vs_base": {
+          "wins": 6,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "denominator": 10,
+          "strict_win_rate": 0.6,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        },
+        "run_b_vs_base": {
+          "wins": 8,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "denominator": 10,
+          "strict_win_rate": 0.8,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        },
+        "run_b_vs_run_a": {
+          "wins": 5,
+          "losses": 1,
+          "ties": 4,
+          "invalid": 0,
+          "denominator": 10,
+          "strict_win_rate": 0.5,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        }
+      }
+    },
+    "test": {
+      "n": 25,
+      "arms": {
+        "base": {
+          "format_rate": 0.0,
+          "content_mean_valid": 2.08,
+          "content_invalid": 0,
+          "content_attempted": 25,
+          "truncated_outputs": 25,
+          "mean_seconds": 11.038373224959797
+        },
+        "run_a": {
+          "format_rate": 0.56,
+          "content_mean_valid": 3.32,
+          "content_invalid": 0,
+          "content_attempted": 25,
+          "truncated_outputs": 11,
+          "mean_seconds": 7.167117841640138
+        },
+        "run_b": {
+          "format_rate": 0.96,
+          "content_mean_valid": 4.12,
+          "content_invalid": 0,
+          "content_attempted": 25,
+          "truncated_outputs": 1,
+          "mean_seconds": 3.2806156217199898
+        }
+      },
+      "pairs": {
+        "run_a_vs_base": {
+          "wins": 13,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "denominator": 25,
+          "strict_win_rate": 0.52,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        },
+        "run_b_vs_base": {
+          "wins": 21,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "denominator": 25,
+          "strict_win_rate": 0.84,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        },
+        "run_b_vs_run_a": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 9,
+          "invalid": 0,
+          "denominator": 25,
+          "strict_win_rate": 0.52,
+          "convention": "wins/all attempted rows; ties and invalids stay in denominator; invalid is not a vote"
+        }
+      }
+    }
+  }
+}

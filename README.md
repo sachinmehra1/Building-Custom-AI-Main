@@ -2,11 +2,13 @@
 
 ## Sachin Mehra — RiskLens continuing submission
 
-[RiskLens project and evidence](week1/risklens/README.md) · [Continuing notebook: Modules 1–2](week1/risklens/RiskLens_Module1.ipynb)
+[RiskLens project and evidence](week1/risklens/README.md) · [Continuing notebook: Modules 1–3](week1/risklens/RiskLens_Module1.ipynb)
 
 The learner project preserves the original starter, frozen data, all development attempts and actual evaluation evidence. Read its milestone status before Campus submission.
 
-[Module 2 implementation and evidence](week1/risklens/module2/README.md) — **Not Yet for C2.2:** baseline and final recall@4 both reached 100%; no strict improvement is claimed.
+[Module 2 revised milestone](week1/risklens/module2/revision2/MILESTONE.md) — recall@4 0.875 → 1.0; five unsupported refusals; answerable refusals and judge limitations disclosed.
+
+[Module 3 trained Analyst milestone](week1/risklens/module3/MILESTONE.md) — real teacher data, two saved QLoRA adapters, frozen evaluation and complete ablation.
 
 Build RiskLens across five modules: visual inspection → grounded retrieval → a trained Analyst → measured compression → an integrated, defensible system.
 

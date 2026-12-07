@@ -1,0 +1,31 @@
+[main d26b847] Freeze Module 3 cleaned data, test membership and both training plans before training
+ Committer: Sachin Mehra <Sachin@MacBook-Air-2.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 22 files changed, 5024 insertions(+), 10 deletions(-)
+ create mode 100644 week1/risklens/module3/data/train.jsonl
+ create mode 100644 week1/risklens/module3/data/valid.jsonl
+ create mode 100644 week1/risklens/module3/evidence/cleaning_v1.json
+ create mode 100644 week1/risklens/module3/evidence/curation_run.log
+ create mode 100644 week1/risklens/module3/evidence/data_v1.json
+ create mode 100644 week1/risklens/module3/evidence/dataset_card_v1.json
+ create mode 100644 week1/risklens/module3/evidence/label_inspection_v1.json
+ create mode 100644 week1/risklens/module3/evidence/pretraining_publication.log
+ create mode 100644 week1/risklens/module3/evidence/run_a_plan.json
+ create mode 100644 week1/risklens/module3/evidence/run_b_plan.json
+ create mode 100644 week1/risklens/module3/evidence/test_frozen_v1.json
+ create mode 100644 week1/risklens/module3/evidence/training_preparation.log
+ create mode 100644 week1/risklens/module3/requirements-macos.txt
+ create mode 100644 week1/risklens/module3/run_a.yaml
+ create mode 100644 week1/risklens/module3/run_b.yaml
+To https://github.com/sachinmehra1/Building-Custom-AI-Main.git
+   4df78ce..d26b847  main -> main

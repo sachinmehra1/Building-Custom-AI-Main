@@ -16,6 +16,8 @@ For AX17, the baseline returned bulletin_AX17, bulletin_AX71, bulletin_BX42 and 
 
 This is an executed one-hop graph-assisted retrieval method, not full Microsoft GraphRAG or KAG. Source links are manually authored, so extraction cost is avoided in this experiment but replaced by authoring/validation work. A production system would need entity resolution, versioned link extraction, deleted-source handling and stale-policy invalidation. Unvalidated review claims must not become authoritative graph edges. A graph does not establish claim truth or authorize warranty approval.
 
-Generation and judging are separate subsequent evaluations. Actual answer/hit pairs, refusals and raw judge replies must be inspected before declaring all Module 2 evidence complete. The 4B model judges its own generations, so shared-weight bias remains. The historical v1 judge errors remain visible and are not erased by this revision.
+Generation and judging were executed separately after retrieval selection. All actual answer/hit pairs and refusals were inspected; the semantic audit records incomplete answers and judge errors. The 4B model judges its own generations, so shared-weight bias remains. The historical v1 judge errors remain visible and are not erased by this revision.
 
 The returned score is an ordering score, not a probability: exact-code seeds receive 2.0, explicit linked procedures 1.5, and remaining passages retain dense cosine scores. This version matches uppercase service-label tokens; broader alias/case handling has not been evaluated. The code-specific test does not demonstrate improvements for arbitrary semantic questions.
+
+Completed evaluation: 5/5 meaningful unsupported refusals; 13/24 complete gold answers and 11/24 answerable refusals. Judge faithfulness/relevance both 0.625 with four invalids counted zero; semantic errors remain disclosed. See [revised milestone](MILESTONE.md) and `semantic_audit.json`.

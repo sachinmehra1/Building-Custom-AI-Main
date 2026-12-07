@@ -1,0 +1,15 @@
+{
+  "completion_date_local": "2026-12-07",
+  "review_execution": "Saved evidence only; no new model inference",
+  "first_attempt": "Missing local risklens-review kernel; failed before notebook execution and did not alter notebook. Ledger entries had already been appended.",
+  "successful_attempt": "Installed workspace-local review kernel and executed six appended code cells; 38 prior cells preserved.",
+  "ledger_note": "Two identical summary entries per stage reflect the failed review setup and successful retry, not independent repeated experiments.",
+  "final_checks": [
+    "16 protocol/grounding tests passed",
+    "Frozen corpus and retrieval score replay passed",
+    "Train/test separation independently reproduced",
+    "Both adapter bytes match committed artifacts and generation hashes",
+    "All 210 judgments match fixed task prompts/mappings; no duplicates",
+    "No notebook error outputs; old cells unchanged"
+  ]
+}

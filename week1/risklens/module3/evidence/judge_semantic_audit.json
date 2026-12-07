@@ -6,7 +6,13 @@
       "key": "T036:content:run_a",
       "judge_score": 4,
       "finding": "Judge claims the recommended action is justified and consistent, but actual truncated report ends in repeated product-name text and contains no Recommended action field. It appears to import reference content into the report. This score is retained, not corrected in primary metrics."
+    },
+    {
+      "key": "T093:content:run_b",
+      "judge_score": 3,
+      "finding": "Both report and judge mishandle ambiguous pronoun in dishwasher-safe review: \"our is broken so I hand wash\" likely refers to dishwasher, not cup. Report asserts cup breakage; judge says evidence shows broken cup. Neither interpretation is established unequivocally. Preserve uncertainty rather than label as certain cup failure."
     }
   ],
-  "implication": "Shared teacher/judge weights and reference anchoring can inflate content scores even when simple calibration passes. Format and truncation measures must remain separate; no human-validated quality claim."
+  "implication": "Shared teacher/judge weights and reference anchoring can inflate content scores even when simple calibration passes. Format and truncation measures must remain separate; no human-validated quality claim.",
+  "interpretation_note": "A pairwise win is relative to the competing report, not proof of good absolute quality. For T002, the base receives low content score for unsupported identity/cause yet can beat a repetitive adapter output. Preserve both axes and rationales."
 }
