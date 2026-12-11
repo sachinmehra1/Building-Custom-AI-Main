@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-11T17:45:14.382778+00:00",
+  "sha256": "ec2422dd4158259025248b8271b1fb37834a1cd43e578d54210800f155e4349e",
+  "payload": {
+    "reason": "External-drive copy/hash verification overlaps initial Stage3 control benchmark and can affect memory/IO pressure.",
+    "action": "Preserve initial control runtime/warmup/requests/log as storage_setup_pilot; repeat all 50 control requests after external migration and other arm runs. Use only clean repeated control for final comparisons.",
+    "gate_change": false,
+    "selection_basis": "Operational measurement correction declared before any Module4 quality scores; no candidate removed or threshold changed.",
+    "candidate_requirement": "Verify migration completed before candidate benchmark; if overlap occurs, preserve and rerun affected arm too."
+  }
+}

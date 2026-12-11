@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-12-11T17:43:07.660532+00:00",
+  "sha256": "3f8cb590c486101a0a5d5278f974b62c2123adadc82959c5ae32980f606ecd69",
+  "payload": {
+    "created": "2026-12-11T17:43:07.631796+00:00",
+    "gate_sha256": "bf5c0a957072424942c13822bde42f15e9f165b96700ffeeed77ddf26db2d968",
+    "parent": "574feef675aa0edb34068de79c2c1ccae6d16139fab3ad3465669cb6a361b0dc",
+    "original_adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036",
+    "configuration": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "attention_dropout": 0.0,
+      "bos_token_id": 151643,
+      "eos_token_id": 151645,
+      "hidden_act": "silu",
+      "hidden_size": 1536,
+      "initializer_range": 0.02,
+      "intermediate_size": 8960,
+      "max_position_embeddings": 32768,
+      "max_window_layers": 21,
+      "model_type": "qwen2",
+      "num_attention_heads": 12,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 2,
+      "quantization": {
+        "group_size": 64,
+        "bits": 4,
+        "mode": "affine"
+      },
+      "quantization_config": {
+        "group_size": 64,
+        "bits": 4,
+        "mode": "affine"
+      },
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 1000000.0,
+      "sliding_window": 32768,
+      "tie_word_embeddings": true,
+      "torch_dtype": "float16",
+      "transformers_version": "4.43.1",
+      "use_cache": true,
+      "use_sliding_window": false,
+      "vocab_size": 151936
+    },
+    "tensor_bytes": 868547584,
+    "tensor_dtype_bytes": {
+      "mlx.core.uint32": 771784704,
+      "mlx.core.float16": 96762880
+    },
+    "files": {
+      "model.safetensors": {
+        "bytes": 868628547,
+        "sha256": "e6cd8ada86c04629c14dac879af4252290aeaa2e63bc833fe9f2e776bcb551b8"
+      },
+      "tokenizer_config.json": {
+        "bytes": 729,
+        "sha256": "ee8f6d44bf2353e6d3686c3adaf70e1ccfe9e6ed6822d0ab2f28cafdd7754792"
+      },
+      "config.json": {
+        "bytes": 915,
+        "sha256": "4ab9946717ec5aa6eae43a1a7e693b43296c6b77d4b356efe411124489d8f499"
+      },
+      "tokenizer.json": {
+        "bytes": 11421892,
+        "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+      },
+      "README.md": {
+        "bytes": 81,
+        "sha256": "748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6"
+      },
+      "chat_template.jinja": {
+        "bytes": 2509,
+        "sha256": "d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 51609,
+        "sha256": "19e664257b50911ac12ff231c42e952c210d48d1861f7fa304eb640dd10dccb8"
+      }
+    },
+    "adapter_modules": 0
+  }
+}
