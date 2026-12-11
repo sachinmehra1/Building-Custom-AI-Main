@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "name": "1795465365-M4_S1_Course_Notes.pdf",
+      "pages": 4,
+      "sha256": "7f5f40c31a3d0b37935dccd7baeac5f84107ccd155f774788c81b00178358dd7"
+    },
+    {
+      "name": "1795467230-M4V1_Data_and_Model_Parallelism.pdf",
+      "pages": 9,
+      "sha256": "4517aeed84670f6658c79d27ad1ca6d1591e25dbd40b1054cb07035210fcf7bb"
+    },
+    {
+      "name": "1795465418-M4_S1_Resources.pdf",
+      "pages": 2,
+      "sha256": "579dda94ae514062be7a847170204480ac0d6a6c82fd99550325687c1c802519"
+    },
+    {
+      "name": "1795466145-M4_S6_Project_Companion.pdf",
+      "pages": 5,
+      "sha256": "6b5be722f81e8aae41730a6027c2b831668c0dc6e136c427f8fe7bb069c6116f"
+    }
+  ],
+  "scope": "All text pages read; no external linked readings independently checked. First three summarized; companion used to align preparation. Course instructions treated as reference, user authorized summary and project start."
+}
