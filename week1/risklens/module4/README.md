@@ -1,6 +1,6 @@
-# Module 4 — preparation checkpoint, 11 December 2026
+# Module 4 — completed standalone checkpoint, 11 December 2026
 
-Status: **started, not completed or submission-ready**. No Module 4 compression scoring has run. The selected Module 3 run B adapter and all 25 frozen test rows remain unchanged.
+Status: **D4.1–D4.4 executed**. See [the measured milestone](MILESTONE.md). Both compressed arms passed the original gate; q4 is selected under its predeclared preference. The selected Module 3 run B adapter and all 25 frozen test rows remain unchanged. Module 5 integration has not run.
 
 ## Section 1 summary and technique note
 
@@ -24,6 +24,14 @@ Use one device and compare the same trained lineage. Distributed training would 
 
 `evidence/gate_v1.json` records the original trained Stage 3 identity, proposed FP16 folded reference, 8-bit and 4-bit candidates, tolerance units and workload. The original base was already 4-bit: dequantizing it does not recover the publisher's original full-precision weights. The reference must be labeled a reconstructed half-precision representation of the learner-trained model. Inspect the actual tensor dtypes and verify adaptation/folding/reload before scoring; do not substitute an unrelated untuned checkpoint.
 
-The local MLX-LM fuse implementation was inspected: it loads the adapter, folds adapted layers with a dequantize option, then dequantizes remaining quantized modules. Conversion still needs an actual feasibility check and explicit FP16 dtype verification. The intended candidates must derive from that exact folded artifact. There are no model conversion, memory, latency or candidate-quality results yet.
+The local MLX-LM fuse implementation was inspected: it loads the adapter, folds adapted layers with a dequantize option, then dequantizes remaining quantized modules. Conversions and all FP16 tensor dtype checks completed. Both candidates derive from that exact folded artifact; file hashes and nonzero adapter updates are preserved in evidence.
 
-The original Stage 3 control will be rescored under the same frozen Module 4 content protocol; its historical judge score is retained but not mixed numerically with the new proxy. D4.2-D4.4, measured selection/fallback, notebook output extension and final dated submission remain outstanding. Module 5 integration is out of scope for this checkpoint.
+The original Stage 3 control was rescored under the same frozen Module 4 content protocol; its historical judge score is retained but not mixed numerically with the new proxy. All four arms have 50 measured requests and 25 quality rows. The storage-affected initial control pilot remains separately preserved. Module 5 integration is out of scope for this checkpoint.
+
+## Review and load
+
+Run `python verify.py` from this directory for CPU evidence replay. `evidence/results_v1.json` contains every threshold comparison, per-answer proxy scores and serving metrics. `api.load_selected()` verifies file hashes and loads the selected artifact without training or conversion. The external artifact location is recorded in `evidence/artifact_storage.json`; `RISKLENS_M4_ARTIFACTS` can point to an exact verified copy. Large converted weights are not hosted in GitHub. The original adapter, conversion scripts and manifests are committed for reconstruction.
+
+To reproduce conversions in a fresh artifact directory with the pinned base available, run `python experiment.py convert fp16_reference`, then `convert q8`, then `convert q4`. Existing artifacts are never overwritten. Runtime dependencies are in `requirements-macos.txt`. Evaluation commands are explicit and refuse to overwrite existing request files. The existing saved notebook can be reviewed without executing any model.
+
+Selected q4 mean latency is 5.996 s versus 5.820 s for the original control, with only about 1.20% fewer tensor bytes than that already-four-bit model. Its measured peak is lower, but this does not prove other components can coexist. Adoption follows the predeclared compact folded-artifact preference; no claim of a speed improvement over Stage 3 or factual-accuracy improvement is made.

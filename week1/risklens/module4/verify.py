@@ -16,6 +16,8 @@ def verify():
   assert all(r['format_ok']==format_ok(r['output']) for r in rows)
   assert all(g['created_utc']<r['recorded_utc'] for r in rows)
   assert m['format_rate']==sum(r['format_ok'] and not r['error'] for r in rows[:25])/25
+  detail=[r for r in s['answer_level'] if r['arm']==arm];assert [r['id'] for r in detail]==ids
+  assert math.isclose(m['content_mean_cosine'],sum(r['content_cosine'] for r in detail)/25,abs_tol=1e-7)
   ok=[r for r in rows if not r['error']];times=[r['seconds'] for r in ok]
   assert math.isclose(m['p95_seconds'],float(np.percentile(times,95)))
   assert math.isclose(m['tokens_per_second'],sum(r['output_tokens'] for r in ok)/sum(times))

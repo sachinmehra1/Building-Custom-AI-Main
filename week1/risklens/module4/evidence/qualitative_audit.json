@@ -10,6 +10,11 @@
       "arm": "fp16_reference",
       "id": "T030",
       "finding": "First-pass report retains required sections and cautious cause-not-established wording. This is an observed example, not proof of general quality."
+    },
+    {
+      "arm": "q4 versus fp16_reference",
+      "id": "T030",
+      "finding": "Both retain seven sections and unestablished cause, but evidence wording differs. FP16 says functional/operational issues; q4 mentions review details and no physical defect. Quantization is not output-identical, and mean cosine cannot establish every claim is accurate."
     }
   ]
 }

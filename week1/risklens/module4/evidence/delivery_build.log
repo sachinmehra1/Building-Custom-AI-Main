@@ -1,0 +1,4 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Verified all 200 measured requests, frozen IDs, gate chronology, ratios, timings, token throughput and original-gate decision.
+Recorded module4_standalone; retain the ledger history and full experiment outputs.
+Saved standalone milestone, ledger and appended executed notebook evidence.

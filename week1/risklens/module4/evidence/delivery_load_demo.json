@@ -1,0 +1,6 @@
+{
+  "selected_arm": "q4",
+  "validation_row_id": "T067",
+  "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_066] \u2013 consumer report states no malfunction; only positive attributes noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+  "purpose": "Fresh delivery API load with hash verification; validation row excluded from test score and benchmark"
+}

@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-12-11T17:57:40.196794+00:00",
+  "sha256": "2abaffcc14b53febcd44502ef73b964b24e290b277627c00b5e2aaae7bafebce",
+  "payload": {
+    "arm": "q8",
+    "inventory": {
+      "tensor_bytes": 1640332288,
+      "tensor_dtype_bytes": {
+        "mlx.core.uint32": 1543569408,
+        "mlx.core.float16": 96762880
+      },
+      "files": {
+        "model.safetensors": {
+          "bytes": 1640413826,
+          "sha256": "2d334119eea8a472ae9838870a5034c06fe33c34bb5564fc80ff7a7595b8601e"
+        },
+        "tokenizer_config.json": {
+          "bytes": 729,
+          "sha256": "ee8f6d44bf2353e6d3686c3adaf70e1ccfe9e6ed6822d0ab2f28cafdd7754792"
+        },
+        "config.json": {
+          "bytes": 915,
+          "sha256": "4b57d7b14948d0242b89c2a4795128b85baf46ea0a21b8babd55abe8a23804e6"
+        },
+        "tokenizer.json": {
+          "bytes": 11421892,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        "README.md": {
+          "bytes": 81,
+          "sha256": "748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6"
+        },
+        "chat_template.jinja": {
+          "bytes": 2509,
+          "sha256": "d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4"
+        },
+        "model.safetensors.index.json": {
+          "bytes": 51610,
+          "sha256": "baf0cc536e65f29d775241b84a00acaa74e2ee16a68cec359ffbb799b399084d"
+        }
+      },
+      "adapter_modules": 0,
+      "postload_active_device_bytes": 1643342856
+    },
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": {
+      "device_name": "Apple M1",
+      "max_recommended_working_set_size": 5726633984,
+      "memory_size": 8589934592,
+      "architecture": "applegpu_g13g",
+      "max_buffer_length": 4294967296,
+      "resource_limit": 499000
+    },
+    "mlx_version": "0.32.5",
+    "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036",
+    "gate_sha256": "bf5c0a957072424942c13822bde42f15e9f165b96700ffeeed77ddf26db2d968"
+  }
+}

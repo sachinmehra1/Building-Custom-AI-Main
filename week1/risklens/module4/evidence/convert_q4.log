@@ -1,0 +1,5 @@
+[INFO] Loading
+[INFO] Using dtype: float16
+[INFO] Quantizing
+[INFO] Quantized model with 4.501 bits per weight.
+q4 868547584 {'mlx.core.uint32': 771784704, 'mlx.core.float16': 96762880}

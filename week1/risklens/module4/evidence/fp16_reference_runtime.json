@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-12-11T17:48:41.014135+00:00",
+  "sha256": "c1a887fa83b352c08498b330720318ba42a769e496e10ebb5415d46f9084a21d",
+  "payload": {
+    "arm": "fp16_reference",
+    "inventory": {
+      "tensor_bytes": 3087428608,
+      "tensor_dtype_bytes": {
+        "mlx.core.float16": 3087428608
+      },
+      "files": {
+        "model.safetensors": {
+          "bytes": 3087466667,
+          "sha256": "23372c22d2c001ae8cd5b0da80f8aa256473420afbdcf47a405cd2cb01c832ec"
+        },
+        "tokenizer_config.json": {
+          "bytes": 729,
+          "sha256": "ee8f6d44bf2353e6d3686c3adaf70e1ccfe9e6ed6822d0ab2f28cafdd7754792"
+        },
+        "config.json": {
+          "bytes": 710,
+          "sha256": "56338de8f911a6be2eb28cc6a2551cea7d6015df29490b00b08b2fc7e3c6cecd"
+        },
+        "tokenizer.json": {
+          "bytes": 11421892,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        "README.md": {
+          "bytes": 81,
+          "sha256": "748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6"
+        },
+        "chat_template.jinja": {
+          "bytes": 2509,
+          "sha256": "d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4"
+        },
+        "model.safetensors.index.json": {
+          "bytes": 24026,
+          "sha256": "62028535ce9a2e3c00d376afc32f7342911a196f3dcb8977b9d4b1933874ca0b"
+        }
+      },
+      "adapter_modules": 0,
+      "postload_active_device_bytes": 3087428616
+    },
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": {
+      "device_name": "Apple M1",
+      "max_recommended_working_set_size": 5726633984,
+      "memory_size": 8589934592,
+      "architecture": "applegpu_g13g",
+      "max_buffer_length": 4294967296,
+      "resource_limit": 499000
+    },
+    "mlx_version": "0.32.5",
+    "adapter_sha256": "79ef00b4ac1531575f14bdc9d815ecd02576e3420e58d003c11de30b55752036",
+    "gate_sha256": "bf5c0a957072424942c13822bde42f15e9f165b96700ffeeed77ddf26db2d968"
+  }
+}

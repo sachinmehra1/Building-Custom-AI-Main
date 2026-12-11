@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-11T18:04:26.422547+00:00",
+  "sha256": "c4a2dbfb0bb1dc514c2d694bf5c081f5999d43a136cbc9c43bac879758c68c0d",
+  "payload": {
+    "id": "T067",
+    "output": "## ROOT CAUSE ANALYSIS  \n**Product:** Product identity not established  \n**Defect:** None reported  \n**Severity:** LOW  \n**Evidence:** [review_066] – consumer report states no malfunction; only positive attributes noted  \n**Probable cause:** Cause not established by supplied evidence  \n**Recommended action:** Verify product identity and obtain inspection details before a diagnosis",
+    "seconds": 5.037978082997142,
+    "input_tokens": 213,
+    "output_tokens": 76,
+    "finish_reason": "stop",
+    "peak_device_bytes": 1182773320,
+    "error": null
+  }
+}

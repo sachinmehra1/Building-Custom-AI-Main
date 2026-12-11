@@ -1,10 +1,10 @@
-# RiskLens — Modules 1–3 / Sachin Mehra
+# RiskLens — Modules 1–4 / Sachin Mehra
 
 This directory is the assessed D1.1–D1.7 project, based on the official course's migrated capstone starter. The original Week 1 teaching links are retained. The inherited baseline is preserved in `reference/inspect_v0.py` and the complete source starter in `reference/capstone_starter.ipynb`.
 
 ## Module 2 continuation
 
-Modules 2 and 3 continue in the same notebook. See the [Module 2 revised milestone](module2/revision2/MILESTONE.md) and [Module 3 trained Analyst milestone](module3/MILESTONE.md). Original Module 1/2 snapshots and failed experiments remain preserved. The Module 1 snapshot remains under tag `module1-2026-12-06`.
+Modules 2, 3 and 4 continue in the same notebook. See the [Module 2 revised milestone](module2/revision2/MILESTONE.md) and [Module 3 trained Analyst milestone](module3/MILESTONE.md). See the [Module 4 optimization milestone](module4/MILESTONE.md) for the selected compressed Analyst and measured limits. Original Module 1/2 snapshots and failed experiments remain preserved. The Module 1 snapshot remains under tag `module1-2026-12-06`.
 
 ## Completed Module 1 result
 
@@ -63,7 +63,7 @@ python -m ipykernel install --user --name risklens-review
 python module3/build_delivery.py  # append only once; existing delivered notebook is already executed
 ```
 
-The checked-in notebook already has the real replay outputs and can be read directly on GitHub. Do not run the original Stage 1 builder on the continuing notebook: it rebuilds only Stage 1. The delivered notebook already includes all three modules and saved outputs.
+The checked-in notebook already has the real replay outputs and can be read directly on GitHub. Do not run the original Stage 1 builder on the continuing notebook: it rebuilds only Stage 1. The delivered notebook already includes all four modules and saved outputs.
 
 `download_model.py` downloads only the recorded pinned checkpoint artifacts into ignored `model_cache/`. Images are included so reviewers can verify image identity and inspect errors. Downloads and model loading are excluded from measured per-image runtime; image I/O, resizing, preprocessing, generation, decoding and validation are included. Timings use accelerator synchronization and one untimed exemplar warmup. Single-pass timing comparisons are descriptive, not statistical claims.
 
