@@ -1,0 +1,15 @@
+{
+  "reviewer": "Codex-assisted inspection, not independent human annotation",
+  "observations": [
+    {
+      "arm": "fp16_reference",
+      "id": "T046",
+      "finding": "First-pass report repeats air freshener text until the 384-token limit. This reproduces a known Stage 3 failure; it is not repaired or dropped. Format and proxy-content measures do not establish factual quality."
+    },
+    {
+      "arm": "fp16_reference",
+      "id": "T030",
+      "finding": "First-pass report retains required sections and cautious cause-not-established wording. This is an observed example, not proof of general quality."
+    }
+  ]
+}

@@ -15,6 +15,7 @@ def main():
   assert len(v)==50 and [(x['repeat'],x['id']) for x in v]==[(k,r['id']) for k in range(2) for r in test]
   assert all(x['format_ok']==format_ok(x['output']) for x in v)
  ident=g['quality']['embedding_identity'];path=R.parent/'module2/model_cache'/('models--'+ident['id'].replace('/','--'))/'snapshots'/ident['revision'];model=SentenceTransformer(str(path),device='cpu',local_files_only=True);model.max_seq_length=512
+ reference_lengths=[len(model.tokenizer(r['output'],truncation=False)['input_ids']) for r in test]
  targets=model.encode([r['output'] for r in test],normalize_embeddings=True,show_progress_bar=False)
  results={};details=[]
  for a,v in rows.items():
@@ -32,6 +33,6 @@ def main():
    fd=(results[ref]['format_rate']-results[a]['format_rate'])*100;cd=results[ref]['content_mean_cosine']-results[a]['content_mean_cosine'];checks.append({'reference':ref,'format_drop_percentage_points':fd,'format_limit':g['quality']['format_drop_max_percentage_points'],'content_drop_mean_cosine':cd,'content_limit':g['quality']['content_drop_max_mean_cosine'],'passed':fd<=4+1e-9 and cd<=.03+1e-9})
   comparisons[a]={'checks':checks,'passed':all(x['passed'] for x in checks) and results[a]['benchmark_errors']==0,'smaller_than_fp16':results[a]['tensor_bytes']<results['fp16_reference']['tensor_bytes']}
  selected=next((a for a in ['q4','q8'] if comparisons[a]['passed'] and comparisons[a]['smaller_than_fp16']),'stage3_control')
- freeze_record(E/'results_v1.json',{'gate_sha256':read(E/'gate_v1.json')['sha256'],'quality_sample_size':25,'quality_repeat_used':0,'results':results,'answer_level':details,'comparisons':comparisons,'selected_arm':selected,'decision':'Apply original intended q4, then q8 preference if passing and smaller; otherwise retain measured Stage3 control. No thresholds changed.','limitations':'Cosine proxy is not factual correctness; repeated frozen tests, 25 review-only examples, serial 50-request p95, no concurrency/co-residency claim. Reconstructed FP16 inherits original 4-bit base error. Zero rental excludes ownership/electricity/labour.'})
+ freeze_record(E/'results_v1.json',{'gate_sha256':read(E/'gate_v1.json')['sha256'],'quality_sample_size':25,'quality_repeat_used':0,'reference_embedding_truncations':sum(n>512 for n in reference_lengths),'results':results,'answer_level':details,'comparisons':comparisons,'selected_arm':selected,'decision':'Apply original intended q4, then q8 preference if passing and smaller; otherwise retain measured Stage3 control. No thresholds changed.','limitations':'Cosine proxy is not factual correctness; repeated frozen tests, 25 review-only examples, serial 50-request p95, no concurrency/co-residency claim. Reconstructed FP16 inherits original 4-bit base error. Zero rental excludes ownership/electricity/labour.'})
  print(json.dumps({'results':results,'comparisons':comparisons,'selected':selected},indent=2))
 if __name__=='__main__':main()

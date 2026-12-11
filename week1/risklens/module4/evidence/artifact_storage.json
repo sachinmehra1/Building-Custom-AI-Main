@@ -1,0 +1,6 @@
+{
+  "location": "/Volumes/1TB-02/RiskLens-Module4-Artifacts-2026-12-11",
+  "workspace_path": "/Users/Sachin/.codex/.chatgpt-projects/g-p-69c4cee2a8e881919acab5945d0fff10/risklens/week1/risklens/module4/artifacts",
+  "reason": "Generated artifact files moved to external drive to release internal disk space; verified every file SHA256 before removing only the generated local copies",
+  "runtime_effect": "Storage migration only; exact artifact bytes unchanged; loading excluded from measured latency"
+}
